@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T18:59:43.658959+00:00",
+ "updated": "2026-11-29T19:20:27.172730+00:00",
  "narratives": [
   {
    "id": "co-walmart",
@@ -8,14 +8,14 @@
    "name": "Walmart",
    "line": "Its sales, its shoppers, and how it keeps prices low.",
    "cat": "money",
-   "count": 86,
-   "new_today": 16,
-   "latest": "2026-11-28",
+   "count": 93,
+   "new_today": 7,
+   "latest": "2026-11-29",
    "faces": [
-    "MARGIX",
-    "Business Vitals",
-    "Everything Walmart daily podcast",
-    "Main Street Receipts"
+    "Your Life at Every Level ",
+    "The Money Snowball for Families",
+    "The Hustle Engine | Business & Money",
+    "STOCK TREND"
    ]
   },
   {
@@ -25,14 +25,14 @@
    "name": "Anthropic",
    "line": "The company behind Claude, after its IPO.",
    "cat": "money",
-   "count": 39,
-   "new_today": 19,
-   "latest": "2026-11-28",
+   "count": 43,
+   "new_today": 4,
+   "latest": "2026-11-29",
    "faces": [
-    "Marketing News",
-    "Deep Dive AI",
-    "The Compound Point",
-    "CodeWithAkash"
+    "Sam Batayneh",
+    "AI Cult Leader",
+    "Daily AI News",
+    "MarketDecoded"
    ]
   },
   {
@@ -42,14 +42,14 @@
    "name": "Nvidia",
    "line": "The chipmaker at the centre of the AI trade.",
    "cat": "money",
-   "count": 58,
-   "new_today": 27,
-   "latest": "2026-11-28",
+   "count": 70,
+   "new_today": 12,
+   "latest": "2026-11-29",
    "faces": [
-    "TECH and WEALTH",
-    "Backstairs",
-    "Investing Tutorial",
-    "The Money Billions"
+    "Secrets Of The Presidency",
+    "The Business Atlas ",
+    "Get Wired Wealth",
+    "Red String Files\n\n"
    ]
   },
   {
@@ -60,7 +60,7 @@
    "line": "Building without more debt, or a way round the budget?",
    "cat": "money",
    "count": 7,
-   "new_today": 3,
+   "new_today": 0,
    "latest": "2026-11-28",
    "faces": [
     "Kariuki  Wa Njuguna",
@@ -77,7 +77,7 @@
    "line": "Who owns it, who pays, and what Lamu gets.",
    "cat": "money",
    "count": 20,
-   "new_today": 2,
+   "new_today": 0,
    "latest": "2026-11-27",
    "faces": [
     "Inside Africa",
@@ -110,14 +110,14 @@
    "name": "Has AI already armed the hackers?",
    "line": "The fear that AI would give anyone, or AI itself, the power to hack, and the evidence as it arrives.",
    "cat": "world",
-   "count": 154,
-   "new_today": 60,
-   "latest": "2026-11-28",
+   "count": 184,
+   "new_today": 30,
+   "latest": "2026-11-29",
    "faces": [
-    "TechnoRapper",
-    "Plainly Tech",
-    "Souradip Pal",
-    "NeverEnuffAmmo"
+    "Stable World",
+    "Kaand",
+    "Sunny Tiwari",
+    "Adutti CyberSec"
    ]
   },
   {
@@ -127,14 +127,14 @@
    "name": "Nvidia after Jensen Huang",
    "line": "His exit, the China story, and what it means for the AI trade.",
    "cat": "money",
-   "count": 171,
-   "new_today": 60,
-   "latest": "2026-11-28",
+   "count": 203,
+   "new_today": 32,
+   "latest": "2026-11-29",
    "faces": [
-    "MAGNUS",
-    "Below the Headline",
-    "Empty Walls",
-    "Keldryva"
+    "oneeyefile ",
+    "docu",
+    "The Business Atlas ",
+    "The Money Plot Show"
    ]
   },
   {
@@ -144,14 +144,14 @@
    "name": "Anthropic goes public",
    "line": "The IPO, the valuation, and whether AI listings mark the top.",
    "cat": "money",
-   "count": 52,
-   "new_today": 16,
-   "latest": "2026-11-28",
+   "count": 62,
+   "new_today": 10,
+   "latest": "2026-11-29",
    "faces": [
-    "Ancient Minds",
-    "StickTeller",
-    "The Big Picture Elephant",
-    "sz invester "
+    "Capital Syntax",
+    "The Money POV",
+    "Trayon Finance ",
+    "The Curve"
    ]
   },
   {
@@ -161,14 +161,14 @@
    "name": "The AI debt scare",
    "line": "Data centres built on borrowed money, and the circular deals.",
    "cat": "money",
-   "count": 109,
-   "new_today": 30,
-   "latest": "2026-11-28",
+   "count": 125,
+   "new_today": 16,
+   "latest": "2026-11-29",
    "faces": [
-    "Money Plot",
-    "Empire State ",
-    "Money & Markets",
-    "Worth Notes"
+    "Whownomics",
+    "Frontier Tech AI",
+    "Foxonomics",
+    "NEXORA-ERA"
    ]
   },
   {
@@ -178,14 +178,14 @@
    "name": "The Fed's AI warning",
    "line": "Central bankers on AI concentration and crash risk.",
    "cat": "money",
-   "count": 5,
+   "count": 6,
    "new_today": 1,
-   "latest": "2026-11-27",
+   "latest": "2026-11-29",
    "faces": [
+    "Centscpe",
     "AI Frontier Daily",
     "Hananomics",
-    "Veil of Aziz",
-    "The Kestrel Report | AI News with Sarah Ellis"
+    "Veil of Aziz"
    ]
   },
   {
@@ -195,14 +195,14 @@
    "name": "South Korea's AI stock mania",
    "line": "A smaller market running hot on AI chips.",
    "cat": "money",
-   "count": 13,
+   "count": 14,
    "new_today": 1,
-   "latest": "2026-11-27",
+   "latest": "2026-11-29",
    "faces": [
+    "Stocks to Buy Now - Daily Analysis",
     "Shaloom",
     "Daily Market Trends",
-    "Silver Files",
-    "One Minute Finance"
+    "Silver Files"
    ]
   },
   {
@@ -212,14 +212,14 @@
    "name": "A US debt crisis?",
    "line": "Dated warnings about US debt, bonds and the dollar.",
    "cat": "money",
-   "count": 44,
-   "new_today": 6,
-   "latest": "2026-11-27",
+   "count": 47,
+   "new_today": 3,
+   "latest": "2026-11-29",
    "faces": [
-    "Greenback Diaries",
-    "Frugal Forward",
-    "Measured Grace Lime",
-    "New Dollar Decoded"
+    "Daily Macro Research",
+    "Billionaire Warnings",
+    "BULLRUNNERS",
+    "Greenback Diaries"
    ]
   },
   {
@@ -229,14 +229,14 @@
    "name": "Oil and the Strait of Hormuz",
    "line": "Attacks on shipping and what they do to oil.",
    "cat": "world",
-   "count": 44,
-   "new_today": 14,
-   "latest": "2026-11-28",
+   "count": 47,
+   "new_today": 3,
+   "latest": "2026-11-29",
    "faces": [
-    "How It Got Here",
-    "Paint The Future",
-    "SolvDocs ",
-    "Flipsidesim"
+    "Substrate",
+    "The Full Story",
+    "Cold Map Room",
+    "How It Got Here"
    ]
   },
   {
@@ -247,7 +247,7 @@
    "line": "It topped early. Is the four-year rhythm over?",
    "cat": "money",
    "count": 30,
-   "new_today": 5,
+   "new_today": 0,
    "latest": "2026-11-28",
    "faces": [
     "ChainMetrics",
@@ -262,66 +262,70 @@
    "id": "theme-nature",
    "name": "Nature",
    "thumbs": [
-    "60rKro5Ir2Q",
-    "RlYlh20sRSY",
-    "QKPrQJk7bBw",
-    "8tjTqAkCOtw",
-    "5zcppPeaRRA",
-    "dGp-eJC5PU0",
-    "cyrQcaNcqVY",
-    "F0a9Yf_deJw",
-    "OW9yCT-vqsI",
-    "hCpDUnmrl3o",
-    "MvA_9WxyKqA",
-    "KtydEIwfq6U",
-    "dF1jhPvZ15E",
-    "9Rm8EO3Gkkw",
-    "pJynXeZwZyM",
-    "c-W_69pf_4A",
-    "MIyWo64Fg8Y",
-    "Fb2mBGp4MWs",
-    "LWVV-MsBjq4",
-    "t68F3hh5TNI",
-    "fKlXPRLzxzQ",
-    "tjx5G1V2MDg",
-    "fUiKLmWAiQk",
-    "znTLY2L76Io"
+    "aimySbGTrEA",
+    "3JuhqMwQwhA",
+    "GL3lagYOfPI",
+    "prsduyKPNgY",
+    "NSryZalb3jE",
+    "Qy9G1NHwdGs",
+    "KNKeN5zDJ3E",
+    "3n4WwBDOIpc",
+    "6oio_RmqhGs",
+    "s3oAoP5xHww",
+    "O5sg7I7EVKM",
+    "nodwYuBJB3o",
+    "Bzlp1hlGI5s",
+    "vVgMGlM0U18",
+    "LiqJ1m95VqQ",
+    "pAy6m6L-dEE",
+    "ctuXjbNsmOw",
+    "V1QXtT2jt0w",
+    "8XeQHa8nneg",
+    "1C-ilzAT9_8",
+    "KZh52mrEgQs",
+    "5M0UmBHWTTY",
+    "iUmzYJH_TKc",
+    "lS_DslXNvQQ"
    ]
   },
   {
    "id": "theme-ai",
    "name": "AI",
    "thumbs": [
-    "jBOtMk0lK6k",
-    "3mAmtBqh8mo",
-    "BLLKDMM-wF4",
-    "VZ98OXwJMfI",
-    "KQyodCutEzw",
-    "wtLOHTpzGjw",
-    "cX77PlJynuM",
-    "6aK5QOvByMw",
-    "MAyIXUvk224",
-    "b3n9c3u1UGU",
-    "G5TnVveHn9M",
-    "lu08JJfYo-A",
-    "NtqjSDtsrks",
-    "hKlD_5qn5AA",
-    "_oWhc4Vbe20",
-    "TcBG3aB413E",
-    "r6cKn2nKEXY",
-    "zFI2BhxFoqw",
-    "Ka93KEgkvTQ",
-    "iZcTPDvDpvQ",
-    "IyDgMUqBzx8",
-    "NuPGp_UYJTE",
-    "k73pnGqvO_k",
-    "NAb-iwgviRo"
+    "UpUpC_XbA5M",
+    "HDA3Uxnqu9A",
+    "vVXN_gl8KAY",
+    "JrYWmwsfdr8",
+    "nACtrpCo6F4",
+    "1ZqKmbFWUak",
+    "htYf3IQeR3Q",
+    "0Gf0CE2wxO4",
+    "m8LBRxeF0iY",
+    "2sfOoQtEV08",
+    "Loy__t7je7M",
+    "gGVzjwx1I6Q",
+    "0q_mq72A3ck",
+    "JRuqY4xVSE0",
+    "wWfSyONDxQ8",
+    "QvblLOrbmwA",
+    "JG9XA6fcI4g",
+    "lGCD62EK7NU",
+    "2vTKh4GHhWE",
+    "RWHljwZAK5s",
+    "Gi8Hmn9HG_Q",
+    "oPIBYSk8l6g",
+    "q9DsOUAX78s",
+    "gkIeWqPGygM"
    ]
   },
   {
    "id": "theme-geopolitics",
    "name": "Geopolitics",
    "thumbs": [
+    "FQUxuRN58BU",
+    "Rdl-9v96xP8",
+    "2cAxN8CuIQk",
+    "Vw24R56M5DE",
     "jK53zFQ0uKs",
     "3OuMbzXlivo",
     "d9DbY9QN3J8",
@@ -341,47 +345,49 @@
     "3S-ExpUQbcA",
     "oF3L5qbUQxo",
     "SDe8n9kEHOA",
-    "jgPoWbGgPdo",
-    "I0mdCRVbibg",
-    "jhp0XrzQSXE",
-    "Eo2iQeI1c4Y",
-    "wRe2-Xj8Puw"
+    "jgPoWbGgPdo"
    ]
   },
   {
    "id": "theme-us-politics",
    "name": "US politics",
    "thumbs": [
-    "GGoULy-Flek",
-    "3T77TCKMQbk",
-    "nztKGfHvcL8",
-    "BfowZCpqH0A",
-    "xkVcGpHjkxg",
-    "g4QMimbPVWY",
-    "TneZvDANvYk",
-    "GwqlezrnCtU",
-    "qvNQval0fVE",
-    "TKwZgwqQl9A",
-    "RmnWAZH6Js8",
-    "kuFu8wMAR2I",
-    "S1xDjs4fBoA",
-    "Xux4DAy9BJ8",
-    "Y7zWl2Rw7AI",
-    "D0eII3ZE4I8",
-    "d0asNDT5PfM",
-    "lu08JJfYo-A",
-    "yom27YCGsAE",
-    "dctbsuo9GcA",
-    "vdVFoBGdBcc",
-    "CZE0h0gr3_0",
-    "pmhVuC7o5zE",
-    "HJZoQhLjXzo"
+    "nteBmkhq2Es",
+    "TVOIoUgGTHA",
+    "jz07JAi51uU",
+    "oinSjmcgqfc",
+    "O2-VG60daMo",
+    "2P426wUtXko",
+    "7TqlwG9QuMM",
+    "9gJuur7uYow",
+    "G-mmdm__LJQ",
+    "4qclhShc3U0",
+    "GzvOKCi1ijA",
+    "kqMKfviRFp4",
+    "mucy-vBVYFg",
+    "CvUq9P3pQFU",
+    "6SNRWvknt9w",
+    "U5OLFi2t0HE",
+    "c9QWXXHefvA",
+    "FZFvjUUeIlI",
+    "QQUshSkKUvc",
+    "uhRdLt5CbwU",
+    "Rd0I1k2UOfU",
+    "T-jaLKOZPG0",
+    "UwGsCmHCY1w",
+    "GU1AH6QpUJA"
    ]
   },
   {
    "id": "theme-uk-politics",
    "name": "UK politics",
    "thumbs": [
+    "g11kXbSU-mI",
+    "UiOhmofDq_M",
+    "GqJm7q2hcck",
+    "GsnpNo0UEdo",
+    "iWEz6JZ35g0",
+    "JDur4gIfANg",
     "uYMSEoXhRFA",
     "lsWcHpywnEQ",
     "J65NZqPBnwE",
@@ -399,13 +405,7 @@
     "RWzVgllcFw8",
     "Y9RPx1z2dWc",
     "zDLujZRcXck",
-    "ZVyCe70Q4ic",
-    "bqNoeOJBfA0",
-    "ZZBstcoquNo",
-    "29NBI0XB1PU",
-    "SCEHAXPWfWw",
-    "qjEOyDJCHu8",
-    "uHUnaFz9WlQ"
+    "ZVyCe70Q4ic"
    ]
   }
  ]
