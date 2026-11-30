@@ -176,3 +176,14 @@ Spend them like this:
 - Levels as tracks: "add any voice naming 120 on dollar-yen". A level everyone names tends
   to become self-fulfilling, so who names it, and how often, is the signal. These are
   standing idea tracks (`focus: true`, no `until`) in tracking/ideas.json.
+
+## Evenings update themselves daily (Malik, 2026-11-30)
+
+- `scripts/daily.sh` (LaunchAgent com.malik.storyevenings.daily, 08:30): pulls the tracker,
+  cuts desk moments, then `scripts/update_series.py` updates each evening in its UPDATES map.
+- Each day per evening: watch the best 2 new videos; one text judge call decides ADD (max 3),
+  ECHO (older piece confirmed, so more relevant), DROP (max 2, only when overtaken, never the
+  origin), new TERMS for the glossary, and a rewritten status if the story moved.
+- The page shows the day's changes, "New" and "Echoed ×n" badges, "The words they use",
+  "Dropped as the story moved on", and "Settled: nothing new for N days" after 3 quiet days.
+- library/<id>.series.json is now the source of truth; never re-run build_*.py over it.
