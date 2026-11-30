@@ -1,15 +1,15 @@
 {
- "updated": "2026-11-29T23:59:35.064699+00:00",
+ "updated": "2026-11-30T22:28:05.964657+00:00",
  "narratives": [
   {
    "id": "co-walmart",
    "kind": "company",
    "region": "world",
    "name": "Walmart",
-   "line": "Its sales, its shoppers, and how it keeps prices low.",
+   "line": "Its results, and what moves its profit and loss: prices, membership, advertising, tariffs, fuel and the shopper.",
    "cat": "money",
    "count": 93,
-   "new_today": 7,
+   "new_today": 0,
    "latest": "2026-11-29",
    "faces": [
     "Your Life at Every Level ",
@@ -26,7 +26,7 @@
    "line": "The company behind Claude, after its IPO.",
    "cat": "money",
    "count": 43,
-   "new_today": 4,
+   "new_today": 0,
    "latest": "2026-11-29",
    "faces": [
     "Sam Batayneh",
@@ -43,7 +43,7 @@
    "line": "The chipmaker at the centre of the AI trade.",
    "cat": "money",
    "count": 70,
-   "new_today": 12,
+   "new_today": 0,
    "latest": "2026-11-29",
    "faces": [
     "Secrets Of The Presidency",
@@ -104,6 +104,23 @@
    ]
   },
   {
+   "id": "fx-usdjpy",
+   "kind": "story",
+   "region": "world",
+   "name": "The yen: what the people who move it are saying",
+   "line": "The Bank of Japan, Japan's finance ministry, the US Treasury and the strategists who trade it, on dollar-yen.",
+   "cat": "money",
+   "count": 13,
+   "new_today": 13,
+   "latest": "2026-11-30",
+   "faces": [
+    "The Elysium Brief ",
+    "Sola Up Close",
+    "SpendNode",
+    "FXNX"
+   ]
+  },
+  {
    "id": "ai-cyber",
    "kind": "story",
    "region": "world",
@@ -111,7 +128,7 @@
    "line": "The fear that AI would give anyone, or AI itself, the power to hack, and the evidence as it arrives.",
    "cat": "world",
    "count": 184,
-   "new_today": 30,
+   "new_today": 0,
    "latest": "2026-11-29",
    "faces": [
     "Stable World",
@@ -128,7 +145,7 @@
    "line": "His exit, the China story, and what it means for the AI trade.",
    "cat": "money",
    "count": 203,
-   "new_today": 32,
+   "new_today": 0,
    "latest": "2026-11-29",
    "faces": [
     "oneeyefile ",
@@ -145,7 +162,7 @@
    "line": "The IPO, the valuation, and whether AI listings mark the top.",
    "cat": "money",
    "count": 62,
-   "new_today": 10,
+   "new_today": 0,
    "latest": "2026-11-29",
    "faces": [
     "Capital Syntax",
@@ -162,7 +179,7 @@
    "line": "Data centres built on borrowed money, and the circular deals.",
    "cat": "money",
    "count": 125,
-   "new_today": 16,
+   "new_today": 0,
    "latest": "2026-11-29",
    "faces": [
     "Whownomics",
@@ -179,7 +196,7 @@
    "line": "Central bankers on AI concentration and crash risk.",
    "cat": "money",
    "count": 6,
-   "new_today": 1,
+   "new_today": 0,
    "latest": "2026-11-29",
    "faces": [
     "Centscpe",
@@ -196,7 +213,7 @@
    "line": "A smaller market running hot on AI chips.",
    "cat": "money",
    "count": 14,
-   "new_today": 1,
+   "new_today": 0,
    "latest": "2026-11-29",
    "faces": [
     "Stocks to Buy Now - Daily Analysis",
@@ -213,7 +230,7 @@
    "line": "Dated warnings about US debt, bonds and the dollar.",
    "cat": "money",
    "count": 47,
-   "new_today": 3,
+   "new_today": 0,
    "latest": "2026-11-29",
    "faces": [
     "Daily Macro Research",
@@ -230,7 +247,7 @@
    "line": "Attacks on shipping and what they do to oil.",
    "cat": "world",
    "count": 47,
-   "new_today": 3,
+   "new_today": 0,
    "latest": "2026-11-29",
    "faces": [
     "Substrate",
