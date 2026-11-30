@@ -116,7 +116,8 @@ def main():
     by_name = {t["name"]: t["id"] for t in tracks}
     CACHE.mkdir(parents=True, exist_ok=True)
     k, budget, cost = key(), Budget(), 0.0
-    for t in [t for t in tracks if t["kind"] == "company" and (not ONLY or t["id"] in ONLY)]:
+    today = datetime.now().strftime("%Y-%m-%d")
+    for t in [t for t in tracks if (t["kind"] == "company" or (t.get("focus") and t.get("until", "") >= today)) and (not ONLY or t["id"] in ONLY)]:
         todo = [v for v in candidates(t) if not (CACHE / f"{v['id']}.json").exists()][:PER]
         print(f"{t['name']}: watching {len(todo)} · model {MODEL}", flush=True)
         for v in todo:
