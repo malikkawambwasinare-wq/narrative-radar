@@ -120,6 +120,15 @@
   .ep .why { font-size: 13px; color: var(--ink-2); max-width: 66ch; }
   .ep .mins { font-size: 12.5px; color: var(--muted); font-variant-numeric: tabular-nums; display: flex; gap: 10px; align-items: center; }
   .vlist { display: grid; }
+  .daily { margin: 18px 0; padding: 16px 18px; border: 1px solid var(--edge); border-radius: 12px; }
+  .daily h3 { margin: 6px 0 8px; font-size: 17px; }
+  .daily .settled { margin: 4px 0 8px; color: var(--signal); }
+  .daily ul { list-style: none; margin: 6px 0 0; padding: 0; display: grid; gap: 6px; }
+  .daily li span { color: var(--muted); }
+  .daily li.add b { color: var(--accent); } .daily li.drop b { color: var(--muted); text-decoration: line-through; }
+  .daily summary { cursor: pointer; color: var(--muted); margin-top: 8px; }
+  .terms { display: grid; gap: 8px; }
+  .term { display: grid; gap: 2px; } .term span { color: var(--muted); }
   .v { display: grid; grid-template-columns: 24px 132px 1fr; gap: 12px; padding: 11px 6px; border-top: 1px solid var(--edge); border-radius: 8px; }
   .v .th { padding: 0; border: 0; background: #0001; border-radius: 6px; overflow: hidden; width: 132px; height: 74px; cursor: pointer; align-self: start; margin-top: 2px; }
   .v .th img { width: 100%; height: 100%; object-fit: cover; display: block; }
@@ -629,7 +638,7 @@ function render() {
   dockSync(); musicLevel();
   // The address names the open story, so a link like #usdjpy-voices opens it (Malik, 2026-11-30).
   const want = state.view === "series" && state.story ? "#" + state.story : "";
-  if (location.hash !== want) history.replaceState(null, "", location.pathname + location.search + want);
+  if (location.hash !== want) try { history.replaceState(null, "", location.pathname + location.search + want); } catch (x) {}
 }
 function fromHash() {
   const id = decodeURIComponent(location.hash.slice(1));
@@ -827,6 +836,34 @@ function sorting(id) {
   </section>`;
 }
 
+// Daily updates (Malik, 2026-11-30): the evening grows each day. New pieces are added, older
+// ones the news repeats are marked "echoed", and ones it made redundant are dropped, with why.
+const daysAgo = d => Math.round((Date.now() - new Date(d + "T12:00")) / 864e5);
+const dmy = d => new Date(d + "T12:00").toLocaleDateString("en-GB", { day: "numeric", month: "short" });
+function dailyPanel(s) {
+  const c = s.changes || [];
+  if (!c.length) return "";
+  const t = c[0], li = (cls, txt) => `<li class="${cls}">${txt}</li>`;
+  const rows = [
+    ...t.added.map(x => li("add", `<b>Added</b> ${esc(x.name)} <span>${esc(x.role)} · in ${esc(x.episode)}</span>`)),
+    ...t.echoed.map(x => li("echo", `<b>Echoed</b> ${esc(x.name)} <span>${esc(x.how)}</span>`)),
+    ...t.dropped.map(x => li("drop", `<b>Dropped</b> ${esc(x.name)} <span>${esc(x.why)}</span>`)),
+  ].join("");
+  const quiet = s.quiet >= 3 ? `<p class="settled">Settled: nothing new for ${s.quiet} days. What you have here is what everyone is saying.</p>` : "";
+  const hist = c.slice(1, 8).map(x => `<li><span class="mono">${esc(dmy(x.date))}</span> ${esc(x.headline)}</li>`).join("");
+  return `<section class="daily">
+    <div class="mono" style="color:var(--accent)">Updated ${esc(dmy(t.date))} · watched ${t.watched} new video${t.watched === 1 ? "" : "s"}</div>
+    <h3>${esc(t.headline)}</h3>${quiet}
+    ${rows ? `<ul class="chg">${rows}</ul>` : ""}
+    ${hist ? `<details><summary>Earlier days</summary><ul class="hist">${hist}</ul></details>` : ""}
+  </section>`;
+}
+function afterRail(s) {
+  const terms = (s.terms || []).map(t => `<div class="term"><b>${esc(t.term)}</b><span>${esc(t.meaning)}</span><span class="mono">${esc(t.who)}${t.added ? " · " + esc(dmy(t.added)) : ""}</span></div>`).join("");
+  const drop = (s.dropped || []).map(d => `<li><b>${esc(d.name)}</b> <span>${esc(d.role)} · dropped ${esc(dmy(d.dropped))}: ${esc(d.why)}</span></li>`).join("");
+  return (terms ? `<section class="daily"><h3>The words they use</h3><div class="terms">${terms}</div></section>` : "") +
+    (drop ? `<section class="daily"><details><summary>Dropped as the story moved on (${(s.dropped || []).length})</summary><ul class="chg">${drop}</ul></details></section>` : "");
+}
 function series(id) {
   const p = state.play, e = (p && p.e) || evening(findS(id)), resume = store.get("resume." + id, null);
   const done = k => p ? k < p.ep : false;
@@ -845,7 +882,7 @@ function series(id) {
         <span class="note">Plays through, hands free, then it ends.</span>
       </div>
       <label class="seen-toggle"><input type="checkbox" id="skipseen" ${state.skipSeen ? "checked" : ""}> Leave out what I've already seen</label>
-    </div>`;
+    </div>${dailyPanel(e.s)}`;
   return topBar(true) + head + `<div class="rail">${e.eps.map((ep, k) => `
     <section class="ep ${p && !p.ended && !p.interstitial && p.ep === k ? "now" : ""} ${done(k) ? "done" : ""}">
       <header><div><div class="mono" style="color:var(--accent)">${esc(ep.n)}</div><h3>${esc(ep.title)}</h3></div>
@@ -860,6 +897,8 @@ function series(id) {
             <div class="t">${esc(v.name || v.title)}</div>
             <div class="m"><span>${v.name ? `From “${esc(v.title.length > 70 ? v.title.slice(0, 68) + "…" : v.title)}” · ` : ""}${esc(v.channel)} · ${cutSpan(v)} · ${esc(v.published)}</span>
               ${v.verdict ? `<span class="pill">${esc(v.verdict.toLowerCase())}</span>` : ""}
+              ${v.added && daysAgo(v.added) <= 14 ? `<span class="pill" style="color:var(--accent);border-color:var(--accent)">New · ${esc(dmy(v.added))}</span>` : ""}
+              ${v.echo && v.echo.length ? `<span class="pill" title="${esc(v.echo.map(x => dmy(x.date) + ": " + x.how).join("\n"))}">Echoed ×${v.echo.length} · still the story</span>` : ""}
               ${v.camp && v.camp.n ? `<span class="pill">${v.camp.n} argue this side</span>` : ""}
               ${v.sells ? `<span class="pill" title="${esc(v.sells)}">sells something</span>` : ""}
               ${v.deeper && e.s.deeper ? `<span class="pill" style="color:var(--signal);border-color:rgba(255,194,122,.5)">go deeper ×${v.deeper.length}</span>` : ""}
@@ -873,7 +912,7 @@ function series(id) {
           </div>
         </div>`).join("") || `<div class="why" style="color:var(--muted)">Everything here is something you've seen. Untick the box above to include it.</div>`}
       </div>
-    </section>`).join("")}</div>`;
+    </section>`).join("")}</div>${afterRail(e.s)}`;
 }
 
 function player(e) {
