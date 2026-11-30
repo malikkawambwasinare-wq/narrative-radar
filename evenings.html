@@ -120,7 +120,11 @@
   .ep .why { font-size: 13px; color: var(--ink-2); max-width: 66ch; }
   .ep .mins { font-size: 12.5px; color: var(--muted); font-variant-numeric: tabular-nums; display: flex; gap: 10px; align-items: center; }
   .vlist { display: grid; }
-  .v { display: grid; grid-template-columns: 24px 1fr; gap: 10px; padding: 11px 6px; border-top: 1px solid var(--edge); border-radius: 8px; }
+  .v { display: grid; grid-template-columns: 24px 132px 1fr; gap: 12px; padding: 11px 6px; border-top: 1px solid var(--edge); border-radius: 8px; }
+  .v .th { padding: 0; border: 0; background: #0001; border-radius: 6px; overflow: hidden; width: 132px; height: 74px; cursor: pointer; align-self: start; margin-top: 2px; }
+  .v .th img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .v.seen .th img { opacity: .45; }
+  @media (max-width: 560px) { .v { grid-template-columns: 20px 96px 1fr; gap: 10px; } .v .th { width: 96px; height: 54px; } }
   .v .n { font-family: var(--mono); font-size: 11px; color: var(--muted); padding-top: 4px; }
   .v .t { font-size: 15px; font-weight: 600; line-height: 1.3; margin: 2px 0; font-family: var(--display); font-weight: 500; }
   .v .m { font-size: 12.5px; color: var(--ink-2); display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
@@ -838,6 +842,7 @@ function series(id) {
       <div class="vlist">${ep.videos.map((v, i) => `
         <div class="v ${seenHas(v) ? "seen" : ""} ${p && !p.ended && p.ep === k && p.i === i ? "playing" : ""}">
           <div class="n">${String(i + 1).padStart(2, "0")}</div>
+          <button class="th" data-play-at="${k}:${i}" aria-label="Play ${esc(v.name || v.title)}"><img src="${thumb(v.id)}" alt="" loading="lazy" decoding="async" width="132" height="74"></button>
           <div>
             <div class="mono">${esc(v.role)}</div>
             <div class="t">${esc(v.name || v.title)}</div>
