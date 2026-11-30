@@ -1,0 +1,283 @@
+{
+ "id": "ai-maths",
+ "title": "AI is doing new mathematics: what's real, who did it, and what it changes",
+ "central_claim": "AI systems (OpenAI, Google DeepMind, Anthropic's Claude, Harmonic) are now credited with new mathematics: olympiad gold (2025), Erdős problems, matrix multiplication, and in 2026 claims on Navier-Stokes, Kakeya in all dimensions and the Riemann Hypothesis, checked in the Lean proof assistant. The viewer wants: what the breakthroughs are, which team made each (people, AI, proof checkers), how that compares with human-only teams such as Hong Wang and Joshua Zahl's Kakeya proof (2026 Fields Medal), what mathematicians say is real versus hype, and what the results change now and later in industries: encryption and security, chips and computing, software verification, physics and engineering, finance.",
+ "episodes": [
+  {
+   "key": "all",
+   "title": "all",
+   "videos": [
+    {
+     "videoId": "Bk1_7z20vnA",
+     "title": "AI just broke maths. Here’s why you should care",
+     "channel": "Sky News",
+     "length": "8:57",
+     "published": "2026-11-29",
+     "description": "AI is making extraordinary advances in mathematics, moving from solving relatively simple problems to tackling some of the hardest challenges in mathematical research. \n\nThe latest development is a claimed proof of the famous Riemann hypothesis by Anthropic mathematician Levent Alpöge. \n\nSky News technology correspondent Rowland Manthorpe investigates how this transformation happened, why AI capabilities have advanced so rapidly, and where the next breakthroughs could happen.\n\nSUBSCRIBE to our YouTube channel for more videos: http://www.youtube.com/skynews \nFollow us on X: https://twitter.com/",
+     "role": "Find every piece where a named person says what AI did in mathematics, who did it (people, AI systems, proof checkers), how it compares with human-only work, whether it is real or hype, or what it changes for industry"
+    },
+    {
+     "videoId": "sVEcpLAVykg",
+     "title": "How A.I. Is Transforming Mathematics | Interview With Terence Tao",
+     "channel": "Hard Fork",
+     "length": "41:45",
+     "published": "2026-11-27",
+     "description": "Terence Tao is one of the world’s leading mathematicians, and he is watching — along with the rest of us — as artificial intelligence transforms his field. He joins Max this week to explain what he has been seeing.\n\nAdditional Reading\nWhy One of the World’s Greatest Mathematicians Is on a ‘War Footing’ https://www.nytimes.com/2026/10/16/us/math-ai-terence-tao.html\n\nFollow us on Instagram: https://www.instagram.com/hardforkpod/\nFollow us on TikTok: https://www.tiktok.com/@hardfork\nSubscribe to Hard Fork: https://www.youtube.com/hardfork \nGo deeper on our episodes: nytimes.com/hardfork\n\nDiscover",
+     "role": "Find every piece where a named person says what AI did in mathematics, who did it (people, AI systems, proof checkers), how it compares with human-only work, whether it is real or hype, or what it changes for industry"
+    },
+    {
+     "videoId": "zqzk43bSdDI",
+     "title": "We've been asking: “What if AI solved the Riemann Hypothesis?”",
+     "channel": "3Blue1Brown",
+     "length": "13:39",
+     "published": "2026-11-22",
+     "description": "Hypothetical no more\nAnnouncement by Levent Alpöge: https://alpo.ge/remark.pdf\n\nComments from Alessandro Maria Masullo on his work on GRH: https://sites.google.com/view/tmotp/home\n\n0:00 - Kevin Buzzard\n0:45 - Ken Ono\n1:14 - Elliot Glazer\n1:28 - Jordan Ellenberg\n2:18 - Leo de Moura\n3:14 - Terence Tao\n5:25 - Daniel Litt\n6:42 - Adam Brown\n8:29 - Alex Kontorovich\n10:24 - Johannes Schmitt\n11:02 - Ankur Moitra\n11:59 - Jared Duker Lichtman\n12:39 - Ken Ono\n\nCorrection at 13:20 - Alpöge clarified that the \"250,000 pages\" estimate was a joke.\n\n------------------\n\nThese animations are largely made using ",
+     "role": "Find every piece where a named person says what AI did in mathematics, who did it (people, AI systems, proof checkers), how it compares with human-only work, whether it is real or hype, or what it changes for industry"
+    },
+    {
+     "videoId": "fvN_vCRuBec",
+     "title": "'Where do we go next?' Mathematics after AI cracks the Riemann hypothesis • FRANCE 24 English",
+     "channel": "FRANCE 24 English",
+     "length": "6:17",
+     "published": "2026-11-22",
+     "description": "Anthropic mathematician Levent Alpöge says he used Claude to prove the Riemann hypothesis, one of maths's $1 million Millennium Prize problems, in 17 million lines of code no human has read in full. Physicist Tony Padilla tells Tech 24 the result is \"incredible\", but that verification \"can take years… It's very early days.\"\n\nCover image: Daniel Hutama / Wikimedia Commons, CC BY-SA 4.0 (adapted)\n#riemann #mathematics #artificial intelligence\n\nRead more about this story in our article: https://f24.my/CIfO.y\n\n🔔 Subscribe to France 24 now: https://f24.my/YTen\n🔴 LIVE - Watch FRANCE 24 English 24/7 ",
+     "role": "Find every piece where a named person says what AI did in mathematics, who did it (people, AI systems, proof checkers), how it compares with human-only work, whether it is real or hype, or what it changes for industry"
+    },
+    {
+     "videoId": "wCRzZ0ccP_0",
+     "title": "AI Is Breaking Math. Will It Solve Physics Next?",
+     "channel": "PBS Space Time",
+     "length": "24:46",
+     "published": "2026-11-17",
+     "description": "Displate’s Black Friday sale is give you up to up to for 42% off at: https://displate.com/l/spacetime when you use the code: SPACETIME \n(Promotions do not apply to Limited Editions and Shards)\n\nAI is solving mathematical problems that have stumped humanity for decades. But can it do more than solve equations? From discovering hidden laws of nature to designing entirely new experiments, AI is beginning to take on the work of theoretical physicists. Could the next Einstein be a machine, or is there something fundamentally human about making the discoveries that change our understanding of the un",
+     "role": "Find every piece where a named person says what AI did in mathematics, who did it (people, AI systems, proof checkers), how it compares with human-only work, whether it is real or hype, or what it changes for industry"
+    },
+    {
+     "videoId": "bAnwMdfcMVw",
+     "title": "No More Heroes - Terence Tao Talks to Numberphile About AI",
+     "channel": "Numberphile",
+     "length": "19:45",
+     "published": "2026-10-15",
+     "description": "A leading light in mathematics for much of his life, Terence Tao discusses the crisis being caused by a massive dump of AI proofs. More links & stuff in full description below ↓↓↓\n\nOur playlist of videos on the current AI issue - https://www.youtube.com/playlist?list=PLVsSL1XVSphg\n\nTerence Tao's excellent blog (featuring many guest posts about AI) - https://terrytao.wordpress.com/\n\nTerence Tao previously on Numberphile - https://www.youtube.com/watch?v=MXJ-zpJeY3E\n\nOur Fields Medal playlist - https://www.youtube.com/playlist?list=PLt5AfwLFPxWIDErJihuPX2S7E-0rnkaeu\n\nHere's the now famous (or in",
+     "role": "Find every piece where a named person says what AI did in mathematics, who did it (people, AI systems, proof checkers), how it compares with human-only work, whether it is real or hype, or what it changes for industry"
+    },
+    {
+     "videoId": "GweKOBSJvEY",
+     "title": "NYU's Tristan Buckmaster on the controversy over OpenAI's math findings",
+     "channel": "CNBC Television",
+     "length": "14:11",
+     "published": "2026-10-08",
+     "description": "Tristan Buckmaster, NYU Mathematics professor, joins 'Squawk Box' to discuss the Navier–Stokes equation, controversy around OpenAI findings, and more. For access to live and exclusive video from CNBC subscribe to CNBC PRO: https://cnb.cx/42d859g\n\n» Subscribe to CNBC TV: https://cnb.cx/SubscribeCNBCtelevision\n» Subscribe to CNBC: https://cnb.cx/SubscribeCNBC\n» Watch CNBC on the go with CNBC+: https://www.cnbc.com/WatchCNBCPlus\n\nTurn to CNBC TV for the latest stock market news and analysis. From market futures to live price updates CNBC is the leader in business news worldwide.\n\nConnect with CNB",
+     "role": "Find every piece where a named person says what AI did in mathematics, who did it (people, AI systems, proof checkers), how it compares with human-only work, whether it is real or hype, or what it changes for industry"
+    },
+    {
+     "videoId": "1KitV-zjy18",
+     "title": "The world's best mathematicians already overtaken by AI",
+     "channel": "Sky News",
+     "length": "5:54",
+     "published": "2026-09-22",
+     "description": "This month, OpenAI claimed to have found a solution to the Navier–Stokes equations, one of mathematics’ Millennium Prize Problems. It is considered one of the hardest open questions in the field of mathematics and has left the math community in shock. \n\nTen thousand AI agents were able to solve the task in just 88 hours.\n\nSky's Technology correspondent Rowland Manthorpe speaks to leading mathematicians about how they feel and what this could mean for the future of the profession.\n\n#ai #artificialintelligence #maths #mathematics #skynews \n\nSUBSCRIBE to our YouTube channel for more videos: http:",
+     "role": "Find every piece where a named person says what AI did in mathematics, who did it (people, AI systems, proof checkers), how it compares with human-only work, whether it is real or hype, or what it changes for industry"
+    },
+    {
+     "videoId": "PsWR1rQEWYo",
+     "title": "Why Navier-Stokes Pushes Math and Physics to the Edge",
+     "channel": "Quanta Magazine",
+     "length": "13:50",
+     "published": "2026-09-17",
+     "description": "The Navier-Stokes equations are among the most important — and most challenging — equations in physics. For centuries, scientists and engineers have used them to describe the motion of fluids, from turbulent air and ocean currents to blood flowing through our bodies. But mathematicians couldn’t prove whether their solutions always remain smooth, a mystery that became one of seven $1 million Millennium Prize Problems.\n\nSo, what makes the Navier-Stokes equations so difficult? What happens when their solutions blow up? And how could a new OpenAI proof finally resolve the problem? \n\nWe break it al",
+     "role": "Find every piece where a named person says what AI did in mathematics, who did it (people, AI systems, proof checkers), how it compares with human-only work, whether it is real or hype, or what it changes for industry"
+    },
+    {
+     "videoId": "SvO2PYUhGmA",
+     "title": "Kevin Buzzard on AI, Lean and What Makes a Beautiful Proof of Fermat’s Last Theorem",
+     "channel": "Vidak Rajovic",
+     "length": "28:37",
+     "published": "2026-11-23",
+     "description": "When I spoke to Kevin Buzzard in February 2026, he was working on formalizing Fermat’s Last Theorem in Lean. He wondered whether, in a couple of years, he might be able to hand a hundred-page maths paper to an AI and get back a proof he could use. Later in the same conversation, he told me about the paper he wanted to write himself, so someone else could see what was beautiful about the argument.\n\nIn September, Anthropic reported that Claude had produced a complete Lean formalization in eleven days. Hearing those two parts of the conversation together is why I wanted to share this excerpt now.",
+     "role": "Find every piece where a named person says what AI did in mathematics, who did it (people, AI systems, proof checkers), how it compares with human-only work, whether it is real or hype, or what it changes for industry"
+    },
+    {
+     "videoId": "5f9IgCnsYHE",
+     "title": "Terence Tao On AI Solving Erdős Problems",
+     "channel": "Dwarkesh Clips",
+     "length": "3:19",
+     "published": "2026-03-26",
+     "description": "Full episode: https://youtu.be/Q8Fkpi18QXU\nMe on x: https://x.com/dwarkesh_sp",
+     "role": "Find every piece where a named person says what AI did in mathematics, who did it (people, AI systems, proof checkers), how it compares with human-only work, whether it is real or hype, or what it changes for industry"
+    },
+    {
+     "videoId": "mTPyjR3qmTA",
+     "title": "2026 Fields Medal: Hong Wang",
+     "channel": "Simons Foundation",
+     "length": "5:23",
+     "published": "2026-07-23",
+     "description": "Hong Wang of New York University and the Institut des Hautes Études Scientifiques (IHES) explored harmonic analysis and geometric measure theory, making major advances in Fourier restriction and the Kakeya problem in three dimensions.\n\nFor more information please visit: https://www.simonsfoundation.org/2026/07/23/2026-fields-medals-awarded-to-four-of-worlds-top-mathematicians/",
+     "role": "Find every piece where a named person says what AI did in mathematics, who did it (people, AI systems, proof checkers), how it compares with human-only work, whether it is real or hype, or what it changes for industry"
+    },
+    {
+     "videoId": "hRpcWpAeWng",
+     "title": "Biggest Breakthroughs in Mathematics: 2025",
+     "channel": "Quanta Magazine",
+     "length": "19:40",
+     "published": "2025-12-18",
+     "description": "2025 marked a historic year in mathematics. Researchers solved a major case of Hilbert’s ambitious sixth problem, proved a sweeping new theorem about hyperbolic surfaces, and settled the longstanding three-dimensional Kakeya conjecture. Watch this year's Biggest Breakthroughs in Physics: https://youtu.be/CPoQkE9KaAY\n\n00:00 - Hilbert's Sixth Problem Solved\nIn a landmark achievement, mathematicians have put the laws of fluid dynamics on firmer mathematical footing. By proving how individual molecules create the complex motion of fluids, they've helped advance David Hilbert’s 125-year-old mathema",
+     "role": "Find every piece where a named person says what AI did in mathematics, who did it (people, AI systems, proof checkers), how it compares with human-only work, whether it is real or hype, or what it changes for industry"
+    },
+    {
+     "videoId": "NYM8TGA59gc",
+     "title": "Can AI Prove the Riemann Hypothesis? | Tudor Achim (Harmonic) | aboutlogic #20",
+     "channel": "aboutlogic",
+     "length": "40:37",
+     "published": "2026-09-09",
+     "description": "Can AI prove the Riemann Hypothesis? Tudor Achim, CEO of Harmonic and creator of Aristotle — the first AI to win IMO gold and solve Erdős problems using the Lean theorem prover — joins Deniz and Thorsten to discuss how mathematical superintelligence is transforming research, education, and the very nature of proof.\n\n00:00 \"Are mathematicians going to be redundant?\"\n00:16 Intro: Meet Tudor Achim (Harmonic)\n01:01 What is Aristotle? Formal reasoning in Lean\n03:32 Will AI make mathematicians redundant?\n05:24 Advice for math PhD students in the AI era\n06:47 Why trustworthy AI needs formal verificat",
+     "role": "Find every piece where a named person says what AI did in mathematics, who did it (people, AI systems, proof checkers), how it compares with human-only work, whether it is real or hype, or what it changes for industry"
+    },
+    {
+     "videoId": "KDzbCHuyRY0",
+     "title": "Testing AI on Unsolved Math — FrontierMath: Open Problems (WIP)",
+     "channel": "Epoch AI",
+     "length": "32:13",
+     "published": "2026-03-11",
+     "description": "Greg Burnham, Senior Researcher at Epoch AI, introduces the AI benchmark FrontierMath: Open Problems during an internal work-in-progress meeting. Open Problems is a collection of unsolved mathematics problems that have resisted serious attempts by professional mathematicians. If solved by AI systems, these problems would represent meaningful advances in human mathematical knowledge.\n\nThis presentation was part of an early internal discussion of the project, several months before its public release, but it provides a clear overview of the motivation and design of the benchmark.\n\nMore informatio",
+     "role": "Find every piece where a named person says what AI did in mathematics, who did it (people, AI systems, proof checkers), how it compares with human-only work, whether it is real or hype, or what it changes for industry"
+    },
+    {
+     "videoId": "Ya23XsjcjFc",
+     "title": "Daniel Litt (University of Toronto) -- Human Mathematicians in the Age of AI",
+     "channel": "Alvaro Lozano-Robledo",
+     "length": "19:57",
+     "published": "2026-08-07",
+     "description": "In this video, I interview Daniel Litt, who is an Assistant Professor at the University of Toronto. This interview was recorded on June 4, 2026.\n\nThis video is part of the \"Human Mathematicians in the Age of AI\" project, a collection of video interviews with human research mathematicians, math educators, and math students, about what the new developments in AI/LLM's in mathematics means for them, and about what changes if any we should be implementing in the near future. #math #interview #ai \n\n00:00 Intro\n00:05 Do you use AI tools?\n02:20 How do you feel about the growing role of AI in math?\n03",
+     "role": "Find every piece where a named person says what AI did in mathematics, who did it (people, AI systems, proof checkers), how it compares with human-only work, whether it is real or hype, or what it changes for industry"
+    },
+    {
+     "videoId": "EsR15-VXQIo",
+     "title": "Timothy Gowers Keynote: Can an AI Mathematician Be More Than Just a Black Box? | GOSIM Paris 2026",
+     "channel": "GOSIM Foundation",
+     "length": "20:38",
+     "published": "2026-05-25",
+     "description": "Weeks before OpenAI solved the 80-year-old Erdős planar unit distance problem, one of the world's greatest living mathematicians took the stage at GOSIM Paris to explore the future of AI in mathematics.\n\nHe discusses how AI is transforming research, the limitations of black-box systems, and what true human-AI collaboration in math could look like.\n\nSpeaker: Sir Timothy Gowers\nFields Medalist | Collège de France | University of Cambridge\nEvent: GOSIM Paris 2026 | Station F, Paris\n\n#SirTimothyGowers #FieldsMedalist #GOSIMParis2026 #AIMathematics #BlackBoxAI #ErdosProblem #OpenAIMath #AIKeynote",
+     "role": "Find every piece where a named person says what AI did in mathematics, who did it (people, AI systems, proof checkers), how it compares with human-only work, whether it is real or hype, or what it changes for industry"
+    },
+    {
+     "videoId": "G8HMa_tgM34",
+     "title": "Navier-Stokes, AI and the Future of Mathematics with Martin Hairer (2014 Fields Medal)",
+     "channel": "Tom Rocks Maths",
+     "length": "39:42",
+     "published": "2026-09-20",
+     "description": "Dr Tom Crawford talks to Prof. Martin Hairer about the role of Artificial Intelligence in the future of Mathematics - starting with what happened with Navier-Stokes and OpenAI...\n\nMartin's talk at the 13th HLF: https://www.youtube.com/watch?v=2OquT1Z8FFw\n\nOpenAI paper: https://tomrocksmaths.com/wp-content/uploads/2026/09/navier-stokes.pdf\n\nMillennium Prize problem statement: https://tomrocksmaths.com/wp-content/uploads/2026/09/clay_navier-stokes.pdf\n\nMartin Hairer received the Fields Medal in 2014 for his work on Stochastic PDEs. \n\nDr Tom Crawford teaches undergraduate Maths at the University ",
+     "role": "Find every piece where a named person says what AI did in mathematics, who did it (people, AI systems, proof checkers), how it compares with human-only work, whether it is real or hype, or what it changes for industry"
+    },
+    {
+     "videoId": "nOrep8CAynk",
+     "title": "Did AI Just Break RSA Encryption? Here’s What We Know",
+     "channel": "Ryan McBeth",
+     "length": "8:42",
+     "published": "2026-11-30",
+     "description": "Get my Christmas Sweater here: https://www.bunkerbranding.com/collections/ryan-mcbeth-holiday-collection\n\nVideo links and Lizzo Encryption available here: https://ryanmcbeth.substack.com\n\nDid AI just break RSA-2048 encryption—or are people turning a rumor into an internet emergency?\n\nIn this video, I explain what RSA does, why it helps protect online banking, encrypted email and software updates, and what a real breakthrough could mean for you.\n\nWe also look at P versus NP, the difference between a theoretical discovery and a practical attack, and why breaking RSA would not automatically break",
+     "role": "Find every piece where a named person says what AI did in mathematics, who did it (people, AI systems, proof checkers), how it compares with human-only work, whether it is real or hype, or what it changes for industry"
+    },
+    {
+     "videoId": "LJjfHX-kEOE",
+     "title": "OpenAI Cracks Erdős Maths Problem After 80 Years | Vantage on Firstpost | 4K",
+     "channel": "Firstpost",
+     "length": "6:03",
+     "published": "2026-05-22",
+     "description": "A new AI breakthrough from OpenAI has reportedly solved a long-standing discrete geometry problem first posed by mathematician Paul Erdős, which challenged experts for over 80 years. The problem asks how to arrange points on a plane so that the maximum number of pairs are exactly one unit apart. Instead of brute force, the model combined ideas from different branches of mathematics, including algebraic number theory, to discover a new infinite family of optimal arrangements. Mathematicians have reportedly verified the result, suggesting AI is beginning to contribute original insights in advanc",
+     "role": "Find every piece where a named person says what AI did in mathematics, who did it (people, AI systems, proof checkers), how it compares with human-only work, whether it is real or hype, or what it changes for industry"
+    },
+    {
+     "videoId": "xlXIi6GZNGY",
+     "title": "⚡️Math Olympiad gold medalist explains OpenAI and Google DeepMind IMO Gold Performances",
+     "channel": "Latent Space",
+     "length": "33:07",
+     "published": "2025-07-24",
+     "description": "Math Olympiad gold medalist explains OpenAI and Google DeepMind IMO Gold Performances\n\n&nbsp;https://frontiermath-symposium.epoch.ai/\nhttps://epoch.ai/frontiermath/tier-4\nhttps://news.smol.ai/issues/25-07-21-imo-gold\n\n*My Story about Math and AI*\nI had the passion for math when I was young. Bedtime story → math problems.\nGrew up doing math competition, won a few gold medals in different math olympiads like CMO\nWent to Peking University, one of the top students and graduated with the highest honor, student of the year.\nWent to UC Berkeley for my phd and finished in 2 years, which makes me the f",
+     "role": "Find every piece where a named person says what AI did in mathematics, who did it (people, AI systems, proof checkers), how it compares with human-only work, whether it is real or hype, or what it changes for industry"
+    },
+    {
+     "videoId": "PjGlt3y-Nco",
+     "title": "How did they crack the Riemann Hypothesis? - Numberphile",
+     "channel": "Numberphile",
+     "length": "26:32",
+     "published": "2026-11-23",
+     "description": "Featuring Jon Keating from the University of Oxford. More links & stuff in full description below ↓↓↓\n\nNumberphile AI videos: https://www.youtube.com/playlist?list=PLVsSL1XVSphg\n\nOur initial Riemann reaction video: https://youtu.be/sMZMpsHeFKc\n\nLevent Alpöge statement on his AI proof: https://alpo.ge/remark.pdf\nThe Alessandro Maria Masullo paper: https://math216.wordpress.com/wp-content/uploads/2026/11/the-music-of-the-primes.pdf\n\nAlso on Numberphile...\nThe Key to the Riemann Hypothesis (Jon Keating and those L-Functions):  ⁠https://youtu.be/VTveQ1ndH1c\nRiemann Hypothesis (Edward Frenkel):  ⁠h",
+     "role": "Find every piece where a named person says what AI did in mathematics, who did it (people, AI systems, proof checkers), how it compares with human-only work, whether it is real or hype, or what it changes for industry"
+    },
+    {
+     "videoId": "bgONnPA8QU8",
+     "title": "How AI could be coming for your bank account | BBC News",
+     "channel": "BBC News",
+     "length": "15:56",
+     "published": "2026-11-27",
+     "description": "The Bank of England governor has raised concerns that AI models may becoming advanced enough to break through the encryption used to safeguard financial systems across the world.\n\nOne leading computer scientist blogged this week that he is \"virtually certain\" the labs are already \"sitting on bombshells\" that threaten the banking industry. So far, there's no evidence. But companies are being urged to prepare for the more distant arrival of quantum computing, and the dangers it will bring.\n\nIn this video:\n0:00 - How new AI models could threaten the financial system\n3:18 - How encryption for fina",
+     "role": "Find every piece where a named person says what AI did in mathematics, who did it (people, AI systems, proof checkers), how it compares with human-only work, whether it is real or hype, or what it changes for industry"
+    },
+    {
+     "videoId": "elXsQ9xP6g4",
+     "title": "AI advances may threaten RSA encryption before quantum computing",
+     "channel": "Kevin Curran",
+     "length": "7:12",
+     "published": "2026-11-28",
+     "description": "My interview with CNN about concerns that advancements in AI-driven mathematics could pose a threat to RSA encryption before quantum computers do.",
+     "role": "Find every piece where a named person says what AI did in mathematics, who did it (people, AI systems, proof checkers), how it compares with human-only work, whether it is real or hype, or what it changes for industry"
+    },
+    {
+     "videoId": "kMB8WeXrkQM",
+     "title": "AI Progress Is ‘Absolutely Frightening’ | Fields Medal Winner James Maynard",
+     "channel": "Times Radio",
+     "length": "8:28",
+     "published": "2026-09-17",
+     "description": "“The people who sound like they’re talking from a sci-fi novel have been making much more accurate predictions.”\n\nMathematician James Maynard says he once dismissed dramatic predictions about AI as science fiction but its rapid advances have proved him “consistently wrong”.\n\nJames Maynard was speaking to Dominic O'Connell on The Times at One. Listen live every Monday-Thursday, 1-2pm.\n\nRead the best of our journalism: https://www.thetimes.com/\nListen live to Times Radio: https://www.thetimes.com/radio/live\nSubscribe to The Times and The Sunday Times YouTube channel: https://www.youtube.com/subs",
+     "role": "Find every piece where a named person says what AI did in mathematics, who did it (people, AI systems, proof checkers), how it compares with human-only work, whether it is real or hype, or what it changes for industry"
+    },
+    {
+     "videoId": "c79PsbkHw4A",
+     "title": "Has a Millennium Prize Problem been solved by AI?",
+     "channel": "Stand-up Maths",
+     "length": "23:29",
+     "published": "2026-09-21",
+     "description": "Want more of the Matt tries to go on vacation saga, come right this way:\nhttps://youtube.com/playlist?list=PLAM2CyOxpaIo&si=0l3U1rKdBv0Vw3mX\n\nThe initial Tristan Buckmaster post on Mastodon: https://mastodon.social/@tristanbuckmaster/117233413705701198\n\nOpenAI announcement about Navier Stokes: \nhttps://openai.com/index/navier-stokes-solution/\n\nThe Clay Mathematics Institute page for Navier Stokes: https://www.claymath.org/millennium/navier-stokes-equation/\n\nGrant's comments are on the end of his latest 3blue1brown video: https://youtu.be/Nbwv5wHQoj0?t=2757\n\nAnd you can read him on Terry's blog",
+     "role": "Find every piece where a named person says what AI did in mathematics, who did it (people, AI systems, proof checkers), how it compares with human-only work, whether it is real or hype, or what it changes for industry"
+    },
+    {
+     "videoId": "1r7OD-izBS0",
+     "title": "Innovation & Impact Episode 13: \"The Future of Reasoning with Byron Cook\" | Penn Engineering",
+     "channel": "Penn Engineering",
+     "length": "24:52",
+     "published": "2026-10-06",
+     "description": "On this episode, Dean Vijay Kumar is joined by Byron Cook, Vice President and Distinguished Scientist of the Automated Reasoning Group at Amazon Web Services and Professor at University College London. Cook is a computer scientist and pioneer in automated reasoning whose work sits at the intersection of theory, software and artificial intelligence. \n\nTheir conversation examines the evolving relationship between people and intelligent machines, from the challenges of ensuring that increasingly autonomous systems behave as intended to the ways AI is changing software development and problem-solv",
+     "role": "Find every piece where a named person says what AI did in mathematics, who did it (people, AI systems, proof checkers), how it compares with human-only work, whether it is real or hype, or what it changes for industry"
+    },
+    {
+     "videoId": "K05Dh-QjM8c",
+     "title": "AI That Designs Its Own Chips: Ricursive's Anna Goldie and Azalia Mirhoseini",
+     "channel": "Sequoia Capital",
+     "length": "10:38",
+     "published": "2026-05-06",
+     "description": "At AI Ascent 2026, Anna Goldie and Azalia Mirhoseini, co-founders of Ricursive Intelligence, introduce the company and the thesis behind it: AI should design the chips that train AI. The two have spent the last decade building the foundations for this together at Google Brain, DeepMind, Anthropic, and Stanford,  including AlphaChip, the deep reinforcement learning system that has shipped on the last four generations of Google's TPUs. They walk through Ricursive Intelligence's three-phase plan: first, accelerating chip design with AI tools that run a hundred thousand times faster than today's c",
+     "role": "Find every piece where a named person says what AI did in mathematics, who did it (people, AI systems, proof checkers), how it compares with human-only work, whether it is real or hype, or what it changes for industry"
+    },
+    {
+     "videoId": "DWMZYqS79VA",
+     "title": "Demis Hassabis: How AI Solves Impossible Problems",
+     "channel": "Intelligence Squared",
+     "length": "13:54",
+     "published": "2026-10-15",
+     "description": "Watch the full discussion on Intelligence Squared+: https://www.intelligencesquaredplus.com/videos/demis-hassabis-and-sebastian-mallaby-on-the-quest-for-agi-free?utm_source=youtube&utm_medium=description&utm_campaign=hassabis_2\n\nWhat does the future of AI – near or distant – really look like? Can it fulfil its infinite promise and drive breakthroughs in medicine, science and daily life? Or is the danger steadily outweighing the benefits?\n\nNobel Prize-winning Google DeepMind co-founder Demis Hassabis joins Sebastian Mallaby, author of The Infinity Machine, to discuss the rocky and rapidly accel",
+     "role": "Find every piece where a named person says what AI did in mathematics, who did it (people, AI systems, proof checkers), how it compares with human-only work, whether it is real or hype, or what it changes for industry"
+    },
+    {
+     "videoId": "GXTC-G_oOtQ",
+     "title": "Has AI Solved Math's Pinnacle Problem? | World Science Festival",
+     "channel": "World Science Festival",
+     "length": "3:01",
+     "published": "2026-11-20",
+     "description": "In partnership with human mathematician Levent Alpöge, Anthropic’s Claude may have solved a nearly two-century-old problem that has been widely regarded as the most difficult challenge in all of mathematics: the Riemann Hypothesis, formulated by Bernhard Riemann in 1859. If so, this would tower above all other AI achievements in mathematics, suggesting a capacity far beyond what most scientists had imagined possible.\n\nThis program is part of the Rethinking Reality series, supported by the John Templeton Foundation. \n\nABOUT WORLD SCIENCE FESTIVAL: \nThe World Science Festival (WSF) is a multimed",
+     "role": "Find every piece where a named person says what AI did in mathematics, who did it (people, AI systems, proof checkers), how it compares with human-only work, whether it is real or hype, or what it changes for industry"
+    }
+   ]
+  }
+ ]
+}
