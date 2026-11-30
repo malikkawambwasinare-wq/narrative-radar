@@ -150,6 +150,9 @@ def write(by_name):
             tr = [{"id": by_name[x["track"]], "fit": x["fit"]} for x in m["tracks"] if x["track"] in by_name]
             if not tr or b - a < 8:
                 continue
+            # A real person with a stake or expertise; no AI narrators or nameless voice-overs.
+            if re.search(r"gemini notebook|notebooklm|ai[- ]generated|ai narrator", f"{m['speaker']} {m['credential']}", re.I) or re.fullmatch(r"(unnamed )?narrator", m["speaker"].strip(), re.I):
+                continue
             out.append({"id": f"{v['id']}-{i}", "video": v["id"], "channel": v["channel"], "title": v["title"], "published": v["published"],
                         "start": max(0, a - 1), "end": b + 1, "speaker": m["speaker"], "credential": m["credential"],
                         "practises": m["practises"], "line": m["line"], "gist": m["gist"], "kind": m["kind"], "horizon": m.get("horizon", ""), "tracks": tr,
