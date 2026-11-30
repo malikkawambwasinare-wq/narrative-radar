@@ -14,7 +14,10 @@ for f in $(gh api repos/$R/contents/tracking --jq '.[] | select(.name | endswith
   gh api "repos/$R/contents/tracking/$f" -H "Accept: application/vnd.github.raw" > "tracking/.$f.tmp" && mv "tracking/.$f.tmp" "tracking/$f"
 done
 echo "-- desk moments"
+# A one-day hold (watch/.hold-moments-YYYY-MM-DD) frees the budget for a new evening.
+if [ -f "watch/.hold-moments-$(date +%F)" ]; then echo "held today"; else
 python3 scripts/moments.py --per 3
+fi
 python3 -c "import sys; sys.argv=['x']; sys.path.insert(0,'scripts'); import update_series as U; print('moments.json', U.gh_put('tracking/moments.json','tracking/moments.json','Desk moments (daily)'))"
 echo "-- evenings"
 python3 scripts/update_series.py --per 2
