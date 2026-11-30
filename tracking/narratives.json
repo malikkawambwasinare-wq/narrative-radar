@@ -149,6 +149,34 @@
    ]
   },
   {
+   "id": "fx-usdjpy",
+   "kind": "story",
+   "name": "The yen: what the people who move it are saying",
+   "line": "The Bank of Japan, Japan's finance ministry, the US Treasury and the strategists who trade it, on dollar-yen.",
+   "cat": "money",
+   "queries": [
+    "yen intervention Katayama Mimura",
+    "Bank of Japan Ueda yen",
+    "Bessent yen",
+    "dollar yen strategist outlook",
+    "yen carry trade"
+   ],
+   "match": [
+    [
+     "yen",
+     "jpy",
+     "usd/jpy",
+     "usdjpy",
+     "dollar-yen",
+     "bank of japan",
+     "boj",
+     "ueda",
+     "katayama",
+     "mimura"
+    ]
+   ]
+  },
+  {
    "id": "ai-cyber",
    "kind": "story",
    "name": "Has AI already armed the hackers?",
