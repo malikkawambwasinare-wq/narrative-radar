@@ -626,7 +626,17 @@ function render() {
   app.innerHTML = state.view === "door" ? door() : state.view === "sorting" ? sorting(state.story) : state.view === "thread" ? threadView(state.story) : state.view === "track" ? trackView(state.story) : state.view === "library" ? library() : series(state.story);
   window.scrollTo({ top: keep });
   dockSync(); musicLevel();
+  // The address names the open story, so a link like #usdjpy-voices opens it (Malik, 2026-11-30).
+  const want = state.view === "series" && state.story ? "#" + state.story : "";
+  if (location.hash !== want) history.replaceState(null, "", location.pathname + location.search + want);
 }
+function fromHash() {
+  const id = decodeURIComponent(location.hash.slice(1));
+  if (id && findS(id)) { stop(); state.view = "series"; state.story = id; return true; }
+  if (!id && state.view === "series") { stop(); state.view = "door"; state.story = null; return true; }
+  return false;
+}
+addEventListener("hashchange", () => { if (fromHash()) render(); });
 const topBar = back => `<div class="top">
   <div class="brand"><span class="orb" aria-hidden="true"></span>Story Evenings</div>
   <div style="display:flex;gap:8px;align-items:center">
@@ -1283,6 +1293,7 @@ document.addEventListener("click", ev => {
 document.addEventListener("pointerdown", () => { if (state.sound && !music) { musicStart(); musicLevel(); } }, { once: true, capture: true });
 document.addEventListener("keydown", ev => { if ((ev.key === "Enter" || ev.key === " ") && ev.target.matches(".turn[data-seg]")) { ev.preventDefault(); threadStart(+ev.target.dataset.seg); } else if ((ev.key === "Enter" || ev.key === " ") && ev.target.matches("[data-one]")) { ev.preventDefault(); playOne(ev.target.dataset.one); } else if ((ev.key === "Enter" || ev.key === " ") && ev.target.matches("[data-moment]")) { ev.preventDefault(); ev.target.click(); } });
 document.addEventListener("change", ev => { if (ev.target.id === "skipseen") { state.skipSeen = ev.target.checked; store.set("skipSeen", state.skipSeen); render(); } });
+fromHash();
 render();
 // Ready before the first tap, so that tap is the one that plays; but only once
 // the page has painted, so the first screen is never held up by YouTube.
