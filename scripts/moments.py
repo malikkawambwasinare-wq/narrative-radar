@@ -36,7 +36,7 @@ ONLY = [a for a in sys.argv[1:] if not a.startswith("--") and a not in (MODEL, s
 # Original outlets and the shows people already watch rank first; a re-upload never does.
 OUTLETS = re.compile(r"bloomberg|cnbc|yahoo finance|reuters|wall street journal|wsj|financial times|schwab|fox business|bbc|"
                      r"the economist|new york times|marketwatch|barron|morningstar|all-in|prof g|diary of a ceo|lex|"
-                     r"motley fool|seeking alpha|bnn|sky news|abc news|cbs|nbc", re.I)
+                     r"motley fool|seeking alpha|bnn|sky news|abc news|cbs|nbc|arirang|cna|channel newsasia|nikkei|dw news|al jazeera|france 24|ndtv|et now|cnbc-tv18|cgtn|citizen tv|ntv kenya|ktn|business day|arise news|bloomberg quicktake|associated press|ap news", re.I)
 
 
 def secs(mmss):
