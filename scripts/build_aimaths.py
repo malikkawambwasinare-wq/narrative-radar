@@ -144,8 +144,6 @@ eps = [
      "Now and later: aircraft, chips and medical devices, checked by the same proof tools."),
    P("wCRzZ0ccP_0", "03:08", "Physics next: an AI-assisted cosmic-strings result", "Matt O'Dowd · PBS Space Time, astrophysicist",
      "Later: the same methods move from pure maths into physics."),
-   P("Bk1_7z20vnA", "05:35", "AI doing the research on AI", "Rowland Manthorpe · Sky News",
-     "Later: the loop that makes every other industry move faster."),
    P("1KitV-zjy18", "02:41", "The career crisis for young mathematicians", "Sky News",
      "Now: PhD students asking whether the job still exists."),
    P("Ya23XsjcjFc", "06:20", "What maths looks like in 2030", "Daniel Litt · University of Toronto",
@@ -156,14 +154,12 @@ eps = [
 # Industry voices watched last (watched on a later pass); slot them in when present.
 extra = []
 for vid, start, name, role, why in [
-    ("1r7OD-izBS0", None, "Proofs inside Amazon's cloud", "Byron Cook · AWS, Automated Reasoning", "Now: the same kind of checking guards cloud security and AI answers."),
-    ("K05Dh-QjM8c", None, "AI that designs its own chips", "Anna Goldie and Azalia Mirhoseini · Ricursive, ex-AlphaChip", "Now and later: chip layout as a maths search problem."),
-    ("DWMZYqS79VA", None, "How AI solves impossible problems", "Demis Hassabis · CEO, Google DeepMind", "Later: from maths to drug discovery and materials."),
+    ("1r7OD-izBS0", "06:24", "Checking what AI agents write", "Byron Cook · AWS, Automated Reasoning", "Now: the proof methods behind maths checking now guard cloud security and AI agents' code."),
+    ("K05Dh-QjM8c", "06:15", "The \"designless\" chip era", "Azalia Mirhoseini · co-founder, Ricursive (ex-Google AlphaChip)", "Now and later: chip layout as a maths search problem."),
+    ("DWMZYqS79VA", "06:08", "AI as a general problem solver", "Demis Hassabis · CEO, Google DeepMind", "Later: from maths to drug discovery and materials."),
 ]:
     if have(vid):
-        ps = [p for p in W[vid]["watch"]["pieces"] if p.get("on_subject") == "yes"]
-        if ps:
-            extra.append(P(vid, ps[0]["start"], name, role, why))
+        extra.append(P(vid, start, name, role, why))
 eps[5]["videos"][5:5] = extra
 
 n = sum(len(e["videos"]) for e in eps)
@@ -174,6 +170,8 @@ series = {"id": "ai-maths", "cat": "world", "region": "world", "g": "g3", "glow"
   "claim": "AI is now producing real mathematics, but who understands it, who gets credit, and what it unlocks are still open.",
   "born": 2024, "watched": len(W), "eps": eps,
   "deeper": [
+   {"id": "Bk1_7z20vnA", "start": 335, "end": 537, "channel": "Sky News", "label": "AI doing the research on AI", "why": "Rowland Manthorpe on the loop that speeds everything else up"},
+   {"id": "c79PsbkHw4A", "start": 983, "end": 1395, "channel": "Stand-up Maths", "label": "AI against human mathematics", "why": "Matt Parker weighs the Navier-Stokes claim and the drama around it"},
    {"id": "PjGlt3y-Nco", "start": 709, "end": 1013, "channel": "Numberphile", "label": "Claude went back to an idea from 1850", "why": "Jon Keating on how the AI's Riemann proof actually works"},
    {"id": "sVEcpLAVykg", "start": 1424, "end": 1644, "channel": "Hard Fork", "label": "The shift to \"big maths\"", "why": "Tao on what a maths team looks like now"},
    {"id": "PjGlt3y-Nco", "start": 1411, "end": 1575, "channel": "Numberphile", "label": "Next target: Birch and Swinnerton-Dyer", "why": "What falls next, and why it matters to cryptography"},
