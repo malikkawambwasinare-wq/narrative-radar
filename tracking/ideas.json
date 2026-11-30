@@ -10,12 +10,18 @@
    "question": "Which countries' governments, central banks or state funds are stepping in to support their stock market, banks or economy, and how: cutting or changing interbank and policy rates, injecting liquidity (repo, reserve requirements), state funds buying shares, rescue or stimulus packages, limits on selling. Name the country, the body, the tool, the size, and what the market did.",
    "seed": "Malik, 30 Nov 2026: an area of focus for this week, e.g. a central bank changing its interbank funding rates to support the market.",
    "queries": [
-    "central bank cuts interbank rate liquidity injection",
-    "government support stock market rescue",
-    "state fund buys stocks national team",
-    "central bank emergency rate cut markets",
-    "stimulus package stock market rally government",
-    "reserve requirement ratio cut banks liquidity"
+    "central bank rate decision",
+    "central bank liquidity injection",
+    "PBOC liquidity stocks",
+    "China stimulus stocks",
+    "rate cut stocks rally",
+    "government intervene stock market",
+    "interbank rate",
+    "repo rate cut",
+    "reserve requirement ratio cut",
+    "Bank Indonesia OR RBI OR Bank of Korea rate decision",
+    "stock market support measures",
+    "stimulus package economy"
    ],
    "match": [
     [
