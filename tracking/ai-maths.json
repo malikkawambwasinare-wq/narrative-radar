@@ -1,0 +1,409 @@
+{
+ "id": "ai-maths",
+ "name": "AI is doing new maths: what's real, who did it, what it changes",
+ "line": "AI-assisted proofs (Riemann, Navier-Stokes, Erdős), the teams behind them, the mathematicians judging them, and what they change for encryption, software, chips and science.",
+ "cat": "world",
+ "checked": "2026-11-30T23:12:13.989094+00:00",
+ "videos": [
+  {
+   "id": "3pY6OqWFTQc",
+   "title": "The Riemann Hypothesis in 7 Levels (And How AI May Have Solved It)",
+   "channel": "CURION",
+   "published": "2026-11-30",
+   "length": "10:40",
+   "found": "2026-11-30T23:12:13Z"
+  },
+  {
+   "id": "jb6DXFEb-e4",
+   "title": "17.4M Lines → 76K: Stickman vs. the AI Riemann Hypothesis \"Proof\"",
+   "channel": "Owen Jiang",
+   "published": "2026-11-30",
+   "length": "17:30",
+   "found": "2026-11-30T23:12:13Z"
+  },
+  {
+   "id": "axWen31Obrc",
+   "title": "Character.ai Bankruptcy Sale, UK MPs Ask Anthropic for METR Report, Tao's Big Math | AI Daily News",
+   "channel": "AI Daily News",
+   "published": "2026-11-30",
+   "length": "8:47",
+   "found": "2026-11-30T23:12:13Z"
+  },
+  {
+   "id": "3wEWAx9YEok",
+   "title": "Full clip: How Do You Verify a Lean Proof? Independent Kernels Now Cross-Check It",
+   "channel": "AI & Tech HQ",
+   "published": "2026-11-30",
+   "length": "4:04",
+   "found": "2026-11-30T23:12:13Z"
+  },
+  {
+   "id": "5-m7s3XfSBk",
+   "title": "Gemini 4 Discovered Quantum Algorithms — Then Lean Verified the Math",
+   "channel": "TechBug 🌐",
+   "published": "2026-11-30",
+   "length": "6:42",
+   "found": "2026-11-30T23:12:13Z"
+  },
+  {
+   "id": "IX9mD-sxzVE",
+   "title": "Riemann: AI-Assisted Proof, Lean Verification and a Human Draft",
+   "channel": "CosmoX",
+   "published": "2026-11-30",
+   "length": "7:58",
+   "found": "2026-11-30T23:12:13Z"
+  },
+  {
+   "id": "N4QMCjSNHiM",
+   "title": "How AI successfully cracked RSA-2048 encryption",
+   "channel": "The Edge of Knowing",
+   "published": "2026-11-30",
+   "length": "4:57",
+   "found": "2026-11-30T23:12:13Z"
+  },
+  {
+   "id": "u9Kb5DIcq_M",
+   "title": "Did Anthropic AI Crack Encryption? The Truth Behind the Panic",
+   "channel": "Quantum Synergy",
+   "published": "2026-11-30",
+   "length": "8:03",
+   "found": "2026-11-30T23:12:13Z"
+  },
+  {
+   "id": "sb8ojble7L0",
+   "title": "Claude AI Proved the $1,000,000 Riemann Hypothesis. Why Doesn't It Count?",
+   "channel": "The Dumb Question Club",
+   "published": "2026-11-30",
+   "length": "5:07",
+   "found": "2026-11-30T23:12:13Z"
+  },
+  {
+   "id": "0_1qeAzh5P4",
+   "title": "The Anthropic Encryption Rumor Is Weirder Than It Seems",
+   "channel": "Profit Thickens",
+   "published": "2026-11-30",
+   "length": "18:48",
+   "found": "2026-11-30T23:12:13Z"
+  },
+  {
+   "id": "9Ptl9ST2RX8",
+   "title": "Did AI Just Break Encryption? Silicon Valley to Central Banks",
+   "channel": "Global Analysis",
+   "published": "2026-11-30",
+   "length": "3:03",
+   "found": "2026-11-30T23:12:13Z"
+  },
+  {
+   "id": "vlWp4g6PrS8",
+   "title": "Can AI Break Encryption? The Bombshell Lab Rumor",
+   "channel": "The Why Lantern",
+   "published": "2026-11-30",
+   "length": "15:57",
+   "found": "2026-11-30T23:12:13Z"
+  },
+  {
+   "id": "161H4Poa1GQ",
+   "title": "Did AI Just Crack RSA-2048? What's Real and What Would Be the Consequences?",
+   "channel": "Forward Pass",
+   "published": "2026-11-30",
+   "length": "5:32",
+   "found": "2026-11-30T23:12:13Z"
+  },
+  {
+   "id": "QTYYs9_WZsI",
+   "title": "AI vs RSA Encryption: Is Q-Day Already Here?",
+   "channel": "Ai with Prathmesh",
+   "published": "2026-11-30",
+   "length": "12:05",
+   "found": "2026-11-30T23:12:13Z"
+  },
+  {
+   "id": "Qn-JwsFGVks",
+   "title": "Google's AI Wrote Six Math Papers in One Day — No Human Checked Them",
+   "channel": "The Impossible Lab",
+   "published": "2026-11-30",
+   "length": "12:54",
+   "found": "2026-11-30T23:12:13Z"
+  },
+  {
+   "id": "nU7rVSde8Sc",
+   "title": "Did AI Just Crack RSA? The Rumour vs the Maths #AI #RSA",
+   "channel": "Cubbbix",
+   "published": "2026-11-30",
+   "length": "3:31",
+   "found": "2026-11-30T23:12:13Z"
+  },
+  {
+   "id": "kpv3-6XHu8Y",
+   "title": "Did AI Labs Break RSA? What It Would Mean If True",
+   "channel": "Jerry the Martian",
+   "published": "2026-11-30",
+   "length": "7:30",
+   "found": "2026-11-30T23:12:13Z"
+  },
+  {
+   "id": "t1o4SCoZmXc",
+   "title": "Claude's Riemann Proof: Is Encryption Still Safe?",
+   "channel": "Renewed Mind",
+   "published": "2026-11-30",
+   "length": "9:30",
+   "found": "2026-11-30T23:12:13Z"
+  },
+  {
+   "id": "1f4ssqeqKN8",
+   "title": "AI Math Crisis: When Proofs Need a Machine Checker",
+   "channel": "CompromisedSecurity",
+   "published": "2026-11-29",
+   "length": "12:02",
+   "found": "2026-11-30T23:12:13Z"
+  },
+  {
+   "id": "aBhgOwro4IE",
+   "title": "How AI Actually Thinks: Zero Words, Hallucinations, Diffusion & The Math Singularity",
+   "channel": "Light Stories",
+   "published": "2026-11-29",
+   "length": "10:17",
+   "found": "2026-11-30T23:12:13Z"
+  },
+  {
+   "id": "CV96uKxw8rQ",
+   "title": "The 167-Year-Old Math Problem an AI Just Helped Crack (Riemann Hypothesis Explained)",
+   "channel": "STEM HQ",
+   "published": "2026-11-29",
+   "length": "9:46",
+   "found": "2026-11-30T23:12:13Z"
+  },
+  {
+   "id": "M8vRBV6hWfk",
+   "title": "Goldbach in Lean: the 2013 Proof a Kernel Can Now Check",
+   "channel": "AI Science Now",
+   "published": "2026-11-29",
+   "length": "7:23",
+   "found": "2026-11-30T23:12:13Z"
+  },
+  {
+   "id": "zlzKCrri5Yc",
+   "title": "AI Riemann Hypothesis Proof: Who Solved It, and Is It Verified?",
+   "channel": "Internet MythBusters",
+   "published": "2026-11-29",
+   "length": "14:49",
+   "found": "2026-11-30T23:12:13Z"
+  },
+  {
+   "id": "DcDmke0yZ8U",
+   "title": "AI disproved an 80-year-old Erdős conjecture. What did it actually do?",
+   "channel": "Breakthroughs With AI",
+   "published": "2026-11-29",
+   "length": "9:18",
+   "found": "2026-11-30T23:12:13Z"
+  },
+  {
+   "id": "MbmP5yP1yeY",
+   "title": "Could AI Break RSA Before Quantum Computers?",
+   "channel": "Stories of Time",
+   "published": "2026-11-29",
+   "length": "7:53",
+   "found": "2026-11-30T23:12:13Z"
+  },
+  {
+   "id": "5AmNUJ_4jJ4",
+   "title": "[2026-11-29] Terence Tao Calls Big Tech's AI Math Proofs 'Toxic Waste' | Daily_Daily",
+   "channel": "Daily_Daily",
+   "published": "2026-11-28",
+   "length": "3:20",
+   "found": "2026-11-30T23:12:13Z"
+  },
+  {
+   "id": "p4par17lUqQ",
+   "title": "Mathematician Tao Criticizes Tech Firms' AI Outputs | AI News Today 28 Nov 2026",
+   "channel": "IBI Artificial Intelligence News",
+   "published": "2026-11-28",
+   "length": "4:43",
+   "found": "2026-11-30T23:12:13Z"
+  },
+  {
+   "id": "MOJp0_LJhUM",
+   "title": "Terence Tao: AI Is Rewriting the Rules of a Math Career",
+   "channel": "AI Signal",
+   "published": "2026-11-28",
+   "length": "11:00",
+   "found": "2026-11-30T23:12:13Z"
+  },
+  {
+   "id": "4VX7F6Jof94",
+   "title": "AI Claims a New Answer to a 1950 Math Puzzle",
+   "channel": "Ripple Case",
+   "published": "2026-11-28",
+   "length": "9:10",
+   "found": "2026-11-30T23:12:13Z"
+  },
+  {
+   "id": "l-q0AIovjKo",
+   "title": "Rumors Say OpenAI or Anthropic Cracked the Math Behind RSA Encryption",
+   "channel": "AI Wire Daily",
+   "published": "2026-11-28",
+   "length": "3:06",
+   "found": "2026-11-30T23:12:13Z"
+  },
+  {
+   "id": "sVEcpLAVykg",
+   "title": "How A.I. Is Transforming Mathematics | Interview With Terence Tao",
+   "channel": "Hard Fork",
+   "published": "2026-11-27",
+   "length": "41:45",
+   "found": "2026-11-30T23:12:13Z"
+  },
+  {
+   "id": "_QrOsytFmZ8",
+   "title": "Why AI Still Can't Solve This 1937 Collatz Math Problem",
+   "channel": "Proof Machine",
+   "published": "2026-11-27",
+   "length": "7:03",
+   "found": "2026-11-30T23:12:13Z"
+  },
+  {
+   "id": "8YUatbz34zI",
+   "title": "How AI Math Proofs Are Verified (Lean Explained)",
+   "channel": "Digital Videos",
+   "published": "2026-11-26",
+   "length": "6:01",
+   "found": "2026-11-30T23:12:13Z"
+  },
+  {
+   "id": "tXnAoTzj3Y8",
+   "title": "Math problems AI has solved",
+   "channel": "Leonard Branch",
+   "published": "2026-11-26",
+   "length": "3:40",
+   "found": "2026-11-30T23:12:13Z"
+  },
+  {
+   "id": "Qp6rdVScEpo",
+   "title": "Did AI Just Crack the Riemann Hypothesis? How We Got Here",
+   "channel": "FjordScale",
+   "published": "2026-11-26",
+   "length": "11:57",
+   "found": "2026-11-30T23:12:13Z"
+  },
+  {
+   "id": "ErvwqxFZDqc",
+   "title": "Tao warned about viral AI math in September. Then came Riemann.",
+   "channel": "The Daily Diff",
+   "published": "2026-11-24",
+   "length": "5:09",
+   "found": "2026-11-30T23:12:13Z"
+  },
+  {
+   "id": "J-t8wP3eXzc",
+   "title": "Did AI Actually Solve a Millennium Prize Problem?",
+   "channel": "Mathora",
+   "published": "2026-11-23",
+   "length": "18:13",
+   "found": "2026-11-30T23:12:13Z"
+  },
+  {
+   "id": "zqzk43bSdDI",
+   "title": "We've been asking: “What if AI solved the Riemann Hypothesis?”",
+   "channel": "3Blue1Brown",
+   "published": "2026-11-22",
+   "length": "13:39",
+   "found": "2026-11-30T23:12:13Z"
+  },
+  {
+   "id": "tbP5xiDwdlI",
+   "title": "When AI Claims a Math Proof, What Does Lean Actually Check?",
+   "channel": "Bit & Why",
+   "published": "2026-11-21",
+   "length": "5:08",
+   "found": "2026-11-30T23:12:13Z"
+  },
+  {
+   "id": "yUoezeDBhD0",
+   "title": "The Strange Problem With AI-Generated Mathematical Proofs",
+   "channel": "Ellie Sleightholm",
+   "published": "2026-11-21",
+   "length": "17:09",
+   "found": "2026-11-30T23:12:13Z"
+  },
+  {
+   "id": "IcFwj82uPh4",
+   "title": "Everyone Trusted the Grid for 80 Years. Then an AI Proved Erdős Wrong!",
+   "channel": "Edge of Math",
+   "published": "2026-11-20",
+   "length": "25:06",
+   "found": "2026-11-30T23:12:13Z"
+  },
+  {
+   "id": "_AE2f3U2z9A",
+   "title": "Machines That Prove: How AI Started Settling Open Math Problems",
+   "channel": "Signals of Innovation",
+   "published": "2026-11-12",
+   "length": "1:00:01",
+   "found": "2026-11-30T23:12:13Z"
+  },
+  {
+   "id": "a518yfNBA1E",
+   "title": "AI Solved an 80-Year-Old Conjecture. Here Is What They Won't Tell You.",
+   "channel": "Teraspec",
+   "published": "2026-11-11",
+   "length": "10:00",
+   "found": "2026-11-30T23:12:13Z"
+  },
+  {
+   "id": "ENhHv_VCDL0",
+   "title": "Can AI Break Encryption Before Quantum Computers? | The Future of Cryptography",
+   "channel": "Destination Certification",
+   "published": "2026-11-11",
+   "length": "21:48",
+   "found": "2026-11-30T23:12:13Z"
+  },
+  {
+   "id": "s7YzdsGx09Q",
+   "title": "[5/30 01:00 UTC] WSJ AI solves 80-year Erdős problem / Samsung AI bonus labor dispute…",
+   "channel": "Koy",
+   "published": "2026-11-10",
+   "length": "6:34",
+   "found": "2026-11-30T23:12:13Z"
+  },
+  {
+   "id": "-agOZwzbXNs",
+   "title": "AI Just Proved a Legendary Mathematician Wrong (After 80 Years)",
+   "channel": "Math Sauce",
+   "published": "2026-11-09",
+   "length": "10:02",
+   "found": "2026-11-30T23:12:13Z"
+  },
+  {
+   "id": "jBochviNdDQ",
+   "title": "An AI \"Solved\" 9 of 353 Erdős Problems. Lean Checked the Proofs. Here's What That Doesn't Check.",
+   "channel": "Deep Systems",
+   "published": "2026-11-07",
+   "length": "5:45",
+   "found": "2026-11-30T23:12:13Z"
+  },
+  {
+   "id": "8pijEgmMHBg",
+   "title": "Math Conjecture Proven False By OpenAI In 2026",
+   "channel": "Heliotropium",
+   "published": "2026-11-05",
+   "length": "13:26",
+   "found": "2026-11-30T23:12:13Z"
+  },
+  {
+   "id": "Pxt864Qze-s",
+   "title": "Did AI Just Win $1 Million? The Truth About AI and Math’s Hardest Problems",
+   "channel": "Unlock Mathematics",
+   "published": "2026-11-04",
+   "length": "9:53",
+   "found": "2026-11-30T23:12:13Z"
+  },
+  {
+   "id": "LqRGoKzHL00",
+   "title": "Quanyu Tang on Erdős Problems, AI and Lean | The Justin Sun Prize",
+   "channel": "Justin Sun Prize",
+   "published": "2026-11-02",
+   "length": "9:11",
+   "found": "2026-11-30T23:12:13Z"
+  }
+ ]
+}
