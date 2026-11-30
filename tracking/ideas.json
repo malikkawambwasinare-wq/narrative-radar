@@ -72,6 +72,41 @@
    ]
   },
   {
+   "id": "level-usdjpy-120",
+   "kind": "idea",
+   "focus": true,
+   "name": "Dollar-yen: who is naming 120?",
+   "question": "A named person (official, strategist, fund manager, trader) names a specific USD/JPY level, especially 120, as a target, a line investors are watching, or where the yen 'should' be. Note the level, who said it, why they think it matters, and whether they say others are watching it too (levels everyone watches tend to become self-fulfilling). Other levels (150, 160, 165) count as 'partly'.",
+   "seed": "Malik, 30 Nov 2026: add any voice talking about 120 USD/JPY as the level investors are looking at; levels like that end up being self-fulfilling.",
+   "queries": [
+    "USD/JPY 120",
+    "yen 120 per dollar",
+    "dollar yen forecast 120",
+    "yen strengthen 120",
+    "USDJPY key levels strategist"
+   ],
+   "match": [
+    [
+     "yen",
+     "jpy",
+     "usd/jpy",
+     "usdjpy",
+     "dollar-yen",
+     "dollar yen"
+    ],
+    [
+     "120",
+     "120s",
+     "level",
+     "levels",
+     "target",
+     "forecast",
+     "outlook",
+     "line"
+    ]
+   ]
+  },
+  {
    "id": "idea-customer",
    "kind": "idea",
    "name": "Where is the customer, and can they keep paying?",
