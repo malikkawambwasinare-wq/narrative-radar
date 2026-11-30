@@ -95,7 +95,7 @@ def main():
     # so the watcher has videos to cut; shown on the desk as an idea, not as a story.
     today = NOW.strftime("%Y-%m-%d")
     ideas = json.loads((DIR / "ideas.json").read_text())["ideas"] if (DIR / "ideas.json").exists() else []
-    for n in [i for i in ideas if i.get("match") and i.get("until", "") >= today and (not only or i["id"] in only)]:
+    for n in [i for i in ideas if i.get("match") and (not i.get("until") or i["until"] >= today) and (not only or i["id"] in only)]:
         try:
             run(n | {"line": n.get("question", "")}, 7, quota)
         except (Exception, SystemExit) as ex:
