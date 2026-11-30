@@ -167,3 +167,12 @@ Spend them like this:
 - Lens: "if I were trading this, how would I consume it?" Officials' words are the
   signal; commentators are context; faceless channels are counted, not watched.
   First used for the yen (briefs/USDJPY-TRADER-LENS.md).
+
+## Saying "nothing new" is information (Malik, 2026-11-30)
+
+- Malik watches a narrative every day. When asking for more brings nothing new, that tells him
+  the story has settled: this is all anyone knows. The page should say it plainly
+  ("no new voices or claims in 7 days") rather than leave him to infer it.
+- Levels as tracks: "add any voice naming 120 on dollar-yen". A level everyone names tends
+  to become self-fulfilling, so who names it, and how often, is the signal. These are
+  standing idea tracks (`focus: true`, no `until`) in tracking/ideas.json.
