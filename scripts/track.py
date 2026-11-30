@@ -91,6 +91,15 @@ def main():
         index.append({"id": n["id"], "kind": n.get("kind", "story"), "region": n.get("region", "world"), "name": n["name"], "line": n["line"], "cat": n.get("cat", ""), "count": len(out["videos"]),
                       "new_today": sum(1 for v in out["videos"] if v["found"] >= day), "latest": out["videos"][0]["published"] if out["videos"] else "",
                       "faces": list(dict.fromkeys(v["channel"] for v in out["videos"]))[:4]})
+    # Weekly focus ideas (tracking/ideas.json with "until"): searched like a story while active,
+    # so the watcher has videos to cut; shown on the desk as an idea, not as a story.
+    today = NOW.strftime("%Y-%m-%d")
+    ideas = json.loads((DIR / "ideas.json").read_text())["ideas"] if (DIR / "ideas.json").exists() else []
+    for n in [i for i in ideas if i.get("match") and i.get("until", "") >= today and (not only or i["id"] in only)]:
+        try:
+            run(n | {"line": n.get("question", "")}, 7, quota)
+        except (Exception, SystemExit) as ex:
+            print(f"{n['name']}: skipped this run ({str(ex)[:80]})", flush=True)
     (DIR / "index.json").write_text(json.dumps({"updated": NOW.isoformat(), "narratives": index, "themes": themes}, indent=1, ensure_ascii=False) + "\n")
     print(f"done · {quota.units} quota units")
 
