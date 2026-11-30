@@ -6,11 +6,14 @@
    "id": "co-walmart",
    "kind": "company",
    "name": "Walmart",
-   "line": "Its sales, its shoppers, and how it keeps prices low.",
+   "line": "Its results, and what moves its profit and loss: prices, membership, advertising, tariffs, fuel and the shopper.",
    "cat": "money",
    "queries": [
     "Walmart earnings",
-    "Walmart stock news"
+    "Walmart CEO John Furner",
+    "Walmart CFO Rainey",
+    "Walmart tariffs prices",
+    "Walmart outlook guidance sales"
    ],
    "match": [
     [
