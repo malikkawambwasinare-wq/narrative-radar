@@ -97,7 +97,7 @@ def main():
     ideas = json.loads((DIR / "ideas.json").read_text())["ideas"] if (DIR / "ideas.json").exists() else []
     for n in [i for i in ideas if i.get("match") and (not i.get("until") or i["until"] >= today) and (not only or i["id"] in only)]:
         try:
-            run(n | {"line": n.get("question", "")}, 7, quota)
+            run(n | {"line": n.get("question", "")}, n.get("backfill_days", 7), quota)
         except (Exception, SystemExit) as ex:
             print(f"{n['name']}: skipped this run ({str(ex)[:80]})", flush=True)
     (DIR / "index.json").write_text(json.dumps({"updated": NOW.isoformat(), "narratives": index, "themes": themes}, indent=1, ensure_ascii=False) + "\n")
