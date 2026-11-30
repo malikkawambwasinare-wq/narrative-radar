@@ -694,7 +694,7 @@ const heard = () => new Set(store.get("heard", []));
 const heardAdd = id => { const h = heard(); h.add(id); store.set("heard", [...h].slice(-3000)); };
 function deskTracks() {
   const ix = (TRK.index && TRK.index.narratives) || [];
-  return { company: ix.filter(n => n.kind === "company"), idea: DESK.ideas, voice: VOICES, story: ix.filter(n => n.kind !== "company") };
+  return { company: ix.filter(n => n.kind === "company"), idea: DESK.ideas.filter(i => !i.until || i.until >= new Date().toISOString().slice(0, 10)), voice: VOICES, story: ix.filter(n => n.kind !== "company") };
 }
 const topicIds = () => { const t = deskTracks(); return new Set([...t.company, ...t.idea, ...t.story].map(x => x.id)); };
 function momentsFor(tr) {
@@ -740,7 +740,8 @@ function deskPlay(list, name) {
 function deskRow(tr) {
   const H = heard(), all = momentsFor(tr), fresh = all.filter(m => !H.has(m.id)), open = state.openTrack === tr.id;
   const faces = [...new Map(fresh.map(m => [m.speaker, m])).values()].slice(0, 4).map(m => avatar({ name: m.speaker, ring: "var(--accent)" })).join("");
-  const meta = fresh.length ? `${fresh.length} new moment${fresh.length === 1 ? "" : "s"} · ${secsMin(fresh)} min` : all.length ? `Nothing new · ${all.length} heard` : "Moments arrive after the morning watch";
+  const fx = tr.until ? `Focus until ${new Date(tr.until + "T12:00").toLocaleDateString("en-GB", { day: "numeric", month: "short" })} · ` : "";
+  const meta = fx + (fresh.length ? `${fresh.length} new moment${fresh.length === 1 ? "" : "s"} · ${secsMin(fresh)} min` : all.length ? `Nothing new · ${all.length} heard` : "Moments arrive after the morning watch");
   return `<div class="trk2 ${open ? "open" : ""}">
     <button class="trk2-head" data-open-track="${tr.id}" aria-expanded="${open}"><b>${esc(tr.name)}</b>${fresh.length ? `<span class="badge">${fresh.length}</span>` : "<span></span>"}
       <span class="meta">${faces ? `<span class="faces">${faces}</span>` : ""}${esc(meta)}</span></button>
