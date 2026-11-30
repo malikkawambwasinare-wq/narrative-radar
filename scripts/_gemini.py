@@ -156,7 +156,6 @@ def ask(model, parts, schema, k, budget=None, est_tokens=None, retries=3):
     if any(p.get("type") == "video" for p in parts):
         if _watch_count() >= DAILY_WATCH_CAP:
             raise DailyLimit(f"our own daily ceiling of {DAILY_WATCH_CAP} video watches is used up; it resets tomorrow")
-        _watch_count(1)
     if budget and est_tokens:
         if budget.too_big(est_tokens):
             raise ApiError(0, f"needs {est_tokens:,} tokens, over the {budget.limit:,}/min ceiling")
@@ -166,6 +165,11 @@ def ask(model, parts, schema, k, budget=None, est_tokens=None, retries=3):
     for attempt in range(retries + 1):
         try:
             r = _post(body, k)
+            # Count only watches that came back. A 503 "high demand" or a dropped
+            # connection is not a watch; counting them (2026-11-29) used up the
+            # day's ceiling on 27 refusals and 3 real watches.
+            if any(p.get("type") == "video" for p in parts):
+                _watch_count(1)
             if budget:
                 u = r.get("usage") or {}
                 budget.record(u.get("total_input_tokens") or est_tokens or 0)
