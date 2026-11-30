@@ -177,6 +177,59 @@
    ]
   },
   {
+   "id": "ai-maths",
+   "kind": "story",
+   "name": "AI is doing new maths: what's real, who did it, what it changes",
+   "line": "AI-assisted proofs (Riemann, Navier-Stokes, Erdős), the teams behind them, the mathematicians judging them, and what they change for encryption, software, chips and science.",
+   "cat": "world",
+   "queries": [
+    "AI mathematics proof",
+    "Riemann hypothesis AI",
+    "Terence Tao AI",
+    "AI Lean proof verified",
+    "AI Erdős problem",
+    "AI encryption RSA mathematics"
+   ],
+   "match": [
+    [
+     "ai",
+     "a.i.",
+     "claude",
+     "openai",
+     "deepmind",
+     "gemini",
+     "gpt",
+     "anthropic",
+     "machine",
+     "lean",
+     "alphaevolve",
+     "alphaproof",
+     "harmonic",
+     "tao"
+    ],
+    [
+     "math",
+     "maths",
+     "mathematics",
+     "mathematician",
+     "mathematicians",
+     "proof",
+     "proofs",
+     "theorem",
+     "conjecture",
+     "riemann",
+     "navier-stokes",
+     "erdős",
+     "erdos",
+     "kakeya",
+     "millennium prize",
+     "fields medal",
+     "encryption",
+     "rsa"
+    ]
+   ]
+  },
+  {
    "id": "ai-cyber",
    "kind": "story",
    "name": "Has AI already armed the hackers?",
