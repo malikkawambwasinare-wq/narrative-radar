@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T23:14:28.730139+00:00",
+ "updated": "2026-12-01T00:08:53.147797+00:00",
  "narratives": [
   {
    "id": "co-walmart",
@@ -8,14 +8,14 @@
    "name": "Walmart",
    "line": "Its results, and what moves its profit and loss: prices, membership, advertising, tariffs, fuel and the shopper.",
    "cat": "money",
-   "count": 93,
-   "new_today": 0,
-   "latest": "2026-11-29",
+   "count": 107,
+   "new_today": 14,
+   "latest": "2026-11-30",
    "faces": [
-    "Your Life at Every Level ",
-    "The Money Snowball for Families",
-    "The Hustle Engine | Business & Money",
-    "STOCK TREND"
+    "Brittany Smith",
+    "Misty Wright",
+    "Brand Margin",
+    "Madril Finds"
    ]
   },
   {
@@ -25,14 +25,14 @@
    "name": "Anthropic",
    "line": "The company behind Claude, after its IPO.",
    "cat": "money",
-   "count": 43,
-   "new_today": 0,
-   "latest": "2026-11-29",
+   "count": 51,
+   "new_today": 8,
+   "latest": "2026-11-30",
    "faces": [
-    "Sam Batayneh",
-    "AI Cult Leader",
-    "Daily AI News",
-    "MarketDecoded"
+    "CBS News",
+    "ABC News (Australia)",
+    "Bloomberg Podcasts",
+    "BNN Bloomberg"
    ]
   },
   {
@@ -42,14 +42,14 @@
    "name": "Nvidia",
    "line": "The chipmaker at the centre of the AI trade.",
    "cat": "money",
-   "count": 70,
-   "new_today": 0,
-   "latest": "2026-11-29",
+   "count": 84,
+   "new_today": 14,
+   "latest": "2026-11-30",
    "faces": [
-    "Secrets Of The Presidency",
-    "The Business Atlas ",
-    "Get Wired Wealth",
-    "Red String Files\n\n"
+    "FinVid",
+    "Cryptiqora",
+    "Market Traders",
+    "Finance Deep Dive"
    ]
   },
   {
@@ -76,14 +76,14 @@
    "name": "Dangote's refinery deal in Kenya",
    "line": "Who owns it, who pays, and what Lamu gets.",
    "cat": "money",
-   "count": 20,
-   "new_today": 0,
-   "latest": "2026-11-27",
+   "count": 21,
+   "new_today": 1,
+   "latest": "2026-11-30",
    "faces": [
+    "Kenya News Update Today",
     "Inside Africa",
     "Global Frontiers",
-    "CLOCKWISE BY NETISENS",
-    "Walking Earth"
+    "CLOCKWISE BY NETISENS"
    ]
   },
   {
@@ -195,14 +195,14 @@
    "name": "The AI debt scare",
    "line": "Data centres built on borrowed money, and the circular deals.",
    "cat": "money",
-   "count": 125,
-   "new_today": 0,
-   "latest": "2026-11-29",
+   "count": 138,
+   "new_today": 13,
+   "latest": "2026-11-30",
    "faces": [
-    "Whownomics",
-    "Frontier Tech AI",
-    "Foxonomics",
-    "NEXORA-ERA"
+    "Go Figure",
+    "Plainly Finance",
+    "Behind The Price",
+    "Andrew Mitrich"
    ]
   },
   {
@@ -416,6 +416,17 @@
    "id": "theme-uk-politics",
    "name": "UK politics",
    "thumbs": [
+    "yYVBGafQiPg",
+    "N4xJSqenI6k",
+    "t_WiLPbSwq4",
+    "WeNRcXhU_7U",
+    "Sm8_3CV-l4I",
+    "ag6L8e6ya6U",
+    "kSsEdHmNDoY",
+    "oESFNwIocAs",
+    "PvhjTcq0nJ0",
+    "0MZWJ_OyoXE",
+    "sZTtHVkIwzo",
     "g11kXbSU-mI",
     "UiOhmofDq_M",
     "GqJm7q2hcck",
@@ -428,18 +439,7 @@
     "LC7XEaSl7BM",
     "OudFgdUqkAc",
     "7bwJ3XtqIcM",
-    "9cP6c13UXnA",
-    "OiQfeQ6T74k",
-    "hRNVyP94QVw",
-    "13zS1uk2GDE",
-    "BRaenXJPqhc",
-    "mDTC6L9VMJI",
-    "Sal2I0UCMEY",
-    "-BRB2k5IWv0",
-    "RWzVgllcFw8",
-    "Y9RPx1z2dWc",
-    "zDLujZRcXck",
-    "ZVyCe70Q4ic"
+    "9cP6c13UXnA"
    ]
   }
  ]
