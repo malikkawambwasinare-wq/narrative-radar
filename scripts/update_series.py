@@ -262,6 +262,8 @@ def main():
     for sid, cfg in UPDATES.items():
         if ONLY and sid not in ONLY:
             continue
+        if not (ROOT / "library" / f"{sid}.series.json").exists() and f'"id": "{sid}"' not in PAGE.read_text():
+            print(f"{sid}: not built yet, skipped"); continue
         try:
             series, did = update(sid, cfg, k, budget)
         except DailyLimit as ex:
