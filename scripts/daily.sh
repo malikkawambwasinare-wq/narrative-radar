@@ -21,6 +21,10 @@ if [ -f "watch/.hold-moments-$(date +%F)" ]; then echo "held today"; else
 python3 scripts/moments.py --per 3
 fi
 python3 -c "import sys; sys.argv=['x']; sys.path.insert(0,'scripts'); import update_series as U; print('moments.json', U.gh_put('tracking/moments.json','tracking/moments.json','Desk moments (daily)'))"
+echo "-- pending builds (watched before the evenings, so a new narrative finishes first)"
+for set in $(cat watch/.pending-builds 2>/dev/null); do
+  for m in gemini-3.8-flash gemini-3-flash-preview gemini-3.6-flash gemini-3.5-flash-lite; do python3 scripts/set_watch.py "$set" --model $m | tail -3; done
+done
 echo "-- evenings"
 python3 scripts/update_series.py --per 2
 touch "watch/.daily-done-$(date +%F)"
