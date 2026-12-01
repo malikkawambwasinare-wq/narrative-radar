@@ -57,7 +57,7 @@ def run(n, backfill_days, quota):
     fresh = [i for i in dict.fromkeys(ids) if i not in have]
     added = 0
     for v in details(fresh, quota).values():
-        if not usable(v) or REUPLOADS.search(v["channel"]) or not matches(n, v["title"]) or not latin(v["title"]):
+        if not usable(v) or REUPLOADS.search(v["channel"]) or not matches(n, v["title"] + (" " + (v.get("description") or "") if n.get("person") else "")) or not latin(v["title"]):
             continue
         have[v["id"]] = {k: v[k] for k in ("id", "title", "channel", "published", "length")} | {"found": NOW.strftime("%Y-%m-%dT%H:%M:%SZ")}
         added += 1
