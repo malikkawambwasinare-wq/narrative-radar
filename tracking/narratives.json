@@ -177,6 +177,42 @@
    ]
   },
   {
+   "id": "fed-tone",
+   "kind": "story",
+   "name": "Reading the Fed chair's tone",
+   "line": "Kevin Warsh at each Fed meeting: the firm moments, and how markets reacted before and after.",
+   "cat": "money",
+   "queries": [
+    "Warsh press conference",
+    "FOMC decision market reaction",
+    "Fed rate decision Warsh",
+    "Fed meeting preview",
+    "Warsh speech rates"
+   ],
+   "match": [
+    [
+     "warsh",
+     "fed",
+     "fomc",
+     "federal reserve"
+    ],
+    [
+     "rate",
+     "rates",
+     "hike",
+     "hikes",
+     "press conference",
+     "decision",
+     "meeting",
+     "speech",
+     "minutes",
+     "hawkish",
+     "dovish",
+     "fomc"
+    ]
+   ]
+  },
+  {
    "id": "ai-maths",
    "kind": "story",
    "name": "AI is doing new maths: what's real, who did it, what it changes",
