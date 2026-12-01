@@ -108,6 +108,27 @@
    "backfill_days": 120
   },
   {
+   "id": "voice-elsa-lignos",
+   "kind": "idea",
+   "focus": true,
+   "person": "Elsa Lignos",
+   "backfill_days": 400,
+   "name": "Elsa Lignos (RBC): how she sees markets",
+   "question": "Elsa Lignos, RBC Capital Markets' global head of FX strategy, speaks herself (not someone quoting her): her view on a currency, the dollar, rates or a central bank, the reason she gives, and the level or data she is watching. 'partly' if she speaks about markets in general.",
+   "seed": "Malik, 30 Nov 2026: track this voice to understand how she sees markets, and which part of the market she talks about most in a given quarter.",
+   "queries": [
+    "Elsa Lignos",
+    "Elsa Lignos RBC",
+    "RBC Lignos dollar",
+    "Lignos FX outlook"
+   ],
+   "match": [
+    [
+     "lignos"
+    ]
+   ]
+  },
+  {
    "id": "idea-customer",
    "kind": "idea",
    "name": "Where is the customer, and can they keep paying?",
