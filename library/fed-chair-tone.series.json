@@ -7,10 +7,10 @@
  "shelf": true,
  "name": "Reading the Fed chair's tone",
  "stance": "Tracked",
- "status": "Kevin Warsh has chaired the Fed since June 2026 (Powell's last meeting was April). Held in June and July, turned hawkish at Jackson Hole in August, raised rates 25 basis points on 16 September (the first hike in three years, unanimous), held on 28 October with two officials wanting a hike. Next meeting: 9 December, a hike widely expected. Still to add: the October press conference, November's hot inflation report, and Nomura's December call. Tracked daily.",
+ "status": "Kevin Warsh has chaired the Fed since June 2026 (Powell's last meeting was April). Held in June and July, turned hawkish at Jackson Hole in August, raised rates 25 basis points on 16 September (the first hike in three years, unanimous), held on 28 October with two officials wanting a hike. Next meeting: 9 December, a hike widely expected. Since November's hot inflation report, Governor Waller has floated 50 basis points and Nomura expects hikes in December and March. Tracked daily.",
  "claim": "Warsh signals firmness in plain, unhedged sentences, and the market reads it through the 2-year yield, the long end and the dollar.",
  "born": 2025,
- "watched": 14,
+ "watched": 16,
  "eps": [
   {
    "n": "Episode 1",
@@ -347,6 +347,83 @@
   },
   {
    "n": "Episode 6",
+   "title": "28 October and November: the road to 9 December",
+   "why": "October: a hold, with two officials wanting a hike, and Warsh refusing to name a date. November: hot inflation data, a governor floating 50 basis points, and banks changing their call to a December hike.",
+   "videos": [
+    {
+     "id": "hs8YWtNQQ40",
+     "title": "FOMC Press Conference, October 28, 2026",
+     "channel": "Federal Reserve",
+     "length": "34:17",
+     "published": "2026-10-28",
+     "name": "\"Inflation above our objective for close to six years\"",
+     "role": "Kevin Warsh · Fed chair (from June 2026)",
+     "why": "Firm marker: he counts the years. Holding is not relaxing.",
+     "start": 151,
+     "end": 169,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "hs8YWtNQQ40",
+     "title": "FOMC Press Conference, October 28, 2026",
+     "channel": "Federal Reserve",
+     "length": "34:17",
+     "published": "2026-10-28",
+     "name": "\"Quashing inflation is not about a fixed date on a calendar\"",
+     "role": "Kevin Warsh · Fed chair (from June 2026)",
+     "why": "Asked when, he refuses a date: every meeting stays live.",
+     "start": 448,
+     "end": 473,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "3Jc1CF6ILZ4",
+     "title": "Hot CPI boosts Fed rate hike bets",
+     "channel": "CNBC Television",
+     "length": "4:33",
+     "published": "2026-11-10",
+     "name": "After the hot CPI: a governor says 50 basis points should be considered",
+     "role": "Steve Liesman · CNBC, senior economics reporter",
+     "why": "Christopher Waller and Lorie Logan move the odds of a December hike.",
+     "start": 0,
+     "end": 138,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "86aaL-N9pUE",
+     "title": "The Week Ahead – Our new Fed call",
+     "channel": "Nomura",
+     "length": "24:05",
+     "published": "2026-11-13",
+     "name": "\"We expect hikes in December and March\"",
+     "role": "Aichi Amamiya · Nomura, senior US economist",
+     "why": "A major bank changes its forecast to two hikes.",
+     "start": 176,
+     "end": 197,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "86aaL-N9pUE",
+     "title": "The Week Ahead – Our new Fed call",
+     "channel": "Nomura",
+     "length": "24:05",
+     "published": "2026-11-13",
+     "name": "\"Recent Fed speak was uniformly hawkish\"",
+     "role": "Aichi Amamiya · Nomura",
+     "why": "Why they changed it: the data, and the tone of every Fed speaker.",
+     "start": 252,
+     "end": 269,
+     "sells": "",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "n": "Episode 7",
    "title": "How to hear it",
    "why": "What the people who trade on his words listen for: credibility, the long end of the yield curve, and whether the dollar believes him. The words to listen for are in 'The words they use' below.",
    "videos": [
@@ -393,6 +470,20 @@
      "why": "The same reading from a currency strategist.",
      "start": 102,
      "end": 131,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "graGcTpbzVc",
+     "title": "Kevin Warsh Plays the Sphinx in Latest Press Conference | InFi #155",
+     "channel": "infineo",
+     "length": "32:25",
+     "published": "2026-09-25",
+     "name": "Why commentators call him \"the Sphinx\"",
+     "role": "Robert P. Murphy · chief economist, Infineo",
+     "why": "His press-conference style: short, flat answers that give little away, which itself reads as firm.",
+     "start": 45,
+     "end": 169,
      "sells": "",
      "note": ""
     }
@@ -482,6 +573,6 @@
    "Behind the curve"
   ]
  },
- "pieces": 24,
+ "pieces": 30,
  "updated": "2026-12-01"
 }
