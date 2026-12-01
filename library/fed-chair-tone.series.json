@@ -1,0 +1,487 @@
+{
+ "id": "fed-chair-tone",
+ "cat": "money",
+ "region": "world",
+ "g": "g4",
+ "glow": "rgba(80,120,200,.4)",
+ "shelf": true,
+ "name": "Reading the Fed chair's tone",
+ "stance": "Tracked",
+ "status": "Kevin Warsh has chaired the Fed since June 2026 (Powell's last meeting was April). Held in June and July, turned hawkish at Jackson Hole in August, raised rates 25 basis points on 16 September (the first hike in three years, unanimous), held on 28 October with two officials wanting a hike. Next meeting: 9 December, a hike widely expected. Still to add: the October press conference, November's hot inflation report, and Nomura's December call. Tracked daily.",
+ "claim": "Warsh signals firmness in plain, unhedged sentences, and the market reads it through the 2-year yield, the long end and the dollar.",
+ "born": 2025,
+ "watched": 14,
+ "eps": [
+  {
+   "n": "Episode 1",
+   "title": "Before Warsh: who would replace Powell (Dec 2025)",
+   "why": "December 2025: the White House wants a chair who will cut. The market is pricing cuts at almost every meeting, and Powell is pushing back. Keep this in mind: everything Warsh says later is heard against it.",
+   "videos": [
+    {
+     "id": "gTRrz3drbf8",
+     "title": "Implications of a New Fed Chair Nominee",
+     "channel": "Charles Schwab",
+     "length": "23:42",
+     "published": "2025-12-05",
+     "name": "\"He wants that person to advocate for cutting rates\"",
+     "role": "Kathy Jones · Schwab, chief fixed income strategist",
+     "why": "The fear at the start: a chair chosen to cut, not to fight inflation.",
+     "start": 69,
+     "end": 101,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "gTRrz3drbf8",
+     "title": "Implications of a New Fed Chair Nominee",
+     "channel": "Charles Schwab",
+     "length": "23:42",
+     "published": "2025-12-05",
+     "name": "Markets priced 90% odds of cuts; Powell shot that down",
+     "role": "Liz Ann Sonders · Schwab, chief investment strategist",
+     "why": "What the market expected before the new chair arrived.",
+     "start": 272,
+     "end": 310,
+     "sells": "",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "n": "Episode 2",
+   "title": "17 June: Warsh's first meeting (hold)",
+   "why": "He holds rates, but the words are the news: unanimous, price stability, inflation is a choice, and no more promises about the path (forward guidance).",
+   "videos": [
+    {
+     "id": "fR7oZvlk_eY",
+     "title": "FOMC Press Conference, June 17, 2026",
+     "channel": "Federal Reserve",
+     "length": "42:38",
+     "published": "2026-06-17",
+     "name": "\"Unambiguous and unanimous. This committee will deliver price stability\"",
+     "role": "Kevin Warsh · Fed chair (from June 2026)",
+     "why": "Firm marker 1: 'unanimous' plus 'will deliver'. No hedging words.",
+     "start": 147,
+     "end": 162,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "fR7oZvlk_eY",
+     "title": "FOMC Press Conference, June 17, 2026",
+     "channel": "Federal Reserve",
+     "length": "42:38",
+     "published": "2026-06-17",
+     "name": "\"Inflation is a choice. You bet it is\"",
+     "role": "Kevin Warsh · Fed chair (from June 2026)",
+     "why": "Firm marker 2: he makes inflation the Fed's responsibility, so the Fed must act.",
+     "start": 656,
+     "end": 676,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "fR7oZvlk_eY",
+     "title": "FOMC Press Conference, June 17, 2026",
+     "channel": "Federal Reserve",
+     "length": "42:38",
+     "published": "2026-06-17",
+     "name": "Why he is dropping forward guidance",
+     "role": "Kevin Warsh · Fed chair (from June 2026)",
+     "why": "Firm marker 3: no promises about the path means any meeting can bring a hike.",
+     "start": 188,
+     "end": 306,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "MQlrQ-GpPlk",
+     "title": "Interest Rates Left Unchanged, Some Fed Members See Hike in 2026",
+     "channel": "Schwab Network",
+     "length": "6:21",
+     "published": "2026-06-17",
+     "name": "After: 9 of 18 officials now pencil in a hike",
+     "role": "Tom White · Schwab Network, senior options contributor",
+     "why": "How the bond market read it: the 'dots' moved towards a hike.",
+     "start": 0,
+     "end": 80,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "MQlrQ-GpPlk",
+     "title": "Interest Rates Left Unchanged, Some Fed Members See Hike in 2026",
+     "channel": "Schwab Network",
+     "length": "6:21",
+     "published": "2026-06-17",
+     "name": "After: \"The hawk returns\"",
+     "role": "Schwab Network anchor",
+     "why": "The question the market asked next: how hawkish will he be?",
+     "start": 150,
+     "end": 178,
+     "sells": "",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "n": "Episode 3",
+   "title": "29 July: the second hold, firmer words",
+   "why": "Before: strategists expect a hawkish script to build credibility. During: 'no soft target', 'will not waver', 'will not hesitate'. After: yields up, the dollar down, and some say the Fed is behind the curve.",
+   "videos": [
+    {
+     "id": "rxHNG2JC49U",
+     "title": "Market Talk: 'Expect another hawkish tone' from the Fed",
+     "channel": "Reuters",
+     "length": "4:13",
+     "published": "2026-07-29",
+     "name": "Before: \"Expect another hawkish tone\"",
+     "role": "Chris Turner · ING, head of markets",
+     "why": "What the market expected him to say, and why.",
+     "start": 42,
+     "end": 75,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "r4TBMRxMqi0",
+     "title": "FOMC Introductory Statement, July 29, 2026",
+     "channel": "Federal Reserve",
+     "length": "7:23",
+     "published": "2026-07-29",
+     "name": "\"There is no soft inflation target. Only a target, and it's 2%\"",
+     "role": "Kevin Warsh · Fed chair (from June 2026)",
+     "why": "Firm marker: he shuts the door on tolerating inflation a bit above 2%.",
+     "start": 102,
+     "end": 117,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "r4TBMRxMqi0",
+     "title": "FOMC Introductory Statement, July 29, 2026",
+     "channel": "Federal Reserve",
+     "length": "7:23",
+     "published": "2026-07-29",
+     "name": "\"This Fed will not waver\"",
+     "role": "Kevin Warsh · Fed chair (from June 2026)",
+     "why": "Firm marker: resolve, said flatly.",
+     "start": 134,
+     "end": 147,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "r4TBMRxMqi0",
+     "title": "FOMC Introductory Statement, July 29, 2026",
+     "channel": "Federal Reserve",
+     "length": "7:23",
+     "published": "2026-07-29",
+     "name": "\"We will not hesitate to act\"",
+     "role": "Kevin Warsh · Fed chair (from June 2026)",
+     "why": "The hike signal hidden in a hold: 'where necessary and appropriate'.",
+     "start": 250,
+     "end": 265,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "fYBVrujNnJk",
+     "title": "Market starting to lose faith in the FOMC, says Janus Henderson's Michael Contopoulos",
+     "channel": "CNBC Television",
+     "length": "3:52",
+     "published": "2026-07-29",
+     "name": "After: yields up, the dollar dives, \"behind the curve\"",
+     "role": "Tim Seymour · CNBC Fast Money trader",
+     "why": "How prices reacted: the market doubted the words would be enough.",
+     "start": 4,
+     "end": 62,
+     "sells": "",
+     "note": "",
+     "camp": {
+      "position": "Behind the curve",
+      "watch_for": "Yields rising while the dollar falls."
+     }
+    }
+   ]
+  },
+  {
+   "n": "Episode 4",
+   "title": "28 August: Jackson Hole, the hawkish turn",
+   "why": "His big speech of the year. Investors heard it as more hawkish than expected, and the odds of a September hike jumped.",
+   "videos": [
+    {
+     "id": "88ivoS276TE",
+     "title": "Warsh's \"Hawkish\" Jackson Hole Speech & Impacts on Bitcoin's Bull Run",
+     "channel": "Schwab Network",
+     "length": "7:53",
+     "published": "2026-08-28",
+     "name": "What made the speech hawkish",
+     "role": "Cooper Howard · Schwab, director of fixed income research",
+     "why": "The lines strategists picked out, and how markets repriced.",
+     "start": 18,
+     "end": 115,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "Me5NTxAuasc",
+     "title": "Warsh's Hawkish Turn: What It May Mean for Investors",
+     "channel": "Charles Schwab",
+     "length": "29:10",
+     "published": "2026-09-04",
+     "name": "\"More hawkish than expected\": the market moves",
+     "role": "Colin Martin · Schwab, director and fixed income strategist",
+     "why": "Includes his 'I can assure you' line on price stability. The bar for a hike just got lower.",
+     "start": 58,
+     "end": 186,
+     "sells": "",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "n": "Episode 5",
+   "title": "16 September: the first hike in three years",
+   "why": "Before: the only question was whether it would be a 'hawkish hike' or a 'dovish hike'. During: a unanimous 25 basis points, and his firmest press conference. After: the surprise was that nobody dissented.",
+   "videos": [
+    {
+     "id": "SjACpQxy5zM",
+     "title": "Fed Expected to Hike Interest Rates: How Hawkish Will Kevin Warsh's Tone Be?",
+     "channel": "Schwab Network",
+     "length": "8:01",
+     "published": "2026-09-16",
+     "name": "Before: hawkish hike or dovish hike?",
+     "role": "Kevin Green · Schwab Network, senior markets correspondent",
+     "why": "What traders listen for once the hike itself is priced: the words around it.",
+     "start": 14,
+     "end": 117,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "H61H8b_rnTE",
+     "title": "Fed is going to hike rates, says BlackRock's Rick Rieder",
+     "channel": "CNBC Television",
+     "length": "12:34",
+     "published": "2026-09-15",
+     "name": "Before: \"They're going to hike\", priced at over 90%",
+     "role": "Rick Rieder · BlackRock, CIO of global fixed income",
+     "why": "The biggest bond investor's read the day before.",
+     "start": 19,
+     "end": 103,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "ELU3u2Ny7r0",
+     "title": "FOMC Press Conference, September 16, 2026",
+     "channel": "Federal Reserve",
+     "length": "28:43",
+     "published": "2026-09-16",
+     "name": "\"Inflation is too high and has been for too long\"",
+     "role": "Kevin Warsh · Fed chair (from June 2026)",
+     "why": "Firm marker: the plainest possible sentence. No 'somewhat', no 'elevated'.",
+     "start": 172,
+     "end": 184,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "ELU3u2Ny7r0",
+     "title": "FOMC Press Conference, September 16, 2026",
+     "channel": "Federal Reserve",
+     "length": "28:43",
+     "published": "2026-09-16",
+     "name": "No forward guidance, again",
+     "role": "Kevin Warsh · Fed chair (from June 2026)",
+     "why": "He will not promise this is the last hike.",
+     "start": 483,
+     "end": 556,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "ELU3u2Ny7r0",
+     "title": "FOMC Press Conference, September 16, 2026",
+     "channel": "Federal Reserve",
+     "length": "28:43",
+     "published": "2026-09-16",
+     "name": "\"Data point dependency is a dangerous preoccupation\"",
+     "role": "Kevin Warsh · Fed chair (from June 2026)",
+     "why": "Firm marker: one soft inflation report will not stop him. Trends decide.",
+     "start": 973,
+     "end": 989,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "ELU3u2Ny7r0",
+     "title": "FOMC Press Conference, September 16, 2026",
+     "channel": "Federal Reserve",
+     "length": "28:43",
+     "published": "2026-09-16",
+     "name": "\"Inflation's a choice, and today we took a step\"",
+     "role": "Kevin Warsh · Fed chair (from June 2026)",
+     "why": "The line that ties the words to the action.",
+     "start": 1141,
+     "end": 1153,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "OfLv1WoipOM",
+     "title": "Fed Votes Unanimously on Interest Rate Hike, First Time Since July 2023",
+     "channel": "Schwab Network",
+     "length": "8:04",
+     "published": "2026-09-16",
+     "name": "After: 25 basis points, and unanimous",
+     "role": "Tom White · Schwab Network, senior options contributor",
+     "why": "What surprised the market: no dissent at all.",
+     "start": 0,
+     "end": 108,
+     "sells": "",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "n": "Episode 6",
+   "title": "How to hear it",
+   "why": "What the people who trade on his words listen for: credibility, the long end of the yield curve, and whether the dollar believes him. The words to listen for are in 'The words they use' below.",
+   "videos": [
+    {
+     "id": "fYBVrujNnJk",
+     "title": "Market starting to lose faith in the FOMC, says Janus Henderson's Michael Contopoulos",
+     "channel": "CNBC Television",
+     "length": "3:52",
+     "published": "2026-07-29",
+     "name": "\"He's happy with the long end higher. It's doing the work for me\"",
+     "role": "Karen Finerman · Metropolitan Capital co-founder, CNBC Fast Money",
+     "why": "Reading tone through prices: when he welcomes higher 10-year yields, that is tightening without a hike.",
+     "start": 60,
+     "end": 127,
+     "sells": "",
+     "note": "",
+     "camp": {
+      "position": "His words are working",
+      "watch_for": "Long-dated yields rising with his approval."
+     }
+    },
+    {
+     "id": "H61H8b_rnTE",
+     "title": "Fed is going to hike rates, says BlackRock's Rick Rieder",
+     "channel": "CNBC Television",
+     "length": "12:34",
+     "published": "2026-09-15",
+     "name": "\"The Fed has to go for credibility\"",
+     "role": "Rick Rieder · BlackRock",
+     "why": "Why a new chair talks tough: credibility is the asset he is building.",
+     "start": 137,
+     "end": 168,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "rxHNG2JC49U",
+     "title": "Market Talk: 'Expect another hawkish tone' from the Fed",
+     "channel": "Reuters",
+     "length": "4:13",
+     "published": "2026-07-29",
+     "name": "\"His first press conference was all about credibility\"",
+     "role": "Chris Turner · ING, head of markets",
+     "why": "The same reading from a currency strategist.",
+     "start": 102,
+     "end": 131,
+     "sells": "",
+     "note": ""
+    }
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Inflation is a choice",
+   "meaning": "Warsh's signature line: inflation is the Fed's responsibility, so tolerating it is a decision. Said = hawkish.",
+   "who": "Kevin Warsh",
+   "added": "2026-12-01"
+  },
+  {
+   "term": "No soft target",
+   "meaning": "He will not accept inflation a little above 2% for long. Rules out 'patience'.",
+   "who": "Kevin Warsh",
+   "added": "2026-12-01"
+  },
+  {
+   "term": "Forward guidance (dropped)",
+   "meaning": "Promises about future rates. Without them every meeting is live, so a hike can come any time.",
+   "who": "Kevin Warsh",
+   "added": "2026-12-01"
+  },
+  {
+   "term": "Data point dependency",
+   "meaning": "Reacting to each data release. He calls it dangerous: one soft report won't stop him.",
+   "who": "Kevin Warsh",
+   "added": "2026-12-01"
+  },
+  {
+   "term": "Hawkish hike / dovish hike",
+   "meaning": "Once a hike is priced in, the words decide: more to come (hawkish) or one and done (dovish).",
+   "who": "Kevin Green, Schwab Network",
+   "added": "2026-12-01"
+  },
+  {
+   "term": "Behind the curve",
+   "meaning": "The market thinks the Fed is acting too slowly; often seen as rising yields with a falling dollar.",
+   "who": "Tim Seymour, CNBC",
+   "added": "2026-12-01"
+  },
+  {
+   "term": "The long end doing the work",
+   "meaning": "Higher 10-year yields tighten money without a hike; a chair who welcomes them is being firm.",
+   "who": "Karen Finerman, CNBC",
+   "added": "2026-12-01"
+  },
+  {
+   "term": "The dots",
+   "meaning": "Each official's rate projection. In June, 9 of 18 pencilled in a 2026 hike.",
+   "who": "Tom White, Schwab Network",
+   "added": "2026-12-01"
+  }
+ ],
+ "deeper": [
+  {
+   "id": "fR7oZvlk_eY",
+   "start": 1127,
+   "end": 1260,
+   "channel": "Federal Reserve",
+   "label": "Real-time data against history",
+   "why": "Warsh on why he reads trends, not single reports"
+  },
+  {
+   "id": "r4TBMRxMqi0",
+   "start": 340,
+   "end": 443,
+   "channel": "Federal Reserve",
+   "label": "The four questions facing the Fed",
+   "why": "His own framework, from the July statement"
+  },
+  {
+   "id": "H61H8b_rnTE",
+   "start": 194,
+   "end": 408,
+   "channel": "CNBC Television",
+   "label": "The $100 billion cost of rising rates",
+   "why": "Rieder on who pays when the Fed hikes"
+  }
+ ],
+ "debate": {
+  "statement": "Are his words doing the work, or is the Fed behind the curve?",
+  "camps": [
+   "His words are working",
+   "Behind the curve"
+  ]
+ },
+ "pieces": 24,
+ "updated": "2026-12-01"
+}
