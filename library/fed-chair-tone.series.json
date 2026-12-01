@@ -7,10 +7,10 @@
  "shelf": true,
  "name": "Reading the Fed chair's tone",
  "stance": "Tracked",
- "status": "Each meeting: Kevin Warsh's moments tagged hawkish, dovish or balanced, then the market reaction. Warsh has chaired since June 2026: hold in June and July, a hawkish Jackson Hole speech in August, the first hike in three years on 16 September, a hold on 28 October with two officials wanting a hike. Next: 9 December. Still being watched: 7 clips (the Jackson Hole speech and market-reaction coverage); they are added as they arrive. Tracked daily.",
+ "status": "Each meeting: Kevin Warsh's moments tagged hawkish, dovish or balanced, then the market reaction. Warsh has chaired since June 2026: hold in June and July, a hawkish Jackson Hole speech in August, the first hike in three years on 16 September, a hold on 28 October with two officials wanting a hike. Next: 9 December. Still being watched: 5 clips (the Jackson Hole speech and market-reaction coverage); they are added as they arrive. Tracked daily.",
  "claim": "Warsh signals in plain, unhedged sentences; the market answers through yields, the dollar, stocks and commodities.",
  "born": 2026,
- "watched": 16,
+ "watched": 19,
  "eps": [
   {
    "n": "Meeting 1",
@@ -241,6 +241,36 @@
    "title": "28 August · Jackson Hole speech",
    "why": "His big speech of the year. The chair first; then how real yields, the dollar and crypto repriced.",
    "videos": [
+    {
+     "id": "iLpSvNQoPR0",
+     "title": "Fed’s Warsh: Full Speech at Jackson Hole Symposium",
+     "channel": "Bloomberg Television",
+     "length": "28:58",
+     "published": "2026-08-28",
+     "name": "The Jackson Hole speech: the firmest passage",
+     "role": "Kevin Warsh · Fed chair",
+     "why": "Read as more hawkish than expected.",
+     "verdict": "Market reaction",
+     "start": 0,
+     "end": 93,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "scUFgXNt6vg",
+     "title": "Warsh’s Hawkish Message Lands as Real Yields Lead Bond Moves",
+     "channel": "Bloomberg Podcasts",
+     "length": "4:25",
+     "published": "2026-08-28",
+     "name": "Reaction: the hawkish message lands, real yields lead the bond moves",
+     "role": "Bloomberg",
+     "why": "Which part of the yield curve moved, and why.",
+     "verdict": "Market reaction",
+     "start": 0,
+     "end": 68,
+     "sells": "",
+     "note": ""
+    },
     {
      "id": "88ivoS276TE",
      "title": "Warsh's \"Hawkish\" Jackson Hole Speech & Impacts on Bitcoin's Bull Run",
@@ -543,6 +573,6 @@
    "Behind the curve"
   ]
  },
- "pieces": 28,
+ "pieces": 30,
  "updated": "2026-12-01"
 }
