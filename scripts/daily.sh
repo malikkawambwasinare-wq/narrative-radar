@@ -9,6 +9,8 @@ cd /Users/malikkawambwa/Claude/narrative-work || exit 1
 export PATH=/usr/local/bin:/opt/homebrew/bin:/usr/bin:/bin
 export GEMINI_API_KEY="$(tr -d '\n' < .secrets/gemini-api-key)"
 R=malikkawambwasinare-wq/narrative-radar
+# Fires at several times (the Mac may be asleep at 08:30); runs once a day.
+[ -f "watch/.daily-done-$(date +%F)" ] && exit 0
 echo "== $(date)"
 for f in $(gh api repos/$R/contents/tracking --jq '.[] | select(.name | endswith(".json")) | .name'); do
   gh api "repos/$R/contents/tracking/$f" -H "Accept: application/vnd.github.raw" > "tracking/.$f.tmp" && mv "tracking/.$f.tmp" "tracking/$f"
@@ -21,4 +23,5 @@ fi
 python3 -c "import sys; sys.argv=['x']; sys.path.insert(0,'scripts'); import update_series as U; print('moments.json', U.gh_put('tracking/moments.json','tracking/moments.json','Desk moments (daily)'))"
 echo "-- evenings"
 python3 scripts/update_series.py --per 2
+touch "watch/.daily-done-$(date +%F)"
 echo "== done $(date)"
