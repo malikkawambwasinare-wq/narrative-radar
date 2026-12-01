@@ -85,7 +85,21 @@ eps = [
    S("OfLv1WoipOM", "00:00", "01:45", "After: 25 basis points, and unanimous", "Tom White · Schwab Network, senior options contributor",
      "What surprised the market: no dissent at all.", pre=0),
  ]},
- {"n": "Episode 6", "title": "How to hear it",
+ {"n": "Episode 6", "title": "28 October and November: the road to 9 December",
+  "why": "October: a hold, with two officials wanting a hike, and Warsh refusing to name a date. November: hot inflation data, a governor floating 50 basis points, and banks changing their call to a December hike.",
+  "videos": [
+   S("hs8YWtNQQ40", "02:32", "02:46", "\"Inflation above our objective for close to six years\"", WARSH,
+     "Firm marker: he counts the years. Holding is not relaxing."),
+   S("hs8YWtNQQ40", "07:29", "07:50", "\"Quashing inflation is not about a fixed date on a calendar\"", WARSH,
+     "Asked when, he refuses a date: every meeting stays live."),
+   S("3Jc1CF6ILZ4", "00:00", "02:15", "After the hot CPI: a governor says 50 basis points should be considered", "Steve Liesman · CNBC, senior economics reporter",
+     "Christopher Waller and Lorie Logan move the odds of a December hike.", pre=0),
+   S("86aaL-N9pUE", "02:57", "03:14", "\"We expect hikes in December and March\"", "Aichi Amamiya · Nomura, senior US economist",
+     "A major bank changes its forecast to two hikes."),
+   S("86aaL-N9pUE", "04:13", "04:26", "\"Recent Fed speak was uniformly hawkish\"", "Aichi Amamiya · Nomura",
+     "Why they changed it: the data, and the tone of every Fed speaker."),
+ ]},
+ {"n": "Episode 7", "title": "How to hear it",
   "why": "What the people who trade on his words listen for: credibility, the long end of the yield curve, and whether the dollar believes him. The words to listen for are in 'The words they use' below.",
   "videos": [
    S("fYBVrujNnJk", "01:00", "02:04", "\"He's happy with the long end higher. It's doing the work for me\"", "Karen Finerman · Metropolitan Capital co-founder, CNBC Fast Money",
@@ -95,6 +109,8 @@ eps = [
      "Why a new chair talks tough: credibility is the asset he is building."),
    S("rxHNG2JC49U", "01:43", "02:08", "\"His first press conference was all about credibility\"", "Chris Turner · ING, head of markets",
      "The same reading from a currency strategist."),
+   S("graGcTpbzVc", "00:45", "02:46", "Why commentators call him \"the Sphinx\"", "Robert P. Murphy · chief economist, Infineo",
+     "His press-conference style: short, flat answers that give little away, which itself reads as firm.", pre=0),
  ]},
 ]
 
@@ -114,7 +130,7 @@ n = sum(len(e["videos"]) for e in eps)
 series = {"id": "fed-chair-tone", "cat": "money", "region": "world", "g": "g4", "glow": "rgba(80,120,200,.4)", "shelf": True,
   "name": "Reading the Fed chair's tone",
   "stance": "Tracked",
-  "status": "Kevin Warsh has chaired the Fed since June 2026 (Powell's last meeting was April). Held in June and July, turned hawkish at Jackson Hole in August, raised rates 25 basis points on 16 September (the first hike in three years, unanimous), held on 28 October with two officials wanting a hike. Next meeting: 9 December, a hike widely expected. Still to add: the October press conference, November's hot inflation report, and Nomura's December call. Tracked daily.",
+  "status": "Kevin Warsh has chaired the Fed since June 2026 (Powell's last meeting was April). Held in June and July, turned hawkish at Jackson Hole in August, raised rates 25 basis points on 16 September (the first hike in three years, unanimous), held on 28 October with two officials wanting a hike. Next meeting: 9 December, a hike widely expected. Since November's hot inflation report, Governor Waller has floated 50 basis points and Nomura expects hikes in December and March. Tracked daily.",
   "claim": "Warsh signals firmness in plain, unhedged sentences, and the market reads it through the 2-year yield, the long end and the dollar.",
   "born": 2025, "watched": len(W), "eps": eps, "terms": terms,
   "deeper": [
