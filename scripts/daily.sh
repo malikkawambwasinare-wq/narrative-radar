@@ -25,6 +25,8 @@ echo "-- pending builds (watched before the evenings, so a new narrative finishe
 for set in $(cat watch/.pending-builds 2>/dev/null); do
   for m in gemini-3.8-flash gemini-3-flash-preview gemini-3.6-flash gemini-3.5-flash-lite; do python3 scripts/set_watch.py "$set" --model $m | tail -3; done
 done
+echo "-- finish fully watched narratives"
+python3 scripts/auto_build.py
 echo "-- evenings"
 python3 scripts/update_series.py --per 2
 touch "watch/.daily-done-$(date +%F)"
