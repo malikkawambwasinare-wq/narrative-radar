@@ -309,6 +309,35 @@
    ]
   },
   {
+   "id": "new-world-order",
+   "kind": "story",
+   "name": "The new world order: politics and economics",
+   "line": "The shift to a multipolar world: leaders, realists, the dollar, BRICS and the Global South.",
+   "cat": "world",
+   "queries": [
+    "multipolar world order",
+    "BRICS dollar",
+    "Mearsheimer China",
+    "Ian Bremmer world order",
+    "de-dollarization"
+   ],
+   "match": [
+    [
+     "world order",
+     "multipolar",
+     "unipolar",
+     "brics",
+     "de-dollarization",
+     "dedollarization",
+     "mearsheimer",
+     "bremmer",
+     "thucydides",
+     "mahbubani",
+     "dalio"
+    ]
+   ]
+  },
+  {
    "id": "ai-cyber",
    "kind": "story",
    "name": "Has AI already armed the hackers?",
