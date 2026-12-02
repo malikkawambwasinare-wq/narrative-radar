@@ -1,0 +1,597 @@
+{
+ "id": "musk-consciousness",
+ "cat": "world",
+ "region": "world",
+ "g": "g5",
+ "glow": "rgba(150,110,220,.4)",
+ "shelf": true,
+ "name": "Expanding consciousness: when intelligence and strength become products",
+ "stance": "Tracked",
+ "status": "Musk frames SpaceX, xAI, Neuralink and Optimus as one mission: expand the scope and scale of consciousness. The arc: from technology that sold people (attention, data) to technology that sells intelligence (AI by the token) and strength (humanoid robots). Builders say abundance and optional work within 10-15 years; critics (Acemoglu, Harari, Zuboff) ask who owns it and point out productivity hasn't moved yet. Tracked daily.",
+ "claim": "Technology is moving from selling people to manufacturing what people were: their intelligence and their strength.",
+ "born": 2019,
+ "watched": 20,
+ "eps": [
+  {
+   "n": "Episode 1",
+   "title": "Meet the voices",
+   "why": "Who is selling the future and who is questioning it. One short line each.",
+   "videos": [
+    {
+     "id": "MjWlqYOfFpA",
+     "title": "Elon Musk on AI, Aliens & Why We Must Go to Mars | Full Talk",
+     "channel": "Voices of Success",
+     "length": "19:30",
+     "published": "2026-10-10",
+     "name": "\"Increase the scope and scale of human consciousness\"",
+     "role": "Elon Musk · CEO of Tesla and SpaceX, founder of xAI and Neuralink",
+     "why": "His stated purpose behind SpaceX, xAI, Neuralink and Optimus.",
+     "start": 117,
+     "end": 131,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "IWqve2SlIeY",
+     "title": "‘Buy It From Us On A Meter…’, Sam Altman Says AI Will Be a Utility, People Should Buy It Like Water",
+     "channel": "Mint",
+     "length": "8:26",
+     "published": "2026-03-13",
+     "name": "\"Intelligence as a utility... people buy it from us on a meter\"",
+     "role": "Sam Altman · CEO, OpenAI",
+     "why": "Intelligence sold like electricity.",
+     "start": 2,
+     "end": 18,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "mP-TyDeVoUU",
+     "title": "Nvidia CEO Jensen Huang: We've been thinking about robotics for a long time",
+     "channel": "CNBC Television",
+     "length": "7:41",
+     "published": "2026-01-06",
+     "name": "\"Not supercomputers, AI factories\"",
+     "role": "Jensen Huang · CEO, Nvidia",
+     "why": "He sells the machines that make intelligence.",
+     "start": 285,
+     "end": 318,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "g1ESjEGG1SM",
+     "title": "The $10 Trillion Bet on Humanoid Robots | Figure Founder Brett Adcock",
+     "channel": "Sourcery with Molly O'Shea",
+     "length": "33:01",
+     "published": "2026-04-30",
+     "name": "\"Little under half of GDP is human labor\"",
+     "role": "Brett Adcock · founder and CEO, Figure",
+     "why": "Why humanoid robots are pitched as the biggest business.",
+     "start": 1774,
+     "end": 1793,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "fwNYjshqZ10",
+     "title": "What Is Surveillance Capitalism? | Shoshana Zuboff",
+     "channel": "The Lavin Agency",
+     "length": "3:13",
+     "published": "2019-05-14",
+     "name": "\"Private human experience has been claimed for the marketplace\"",
+     "role": "Shoshana Zuboff · Harvard professor emerita, author of The Age of Surveillance Capitalism",
+     "why": "The age when people themselves were the product.",
+     "start": 90,
+     "end": 131,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "QiT2yK-5-yg",
+     "title": "An Honest Conversation on AI and Humanity @wef | Yuval Noah Harari",
+     "channel": "Yuval Noah Harari ",
+     "length": "18:36",
+     "published": "2026-01-25",
+     "name": "\"AI is not just another tool. It is an agent\"",
+     "role": "Yuval Noah Harari · historian, author of Sapiens",
+     "why": "Why this time is different.",
+     "start": 37,
+     "end": 80,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "UXK-LJ1VoDs",
+     "title": "AI Is Not Improving Productivity: Nobel Laureate Daron Acemoglu",
+     "channel": "MIT Sloan Management Review",
+     "length": "30:33",
+     "published": "2026-02-24",
+     "name": "\"We don't see much improvement in productivity\"",
+     "role": "Daron Acemoglu · MIT economist, 2024 Nobel laureate",
+     "why": "The sceptic with the data.",
+     "start": 1176,
+     "end": 1193,
+     "sells": "",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "n": "Episode 2",
+   "title": "Origin: what Musk means by consciousness",
+   "why": "In his own words: understanding the universe needs more minds, and more places for them to live. Everything else in this evening (AI, robots, brain chips) he frames as serving that.",
+   "videos": [
+    {
+     "id": "MjWlqYOfFpA",
+     "title": "Elon Musk on AI, Aliens & Why We Must Go to Mars | Full Talk",
+     "channel": "Voices of Success",
+     "length": "19:30",
+     "published": "2026-10-10",
+     "name": "The meaning of life, and why we must be multiplanetary",
+     "role": "Elon Musk · CEO of Tesla and SpaceX, founder of xAI and Neuralink",
+     "why": "\"Life insurance for life collectively.\" At the World Government Summit.",
+     "start": 90,
+     "end": 285,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "kZAGxQBY8Tw",
+     "title": "Elon Musk Motivation for Becoming Multi Planetary Species",
+     "channel": "Musk Vision",
+     "length": "3:03",
+     "published": "2022-11-10",
+     "name": "\"The light of consciousness should not be extinguished\"",
+     "role": "Elon Musk · CEO of Tesla and SpaceX, founder of xAI and Neuralink",
+     "why": "The defensive reason and the inspiring one.",
+     "start": 50,
+     "end": 148,
+     "sells": "",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "n": "Episode 3",
+   "title": "Before: when humans were the product",
+   "why": "The previous era of technology sold people: their time, attention and private experience, turned into predictions and sold on. This is the 'commoditising humans' the evening starts from.",
+   "videos": [
+    {
+     "id": "fwNYjshqZ10",
+     "title": "What Is Surveillance Capitalism? | Shoshana Zuboff",
+     "channel": "The Lavin Agency",
+     "length": "3:13",
+     "published": "2019-05-14",
+     "name": "Surveillance capitalism: experience turned into prediction products",
+     "role": "Shoshana Zuboff · Harvard professor emerita, author of The Age of Surveillance Capitalism",
+     "why": "The definition, from the person who named it.",
+     "start": 6,
+     "end": 193,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "T_mM2rXPi3w",
+     "title": "Surveillance Capitalism with Shoshana Zuboff",
+     "channel": "Azeem Azhar",
+     "length": "7:42",
+     "published": "2020-05-27",
+     "name": "\"Digital technology has been hijacked\"",
+     "role": "Shoshana Zuboff · Harvard professor emerita, author of The Age of Surveillance Capitalism",
+     "why": "How the promise of empowerment became extraction.",
+     "start": 88,
+     "end": 195,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "7FzNUc-ZFv4",
+     "title": "Will AI create useless class of people? - Yuval Noah Harari",
+     "channel": "Channel 4 News",
+     "length": "39:38",
+     "published": "2021-10-29",
+     "name": "When algorithms decide and nobody understands them",
+     "role": "Yuval Noah Harari · historian, author of Sapiens",
+     "why": "\"In 20 years... exactly zero\" will understand the financial system.",
+     "start": 1348,
+     "end": 1425,
+     "sells": "",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "n": "Episode 4",
+   "title": "Intelligence as a product",
+   "why": "Intelligence moves from something people have to something companies make and sell: by the token, from 'AI factories', even from data centres in space, and one day wired into the brain.",
+   "videos": [
+    {
+     "id": "IWqve2SlIeY",
+     "title": "‘Buy It From Us On A Meter…’, Sam Altman Says AI Will Be a Utility, People Should Buy It Like Water",
+     "channel": "Mint",
+     "length": "8:26",
+     "published": "2026-03-13",
+     "name": "AI as a utility, bought on a meter",
+     "role": "Sam Altman · CEO, OpenAI",
+     "why": "",
+     "start": 3,
+     "end": 79,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "IWqve2SlIeY",
+     "title": "‘Buy It From Us On A Meter…’, Sam Altman Says AI Will Be a Utility, People Should Buy It Like Water",
+     "channel": "Mint",
+     "length": "8:26",
+     "published": "2026-03-13",
+     "name": "\"Our business is going to look like selling tokens\"",
+     "role": "Sam Altman · CEO, OpenAI",
+     "why": "What exactly is being sold: units of thinking.",
+     "start": 350,
+     "end": 387,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "mP-TyDeVoUU",
+     "title": "Nvidia CEO Jensen Huang: We've been thinking about robotics for a long time",
+     "channel": "CNBC Television",
+     "length": "7:41",
+     "published": "2026-01-06",
+     "name": "AI factories produce intelligence",
+     "role": "Jensen Huang · CEO, Nvidia",
+     "why": "The factory metaphor, from the man who builds them.",
+     "start": 286,
+     "end": 461,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "k3Un1TizSNg",
+     "title": "Elon Musk explains how SpaceX could build AI data centers in space",
+     "channel": "VideoFromSpace",
+     "length": "14:44",
+     "published": "2026-06-09",
+     "name": "A gigawatt of AI compute a year, in space",
+     "role": "Elon Musk · CEO of Tesla and SpaceX, founder of xAI and Neuralink",
+     "why": "Intelligence manufactured at industrial scale.",
+     "start": 722,
+     "end": 823,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "VTNQJ8Z5nic",
+     "title": "Symbiotic Relationship with Artificial Intelligence | Joe Rogan and Elon Musk 2",
+     "channel": "Choose Truth",
+     "length": "6:08",
+     "published": "2020-05-09",
+     "name": "Humans as cyborgs: Neuralink and symbiosis with AI",
+     "role": "Elon Musk · CEO of Tesla and SpaceX, founder of xAI and Neuralink",
+     "why": "With Joe Rogan: why he wants a high-bandwidth link between brain and AI.",
+     "start": 10,
+     "end": 176,
+     "sells": "",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "n": "Episode 5",
+   "title": "Strength as a product",
+   "why": "Physical work becomes a product too: humanoid robots sold or rented to do what human bodies did.",
+   "videos": [
+    {
+     "id": "rEh06X4YMwk",
+     "title": "Tesla CEO Elon Musk says demand for Optimus robots 'will be insatiable'",
+     "channel": "CNBC Television",
+     "length": "3:53",
+     "published": "2025-05-20",
+     "name": "\"Humanoid robots will be the biggest product ever\"",
+     "role": "Elon Musk · CEO of Tesla and SpaceX, founder of xAI and Neuralink",
+     "why": "\"The demand will be insatiable.\"",
+     "start": 0,
+     "end": 46,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "rEh06X4YMwk",
+     "title": "Tesla CEO Elon Musk says demand for Optimus robots 'will be insatiable'",
+     "channel": "CNBC Television",
+     "length": "3:53",
+     "published": "2025-05-20",
+     "name": "Robots that teach themselves by self-play",
+     "role": "Elon Musk · CEO of Tesla and SpaceX, founder of xAI and Neuralink",
+     "why": "How a robot learns a job without a human teacher.",
+     "start": 165,
+     "end": 233,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "mP-TyDeVoUU",
+     "title": "Nvidia CEO Jensen Huang: We've been thinking about robotics for a long time",
+     "channel": "CNBC Television",
+     "length": "7:41",
+     "published": "2026-01-06",
+     "name": "Physical AI and robotics",
+     "role": "Jensen Huang · CEO, Nvidia",
+     "why": "Nvidia's bet: AI that moves in the real world.",
+     "start": 88,
+     "end": 288,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "g1ESjEGG1SM",
+     "title": "The $10 Trillion Bet on Humanoid Robots | Figure Founder Brett Adcock",
+     "channel": "Sourcery with Molly O'Shea",
+     "length": "33:01",
+     "published": "2026-04-30",
+     "name": "Scaling humanoid production",
+     "role": "Brett Adcock · founder and CEO, Figure",
+     "why": "From prototypes to factory lines.",
+     "start": 180,
+     "end": 394,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "Eu5mYMavctM",
+     "title": "Introducing Figure 03",
+     "channel": "Figure",
+     "length": "6:20",
+     "published": "2025-10-09",
+     "name": "Figure 03: the product, demonstrated",
+     "role": "Figure · company demonstration",
+     "why": "What the product looks like.",
+     "start": 25,
+     "end": 153,
+     "sells": "",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "n": "Episode 6",
+   "title": "What it means for people",
+   "why": "Musk's answer is abundance: work becomes optional. The critics ask who controls the machines, and whether the gains are even there yet.",
+   "videos": [
+    {
+     "id": "qfMNQ7Jtljs",
+     "title": "'Working will be Optional' : Elon Musk Predicts the Future Based on Rise of AI and Robotics | 4k",
+     "channel": "CNN-News18",
+     "length": "5:26",
+     "published": "2025-12-02",
+     "name": "\"Working will be optional\" in 10 or 15 years",
+     "role": "Elon Musk · CEO of Tesla and SpaceX, founder of xAI and Neuralink",
+     "why": "",
+     "start": 2,
+     "end": 26,
+     "sells": "",
+     "note": "",
+     "camp": {
+      "position": "Abundance",
+      "watch_for": "A date: 10 to 15 years."
+     }
+    },
+    {
+     "id": "N2-_KQLB54k",
+     "title": "Tesla shareholder meeting w/ Elon Musk SUPERCUT",
+     "channel": "Jacob & Isaac",
+     "length": "29:00",
+     "published": "2025-11-07",
+     "name": "The mission: sustainable abundance",
+     "role": "Elon Musk · CEO of Tesla and SpaceX, founder of xAI and Neuralink",
+     "why": "Tesla's 2025 shareholder meeting.",
+     "start": 36,
+     "end": 363,
+     "sells": "",
+     "note": "",
+     "camp": {
+      "position": "Abundance",
+      "watch_for": "Robots as the source of plenty."
+     }
+    },
+    {
+     "id": "pMjWLDvnApg",
+     "title": "Jensen Huang on Generative Computing, Re-industrialization, & Physical AI",
+     "channel": "Special Competitive Studies Project",
+     "length": "42:36",
+     "published": "2026-04-30",
+     "name": "\"AI is creating jobs\"",
+     "role": "Jensen Huang · CEO, Nvidia",
+     "why": "The builder's reply to job fears.",
+     "start": 1146,
+     "end": 1213,
+     "sells": "",
+     "note": "",
+     "camp": {
+      "position": "Abundance",
+      "watch_for": "Who gets the new jobs."
+     }
+    },
+    {
+     "id": "4qGz2uFuRvs",
+     "title": "Sam Altman: People are right to be anxious about AI",
+     "channel": "CNBC Television",
+     "length": "5:47",
+     "published": "2026-06-01",
+     "name": "\"People are right to be anxious\"",
+     "role": "Sam Altman · CEO, OpenAI",
+     "why": "Even the seller admits the industry hasn't explained how people stay in control.",
+     "start": 13,
+     "end": 203,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "MjWlqYOfFpA",
+     "title": "Elon Musk on AI, Aliens & Why We Must Go to Mars | Full Talk",
+     "channel": "Voices of Success",
+     "length": "19:30",
+     "published": "2026-10-10",
+     "name": "The danger of AI much smarter than us",
+     "role": "Elon Musk · CEO of Tesla and SpaceX, founder of xAI and Neuralink",
+     "why": "Musk's own warning.",
+     "start": 613,
+     "end": 808,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "UXK-LJ1VoDs",
+     "title": "AI Is Not Improving Productivity: Nobel Laureate Daron Acemoglu",
+     "channel": "MIT Sloan Management Review",
+     "length": "30:33",
+     "published": "2026-02-24",
+     "name": "\"AI is an information technology, not an automation technology\"",
+     "role": "Daron Acemoglu · MIT economist, 2024 Nobel laureate",
+     "why": "Why he doubts the robots-replace-us story.",
+     "start": 691,
+     "end": 833,
+     "sells": "",
+     "note": "",
+     "camp": {
+      "position": "Power and control",
+      "watch_for": "Productivity numbers, not promises."
+     }
+    },
+    {
+     "id": "t1gLIc9ebiE",
+     "title": "America is unprepared for 'economic storm' caused by AI, says MIT's Daron Acemoglu",
+     "channel": "CNBC Television",
+     "length": "5:54",
+     "published": "2024-10-23",
+     "name": "The economic storm: AI, ageing, globalisation",
+     "role": "Daron Acemoglu · MIT economist, 2024 Nobel laureate",
+     "why": "",
+     "start": 26,
+     "end": 143,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "7FzNUc-ZFv4",
+     "title": "Will AI create useless class of people? - Yuval Noah Harari",
+     "channel": "Channel 4 News",
+     "length": "39:38",
+     "published": "2021-10-29",
+     "name": "Algorithmic totalitarianism",
+     "role": "Yuval Noah Harari · historian, author of Sapiens",
+     "why": "The worst case if intelligence is owned by a few.",
+     "start": 691,
+     "end": 783,
+     "sells": "",
+     "note": "",
+     "camp": {
+      "position": "Power and control",
+      "watch_for": "Who owns the data and the machines."
+     }
+    },
+    {
+     "id": "UXK-LJ1VoDs",
+     "title": "AI Is Not Improving Productivity: Nobel Laureate Daron Acemoglu",
+     "channel": "MIT Sloan Management Review",
+     "length": "30:33",
+     "published": "2026-02-24",
+     "name": "\"AI will work alongside humans\"",
+     "role": "Daron Acemoglu · MIT economist, 2024 Nobel laureate",
+     "why": "His closing view.",
+     "start": 1662,
+     "end": 1685,
+     "sells": "",
+     "note": ""
+    }
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Scope and scale of consciousness",
+   "meaning": "Musk's stated mission: more minds, smarter minds, on more planets, to understand the universe.",
+   "who": "Elon Musk",
+   "added": "2026-12-02"
+  },
+  {
+   "term": "The light of consciousness",
+   "meaning": "Why he wants humans multiplanetary: so life and awareness survive a disaster on Earth.",
+   "who": "Elon Musk",
+   "added": "2026-12-02"
+  },
+  {
+   "term": "Sustainable abundance",
+   "meaning": "Tesla's mission: robots and AI producing so much that scarcity, and the need to work, fade.",
+   "who": "Elon Musk",
+   "added": "2026-12-02"
+  },
+  {
+   "term": "Intelligence as a utility",
+   "meaning": "AI sold like electricity, on a meter, by the token.",
+   "who": "Sam Altman",
+   "added": "2026-12-02"
+  },
+  {
+   "term": "AI factories",
+   "meaning": "Data centres described as factories whose product is intelligence (tokens).",
+   "who": "Jensen Huang",
+   "added": "2026-12-02"
+  },
+  {
+   "term": "Physical AI",
+   "meaning": "AI that acts in the physical world: robots, cars, humanoids.",
+   "who": "Jensen Huang",
+   "added": "2026-12-02"
+  },
+  {
+   "term": "Surveillance capitalism",
+   "meaning": "Turning private human experience into data and selling predictions of what people will do.",
+   "who": "Shoshana Zuboff",
+   "added": "2026-12-02"
+  },
+  {
+   "term": "AI as an agent",
+   "meaning": "AI that decides and changes by itself, not a tool someone uses.",
+   "who": "Yuval Noah Harari",
+   "added": "2026-12-02"
+  }
+ ],
+ "deeper": [
+  {
+   "id": "pMjWLDvnApg",
+   "start": 793,
+   "end": 1031,
+   "channel": "Special Competitive Studies Project",
+   "label": "Re-industrialising America through AI",
+   "why": "Huang on AI as a new industry"
+  },
+  {
+   "id": "QiT2yK-5-yg",
+   "start": 808,
+   "end": 1111,
+   "channel": "Yuval Noah Harari",
+   "label": "Should AI have legal personhood?",
+   "why": "Harari at Davos 2026"
+  },
+  {
+   "id": "g1ESjEGG1SM",
+   "start": 1581,
+   "end": 1947,
+   "channel": "Sourcery",
+   "label": "The hardest problems in robotics",
+   "why": "Adcock on what still doesn't work"
+  }
+ ],
+ "debate": {
+  "statement": "When intelligence and strength are products, do people get abundance, or lose power?",
+  "camps": [
+   "Abundance",
+   "Power and control"
+  ]
+ },
+ "pieces": 31,
+ "updated": "2026-12-02"
+}
