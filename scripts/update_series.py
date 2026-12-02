@@ -51,6 +51,7 @@ UPDATES = {
     "kenya-infrastructure-fund": {"track": "kenya-nif", "watch": "kenya-infrastructure-fund"},
     "fed-chair-tone": {"track": "fed-tone", "watch": "fed-chair-tone"},
     "elsa-lignos-voice": {"track": "voice-elsa-lignos", "watch": "elsa-lignos-voice"},
+    "musk-consciousness": {"track": "musk-consciousness", "watch": "musk-consciousness"},
 }
 OUTLETS = re.compile(r"bloomberg|cnbc|reuters|wall street journal|wsj|financial times|bbc|sky news|france 24|dw news|al jazeera|"
                      r"cnn|cbs|nbc|abc news|pbs|nikkei|arirang|cna|ndtv|citizen tv|ntv|ktn|k24|capital fm|quanta|numberphile|"
