@@ -1,10 +1,10 @@
 {
-  "generated": "2026-11-30",
+  "generated": "2026-12-02",
   "standard": "1.0",
   "grace_days": 30,
   "totals": {
     "entries": 26,
-    "ready_to_rule": 2,
+    "ready_to_rule": 4,
     "unscorable": 8,
     "ruled": 5,
     "moved": 2,
@@ -37,7 +37,7 @@
           "end": "2028-09-30",
           "precision": "month"
         },
-        "days_to_due": 670,
+        "days_to_due": 668,
         "resolution_class": "review",
         "capture": "live",
         "status": "PENDING",
@@ -59,26 +59,26 @@
       "rate_publishable": false,
       "live": 11,
       "backfill": 1,
-      "actionable": 2,
+      "actionable": 4,
       "next": {
         "topic": "crypto-winter-watch",
         "narrative": "Crypto Winter Watch",
-        "id": "klippsten-2026-bottom",
-        "claimant": "Cory Klippsten (Swan)",
-        "claim": "Bear markets bottom exactly 12 months after the peak → bottom ~late October 2026, floor ~$57.5K, no deep flush; then $200K after a $73K break.",
-        "horizon": "late October 2026",
+        "id": "soloway-2026-35k",
+        "claimant": "Gareth Soloway",
+        "claim": "Short-term bullish to $71-72K, then a flush toward ~$35,000 bottom right before the midterm elections.",
+        "horizon": "by October-November 2026",
         "due": {
-          "start": "2026-10-20",
-          "end": "2026-10-31",
+          "start": "2026-10-01",
+          "end": "2026-11-30",
           "precision": "range"
         },
-        "days_to_due": -30,
-        "resolution_class": "review",
+        "days_to_due": -2,
+        "resolution_class": "auto",
         "capture": "live",
         "status": "PENDING",
         "state": "ripening",
-        "source": "https://www.youtube.com/watch?v=wJBYU7xND00",
-        "actionable_on": "2026-11-30"
+        "source": "https://www.youtube.com/watch?v=xJyNgxAozQw",
+        "actionable_on": "2026-12-30"
       }
     }
   ],
@@ -95,7 +95,7 @@
         "end": "2026-08-07",
         "precision": "month"
       },
-      "days_to_due": -115,
+      "days_to_due": -117,
       "resolution_class": "review",
       "capture": "backfill",
       "status": "PENDING",
@@ -114,11 +114,11 @@
         "end": "2026-09-01",
         "precision": "day"
       },
-      "days_to_due": -90,
+      "days_to_due": -92,
       "resolution_class": "auto",
       "capture": "live",
       "status": "PENDING",
-      "state": "due",
+      "state": "overdue",
       "source": "https://www.youtube.com/watch?v=Hgikc09SCgM"
     },
     {
@@ -133,11 +133,11 @@
         "end": "2026-10-31",
         "precision": "range"
       },
-      "days_to_due": -30,
+      "days_to_due": -32,
       "resolution_class": "review",
       "capture": "live",
       "status": "PENDING",
-      "state": "ripening",
+      "state": "due",
       "source": "https://www.youtube.com/watch?v=wJBYU7xND00"
     },
     {
@@ -152,11 +152,11 @@
         "end": "2026-10-31",
         "precision": "range"
       },
-      "days_to_due": -30,
+      "days_to_due": -32,
       "resolution_class": "review",
       "capture": "live",
       "status": "PENDING",
-      "state": "ripening",
+      "state": "due",
       "source": "https://www.youtube.com/watch?v=XNuL97I8bvc"
     },
     {
@@ -171,11 +171,11 @@
         "end": "2026-11-30",
         "precision": "range"
       },
-      "days_to_due": 0,
+      "days_to_due": -2,
       "resolution_class": "auto",
       "capture": "live",
       "status": "PENDING",
-      "state": "in_window",
+      "state": "ripening",
       "source": "https://www.youtube.com/watch?v=xJyNgxAozQw"
     },
     {
@@ -190,7 +190,7 @@
         "end": "2027-02-28",
         "precision": "range"
       },
-      "days_to_due": 90,
+      "days_to_due": 88,
       "resolution_class": "review",
       "capture": "live",
       "status": "PENDING",
@@ -209,7 +209,7 @@
         "end": "2028-12-31",
         "precision": "range"
       },
-      "days_to_due": 762,
+      "days_to_due": 760,
       "resolution_class": "review",
       "capture": "live",
       "status": "PENDING",
@@ -228,7 +228,7 @@
         "end": "2026-12-31",
         "precision": "day"
       },
-      "days_to_due": 31,
+      "days_to_due": 29,
       "resolution_class": "auto",
       "capture": "live",
       "status": "PENDING",
@@ -247,7 +247,7 @@
         "end": "2027-08-31",
         "precision": "month"
       },
-      "days_to_due": 274,
+      "days_to_due": 272,
       "resolution_class": "review",
       "capture": "live",
       "status": "PENDING",
@@ -266,7 +266,7 @@
         "end": "2027-12-31",
         "precision": "year"
       },
-      "days_to_due": 396,
+      "days_to_due": 394,
       "resolution_class": "review",
       "capture": "live",
       "status": "PENDING",
@@ -285,7 +285,7 @@
         "end": "2028-09-30",
         "precision": "month"
       },
-      "days_to_due": 670,
+      "days_to_due": 668,
       "resolution_class": "review",
       "capture": "live",
       "status": "PENDING",
@@ -304,7 +304,7 @@
         "end": "2028-12-31",
         "precision": "range"
       },
-      "days_to_due": 762,
+      "days_to_due": 760,
       "resolution_class": "review",
       "capture": "live",
       "status": "PENDING",
@@ -323,7 +323,7 @@
         "end": "2030-12-31",
         "precision": "year"
       },
-      "days_to_due": 1492,
+      "days_to_due": 1490,
       "resolution_class": "auto",
       "capture": "live",
       "status": "PENDING",
@@ -342,7 +342,7 @@
         "end": "2030-12-31",
         "precision": "year"
       },
-      "days_to_due": 1492,
+      "days_to_due": 1490,
       "resolution_class": "review",
       "capture": "live",
       "status": "PENDING",
@@ -436,7 +436,7 @@
         "end": "2017-03-31",
         "precision": "range"
       },
-      "days_to_due": -3531,
+      "days_to_due": -3533,
       "resolution_class": "review",
       "capture": "backfill",
       "status": "REFUTED",
@@ -455,7 +455,7 @@
         "end": "2020-12-31",
         "precision": "year"
       },
-      "days_to_due": -2160,
+      "days_to_due": -2162,
       "resolution_class": "review",
       "capture": "backfill",
       "status": "AMBIGUOUS",
@@ -474,7 +474,7 @@
         "end": "2021-01-31",
         "precision": "range"
       },
-      "days_to_due": -2129,
+      "days_to_due": -2131,
       "resolution_class": "review",
       "capture": "backfill",
       "status": "AMBIGUOUS",
@@ -493,7 +493,7 @@
         "end": "2024-10-31",
         "precision": "range"
       },
-      "days_to_due": -760,
+      "days_to_due": -762,
       "resolution_class": "review",
       "capture": "backfill",
       "status": "REFUTED",
