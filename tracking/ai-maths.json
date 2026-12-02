@@ -3,8 +3,408 @@
  "name": "AI is doing new maths: what's real, who did it, what it changes",
  "line": "AI-assisted proofs (Riemann, Navier-Stokes, Erdős), the teams behind them, the mathematicians judging them, and what they change for encryption, software, chips and science.",
  "cat": "world",
- "checked": "2026-11-30T23:12:13.989094+00:00",
+ "checked": "2026-12-02T09:06:12.600355+00:00",
  "videos": [
+  {
+   "id": "1hDdnUeQtpg",
+   "title": "AI Is Writing Math Papers Now — Real Proofs? | Yui News Talk",
+   "channel": "Yui AI World",
+   "published": "2026-12-02",
+   "length": "5:53",
+   "found": "2026-12-02T09:06:12Z"
+  },
+  {
+   "id": "qxBGozLB_Os",
+   "title": "AI Is Solving Math Problems. Are We Near the Singularity?",
+   "channel": "Nikhil Malankar",
+   "published": "2026-12-02",
+   "length": "8:45",
+   "found": "2026-12-02T09:06:12Z"
+  },
+  {
+   "id": "h0OpokOaxrI",
+   "title": "The 167-Year-Old Math Problem (Riemann Hypothesis) that AI Just Solved, Explained Simply ⭐",
+   "channel": "The Daily Byte",
+   "published": "2026-12-02",
+   "length": "12:43",
+   "found": "2026-12-02T09:06:12Z"
+  },
+  {
+   "id": "R3FNlkrS2ew",
+   "title": "When AI Does the Math, Who Checks the Proof?",
+   "channel": "Peristyle",
+   "published": "2026-12-02",
+   "length": "8:34",
+   "found": "2026-12-02T09:06:12Z"
+  },
+  {
+   "id": "XM0O_dQ_nvM",
+   "title": "AI May Have Solved Math’s Greatest Mystery… The Riemann Hypothesis",
+   "channel": "AI Decode",
+   "published": "2026-12-02",
+   "length": "26:42",
+   "found": "2026-12-02T09:06:12Z"
+  },
+  {
+   "id": "UhvQUuo-7E0",
+   "title": "AI Just Claimed a 167-Year-Old Math Proof. No Human Can Read It.",
+   "channel": "Second Order Tech",
+   "published": "2026-12-02",
+   "length": "17:00",
+   "found": "2026-12-02T09:06:12Z"
+  },
+  {
+   "id": "jGiYK7O8UC8",
+   "title": "AI Didn't Break Encryption. It Found Something Stranger.",
+   "channel": "The Cinegraphics Show",
+   "published": "2026-12-02",
+   "length": "10:38",
+   "found": "2026-12-02T09:06:12Z"
+  },
+  {
+   "id": "OgFa6q1zjIc",
+   "title": "How Lean Checked the AI Proof of the Riemann Hypothesis",
+   "channel": "Atlas Academy",
+   "published": "2026-12-02",
+   "length": "7:23",
+   "found": "2026-12-02T09:06:12Z"
+  },
+  {
+   "id": "v04E-i1Z0yI",
+   "title": "Riemann Hypothesis Explained: The Prime Number Mystery AI Just Cracked",
+   "channel": "Eunoiax Ai",
+   "published": "2026-12-02",
+   "length": "6:49",
+   "found": "2026-12-02T09:06:12Z"
+  },
+  {
+   "id": "9aXjVUerWWo",
+   "title": "Did AI Just Solve the $1000000 Riemann Hypothesis?",
+   "channel": "Root Eleven ",
+   "published": "2026-12-02",
+   "length": "4:59",
+   "found": "2026-12-02T09:06:12Z"
+  },
+  {
+   "id": "AYMdFnXaUXI",
+   "title": "Riemann Hypothesis: Why It Matters | Claude",
+   "channel": "AI Product Labs Archives",
+   "published": "2026-12-02",
+   "length": "9:00",
+   "found": "2026-12-02T09:06:12Z"
+  },
+  {
+   "id": "0l4tJ_Z7XNM",
+   "title": "How a Mathematician and an AI Cracked a 167-Year-Old Problem",
+   "channel": "Insight",
+   "published": "2026-12-02",
+   "length": "16:39",
+   "found": "2026-12-02T09:06:12Z"
+  },
+  {
+   "id": "sPei5g-bWkQ",
+   "title": "The Riemann Hypothesis: Machine-Checked, Not Yet Understood",
+   "channel": "The Hidden Engine",
+   "published": "2026-12-02",
+   "length": "11:41",
+   "found": "2026-12-02T09:06:12Z"
+  },
+  {
+   "id": "5MLD42OKCLc",
+   "title": "AI Just Proved Maths' Most Famous Problem. No Human Can Read It Yet.",
+   "channel": "OpenKind",
+   "published": "2026-12-02",
+   "length": "3:02",
+   "found": "2026-12-02T09:06:12Z"
+  },
+  {
+   "id": "vUOKFgcVHjg",
+   "title": "Anthropic mathematician Riemann hypothesis: The 167-Year Proof & $107B AI Test",
+   "channel": "Going Towards Future",
+   "published": "2026-12-02",
+   "length": "27:50",
+   "found": "2026-12-02T09:06:12Z"
+  },
+  {
+   "id": "4kRLanoYV5g",
+   "title": "AI 'Broke' Encryption. The Math Says Otherwise.",
+   "channel": "Future Foundations",
+   "published": "2026-12-02",
+   "length": "13:56",
+   "found": "2026-12-02T09:06:12Z"
+  },
+  {
+   "id": "ehLCZsE7Ixs",
+   "title": "Digital Doomsday: Did AI Just Crack RSA Encryption?!",
+   "channel": "Ai Redline ",
+   "published": "2026-12-02",
+   "length": "8:34",
+   "found": "2026-12-02T09:06:12Z"
+  },
+  {
+   "id": "4BX-Ukc3HYw",
+   "title": "Claude Just Cracked Quantum-Proof Encryption — The AI Discovery That Changes Everything",
+   "channel": "Global Explainer",
+   "published": "2026-12-01",
+   "length": "9:34",
+   "found": "2026-12-02T09:06:12Z"
+  },
+  {
+   "id": "qi11VXBMA7A",
+   "title": "AI-Solved Mathematics | The Riemann Hypothesis Explained (Part 1)",
+   "channel": "Kamal Aghigh",
+   "published": "2026-12-01",
+   "length": "12:52",
+   "found": "2026-12-02T09:06:12Z"
+  },
+  {
+   "id": "dj3tiiviEss",
+   "title": "Riemann Hypothesis: The AI-Assisted Proof No Mathematician Has Read",
+   "channel": "Problemata",
+   "published": "2026-12-01",
+   "length": "15:42",
+   "found": "2026-12-02T09:06:12Z"
+  },
+  {
+   "id": "m3HKeTkfiG4",
+   "title": "What AI Proofs Mean to Working Mathematicians",
+   "channel": "Mira Solaris",
+   "published": "2026-12-01",
+   "length": "12:08",
+   "found": "2026-12-02T09:06:12Z"
+  },
+  {
+   "id": "w_dtrHp_hig",
+   "title": "A 167-Year-Old Math Problem May Be Solved by AI. Here's the Catch.",
+   "channel": "Next Intelligence",
+   "published": "2026-12-01",
+   "length": "6:37",
+   "found": "2026-12-02T09:06:12Z"
+  },
+  {
+   "id": "OCn2dmXzmgE",
+   "title": "AI Just Solved the 167-Year Prime Number Mystery (Riemann Hypothesis) | For Sleep",
+   "channel": "Slumber Odyssey",
+   "published": "2026-12-01",
+   "length": "2:01:48",
+   "found": "2026-12-02T09:06:12Z"
+  },
+  {
+   "id": "QDGaII7W39M",
+   "title": "How A Human And AI Solved The 167-Year-Old Riemann Hypothesis",
+   "channel": "Unseen Forces",
+   "published": "2026-12-01",
+   "length": "9:02",
+   "found": "2026-12-02T09:06:12Z"
+  },
+  {
+   "id": "RZDz_Ls30Is",
+   "title": "Claude Helped Prove a 167-Year-Old Math Problem",
+   "channel": "TechShift",
+   "published": "2026-12-01",
+   "length": "4:53",
+   "found": "2026-12-02T09:06:12Z"
+  },
+  {
+   "id": "zvtPgX4cxgE",
+   "title": "How to detect a fake AI math breakthrough",
+   "channel": "Loop&Izzy",
+   "published": "2026-12-01",
+   "length": "10:15",
+   "found": "2026-12-02T09:06:12Z"
+  },
+  {
+   "id": "fNgzRRhRRb4",
+   "title": "Has the Riemann Hypothesis Really Been Proven? AI, Lean & the $1M Millennium Problem Explained",
+   "channel": "Know Everything Hub",
+   "published": "2026-12-01",
+   "length": "7:54",
+   "found": "2026-12-02T09:06:12Z"
+  },
+  {
+   "id": "z6ShUdljfaM",
+   "title": "WHOA! Did A.I. just PROVE the RIEMANN HYPOTHESIS?!",
+   "channel": "The Math Show with Mr. DeClerico",
+   "published": "2026-12-01",
+   "length": "4:23",
+   "found": "2026-12-02T09:06:12Z"
+  },
+  {
+   "id": "ofh06iuqKzs",
+   "title": "Top Mathematician WARNS: AI Is Advancing Faster Than We Can Understand",
+   "channel": "Echoes of Inspiration",
+   "published": "2026-12-01",
+   "length": "14:57",
+   "found": "2026-12-02T09:06:12Z"
+  },
+  {
+   "id": "jjaZSLTyJc8",
+   "title": "AI and the Future of Mathematics | Full Faculty Panel",
+   "channel": "Learn Abundantly",
+   "published": "2026-12-01",
+   "length": "37:32",
+   "found": "2026-12-02T09:06:12Z"
+  },
+  {
+   "id": "XORUQeaMGYA",
+   "title": "AI broke the 87-year-old Jacobian conjecture with one formula. Check it yourself.",
+   "channel": "Breakthroughs With AI",
+   "published": "2026-12-01",
+   "length": "8:56",
+   "found": "2026-12-02T09:06:12Z"
+  },
+  {
+   "id": "hTukUCveme8",
+   "title": "OpenAI's October 2026 Math Flood Left Scientists Stunned",
+   "channel": "Proof Machine",
+   "published": "2026-12-01",
+   "length": "6:41",
+   "found": "2026-12-02T09:06:12Z"
+  },
+  {
+   "id": "8fn7SdaHSEY",
+   "title": "The Riemann Hypothesis, Visualized: what the new 17-million-line Lean proof claims",
+   "channel": "Brain Gym",
+   "published": "2026-12-01",
+   "length": "11:09",
+   "found": "2026-12-02T09:06:12Z"
+  },
+  {
+   "id": "uGmyXSJ9Sqg",
+   "title": "AI KILLED the Riemann Hypothesis… but REVIVED MATHEMATICIANS",
+   "channel": "The Gödel Paradox",
+   "published": "2026-12-01",
+   "length": "28:25",
+   "found": "2026-12-02T09:06:12Z"
+  },
+  {
+   "id": "wNnD-iV_nMk",
+   "title": "AI Solved Math's Hardest Problem. How Do We Know It's Real?",
+   "channel": "Ewerton Beyond",
+   "published": "2026-12-01",
+   "length": "12:43",
+   "found": "2026-12-02T09:06:12Z"
+  },
+  {
+   "id": "V7EgV7c5D_I",
+   "title": "OpenAI's Navier-Stokes Proof Was Questioned. Now a New Claim",
+   "channel": "AIToolAnalysis",
+   "published": "2026-12-01",
+   "length": "18:01",
+   "found": "2026-12-02T09:06:12Z"
+  },
+  {
+   "id": "dr0tu49k-m8",
+   "title": "AI and the Riemann Hypothesis: What the Lean Proof Changes",
+   "channel": "NELSON Thekkanath Ouseph",
+   "published": "2026-12-01",
+   "length": "9:02",
+   "found": "2026-12-02T09:06:12Z"
+  },
+  {
+   "id": "8rWwoZNeoZM",
+   "title": "Proved, Checked, Understood: AI and the Riemann Hypothesis",
+   "channel": "Bhupinder Klair",
+   "published": "2026-12-01",
+   "length": "6:15",
+   "found": "2026-12-02T09:06:12Z"
+  },
+  {
+   "id": "pZjVi4xEzDM",
+   "title": "AI Helped Prove the Riemann Hypothesis? What Was Actually Checked #aistory",
+   "channel": "pasa GOD",
+   "published": "2026-12-01",
+   "length": "5:18",
+   "found": "2026-12-02T09:06:12Z"
+  },
+  {
+   "id": "bAifVIfLD1Y",
+   "title": "Did AI Just Solve Mathematics' Greatest Mystery",
+   "channel": "logic doodle",
+   "published": "2026-12-01",
+   "length": "6:27",
+   "found": "2026-12-02T09:06:12Z"
+  },
+  {
+   "id": "g8UGWx7K2ks",
+   "title": "The AI News Network — Episode 36: Proof You Can Check, Robots With Steady Hands",
+   "channel": "Rob Trick",
+   "published": "2026-12-01",
+   "length": "13:04",
+   "found": "2026-12-02T09:06:12Z"
+  },
+  {
+   "id": "v9lvKFs6qTk",
+   "title": "Did Anthropic's Claude Crack RSA? The Bitcoin Panic, Explained",
+   "channel": "ARJ — AI & Robotics Journal",
+   "published": "2026-12-01",
+   "length": "8:23",
+   "found": "2026-12-02T09:06:12Z"
+  },
+  {
+   "id": "IS-kuvmIRnU",
+   "title": "Did an AI Just Break Post-Quantum Encryption?",
+   "channel": "CyberSecShui",
+   "published": "2026-12-01",
+   "length": "11:06",
+   "found": "2026-12-02T09:06:12Z"
+  },
+  {
+   "id": "oJeq2mcgy3Y",
+   "title": "The End of RSA? What You Need to Know About the AI Encryption Threat",
+   "channel": "The Second Why",
+   "published": "2026-12-01",
+   "length": "12:36",
+   "found": "2026-12-02T09:06:12Z"
+  },
+  {
+   "id": "696cm2hJ3Lw",
+   "title": "Did AI Just Break RSA? I Checked the Maths",
+   "channel": "Malav naik",
+   "published": "2026-12-01",
+   "length": "11:25",
+   "found": "2026-12-02T09:06:12Z"
+  },
+  {
+   "id": "FtQ9CynINBA",
+   "title": "Are AI Labs Hiding a Math Bombshell?",
+   "channel": "PaperOrRumor",
+   "published": "2026-12-01",
+   "length": "12:39",
+   "found": "2026-12-02T09:06:12Z"
+  },
+  {
+   "id": "53RZuy0aq1I",
+   "title": "The \"Galactic\" Algorithm Behind the AI Encryption Panic",
+   "channel": "The Hidden Stat",
+   "published": "2026-12-01",
+   "length": "16:13",
+   "found": "2026-12-02T09:06:12Z"
+  },
+  {
+   "id": "J7t7TgzBVcI",
+   "title": "The RSA-2048 Scare: What AI Actually Discovered",
+   "channel": "The Data Artist",
+   "published": "2026-12-01",
+   "length": "7:44",
+   "found": "2026-12-02T09:06:12Z"
+  },
+  {
+   "id": "xs1Vmum6I3M",
+   "title": "Did AI Just Break Encryption? What Anthropic Really Found   #claude #claudeai #anthropic",
+   "channel": "Asian Science Letters",
+   "published": "2026-12-01",
+   "length": "4:51",
+   "found": "2026-12-02T09:06:12Z"
+  },
+  {
+   "id": "3sx7p8ARyJQ",
+   "title": "First Programmers, Now Scientists? Mathematicians vs AI",
+   "channel": "NULL SIGNAL",
+   "published": "2026-11-30",
+   "length": "8:30",
+   "found": "2026-12-02T09:06:12Z"
+  },
   {
    "id": "3pY6OqWFTQc",
    "title": "The Riemann Hypothesis in 7 Levels (And How AI May Have Solved It)",
