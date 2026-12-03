@@ -3,8 +3,464 @@
  "name": "AI is doing new maths: what's real, who did it, what it changes",
  "line": "AI-assisted proofs (Riemann, Navier-Stokes, Erdős), the teams behind them, the mathematicians judging them, and what they change for encryption, software, chips and science.",
  "cat": "world",
- "checked": "2026-12-02T09:06:12.600355+00:00",
+ "checked": "2026-12-03T13:32:54.116066+00:00",
  "videos": [
+  {
+   "id": "q9mpLIgCAzs",
+   "title": "An AI-Assisted Riemann Hypothesis Proof Shrinks From 17 Million Lines to About 113,000",
+   "channel": "China Topics Boy",
+   "published": "2026-12-03",
+   "length": "7:40",
+   "found": "2026-12-03T13:32:54Z"
+  },
+  {
+   "id": "AScQCE9oaq0",
+   "title": "Did AI Just Break Navier-Stokes?",
+   "channel": "HexaValuation",
+   "published": "2026-12-03",
+   "length": "12:32",
+   "found": "2026-12-03T13:32:54Z"
+  },
+  {
+   "id": "2fcFplHsT_8",
+   "title": "Did AI Just Break Encryption? (The Math Behind the NSA Warning)",
+   "channel": "Everyday Science",
+   "published": "2026-12-03",
+   "length": "24:19",
+   "found": "2026-12-03T13:32:54Z"
+  },
+  {
+   "id": "HZJpvtmrYEs",
+   "title": "Prime Counting Function: How AI Used Ramanujan’s Mathematics to Break a 39 Year Barrier",
+   "channel": "Binary Verse AI",
+   "published": "2026-12-03",
+   "length": "17:43",
+   "found": "2026-12-03T13:32:54Z"
+  },
+  {
+   "id": "8cWMZTZz0S4",
+   "title": "AI is changing math but not how you think | DW News",
+   "channel": "DW News",
+   "published": "2026-12-03",
+   "length": "14:03",
+   "found": "2026-12-03T13:32:54Z"
+  },
+  {
+   "id": "4R2fxi5Naco",
+   "title": "AI Just Solved Math's Greatest Mystery — Who Gets the $1M?",
+   "channel": "Byte Horizon USA",
+   "published": "2026-12-03",
+   "length": "10:26",
+   "found": "2026-12-03T13:32:54Z"
+  },
+  {
+   "id": "oMULpS2xp24",
+   "title": "Will Claude's Riemann Proof Win the $1 Million Prize?",
+   "channel": "Bitwise AI",
+   "published": "2026-12-03",
+   "length": "4:39",
+   "found": "2026-12-03T13:32:54Z"
+  },
+  {
+   "id": "ByRSolR1Xc4",
+   "title": "What's Left for Humans Now That AI Has Helped Prove the Riemann Hypothesis?",
+   "channel": "Future Save",
+   "published": "2026-12-03",
+   "length": "6:29",
+   "found": "2026-12-03T13:32:54Z"
+  },
+  {
+   "id": "3SaKn_ue72s",
+   "title": "Riemann Hypothesis Explained: The AI Proof",
+   "channel": "Space in thoughts ",
+   "published": "2026-12-03",
+   "length": "8:09",
+   "found": "2026-12-03T13:32:54Z"
+  },
+  {
+   "id": "2xupbb_ULxg",
+   "title": "Can We Trust an AI Proof of the Riemann Hypothesis? - Computerphile",
+   "channel": "Computerphile",
+   "published": "2026-12-03",
+   "length": "11:26",
+   "found": "2026-12-03T13:32:54Z"
+  },
+  {
+   "id": "m6DKJmRiwO4",
+   "title": "The Maths Singularity Is Upon Us? AI Claims the Riemann Hypothesis | The North Brief",
+   "channel": "northnous",
+   "published": "2026-12-03",
+   "length": "5:14",
+   "found": "2026-12-03T13:32:54Z"
+  },
+  {
+   "id": "Abe2kGC9VRk",
+   "title": "The 167-Year Proof: How AI Solved the Riemann Hypothesis in 6 Weeks",
+   "channel": "Daniel Benisti",
+   "published": "2026-12-03",
+   "length": "3:10",
+   "found": "2026-12-03T13:32:54Z"
+  },
+  {
+   "id": "C8wpMCqcccU",
+   "title": "AI Found a Crack in Quantum-Safe Encryption. Should You Worry?",
+   "channel": "The AI Wire",
+   "published": "2026-12-03",
+   "length": "11:57",
+   "found": "2026-12-03T13:32:54Z"
+  },
+  {
+   "id": "ouqWXlANDeM",
+   "title": "AI Just Solved a 167-Year-Old Math Problem. Why That's Scary | Nate Soares x Steven Bartlett",
+   "channel": "Podcast Clipper",
+   "published": "2026-12-03",
+   "length": "4:50",
+   "found": "2026-12-03T13:32:54Z"
+  },
+  {
+   "id": "CdLCJCplDb0",
+   "title": "32.47 Proofs and Fact Checks: Theorem Proving and Fact Checking | Generative AI for Beginners",
+   "channel": "Human Foundations",
+   "published": "2026-12-03",
+   "length": "15:03",
+   "found": "2026-12-03T13:32:54Z"
+  },
+  {
+   "id": "vkcyqX8FKOQ",
+   "title": "31.36 Proof Checkers as Judges: Verification and Lean Proofs | Generative AI for Beginners",
+   "channel": "Human Foundations",
+   "published": "2026-12-03",
+   "length": "15:03",
+   "found": "2026-12-03T13:32:54Z"
+  },
+  {
+   "id": "D47xDmsbe7o",
+   "title": "OpenAI Proved Paul Erdős Wrong About Simple Dots",
+   "channel": "DoesMath",
+   "published": "2026-12-03",
+   "length": "11:00",
+   "found": "2026-12-03T13:32:54Z"
+  },
+  {
+   "id": "nyrM6jweujM",
+   "title": "Post-Quantum Encryption Explained (Why AI Labs Just Panicked)",
+   "channel": "Spokio Studio",
+   "published": "2026-12-03",
+   "length": "11:23",
+   "found": "2026-12-03T13:32:54Z"
+  },
+  {
+   "id": "GAaXxXqa9OI",
+   "title": "Did AI Just Break Encryption? NSA Warning, RSA & Post-Quantum Explained",
+   "channel": "AIex The AI Workbench",
+   "published": "2026-12-03",
+   "length": "10:03",
+   "found": "2026-12-03T13:32:54Z"
+  },
+  {
+   "id": "96ECcVHBTGU",
+   "title": "Anthropic Encryption RSA Scare: Quantum Stocks +35%, Bitcoin −12%. Real or Overreaction?",
+   "channel": "AI Native Investor",
+   "published": "2026-12-03",
+   "length": "8:40",
+   "found": "2026-12-03T13:32:54Z"
+  },
+  {
+   "id": "qqByXrXid0o",
+   "title": "Did AI Just Break Internet Encryption? What Really Happened",
+   "channel": "SMC Algo",
+   "published": "2026-12-03",
+   "length": "4:45",
+   "found": "2026-12-03T13:32:54Z"
+  },
+  {
+   "id": "VRRuFAXyINA",
+   "title": "Did AI Just Crack Encryption? What's Real, Plus 1 Million Satellites | Future Link",
+   "channel": "Bradford Smith | Neuralink P3 | Future Link Pod",
+   "published": "2026-12-03",
+   "length": "17:02",
+   "found": "2026-12-03T13:32:54Z"
+  },
+  {
+   "id": "rDvs8sgwJJ0",
+   "title": "AI helped solve the greatest mystery in maths. But who gets the $1m prize? - BBC World Service",
+   "channel": "BBC World Service",
+   "published": "2026-12-02",
+   "length": "6:57",
+   "found": "2026-12-03T13:32:54Z"
+  },
+  {
+   "id": "ZOT-a5xu3G8",
+   "title": "AI Is Suddenly Solving Maths Problems Nobody Could. What's Real? (The Erdős Problems)",
+   "channel": "Decode With Gus",
+   "published": "2026-12-02",
+   "length": "10:19",
+   "found": "2026-12-03T13:32:54Z"
+  },
+  {
+   "id": "dcxzqm_-xco",
+   "title": "Why Learn Math If A.I.  Can Do It?",
+   "channel": "Planet Beta",
+   "published": "2026-12-02",
+   "length": "18:20",
+   "found": "2026-12-03T13:32:54Z"
+  },
+  {
+   "id": "nG8LAokbOqE",
+   "title": "Can AI Replace Humans? Mathematicians Already Tested It",
+   "channel": "LinkRot",
+   "published": "2026-12-02",
+   "length": "9:08",
+   "found": "2026-12-03T13:32:54Z"
+  },
+  {
+   "id": "qTewybjYvr8",
+   "title": "How a Mathematician and an AI Cracked a 167-Year-Old Problem",
+   "channel": "Insight",
+   "published": "2026-12-02",
+   "length": "16:39",
+   "found": "2026-12-03T13:32:54Z"
+  },
+  {
+   "id": "VUdbIUEIeqw",
+   "title": "Claude, a Riemann Proof Claim, and Five Unfinished Checks",
+   "channel": "BizflowAI",
+   "published": "2026-12-02",
+   "length": "4:58",
+   "found": "2026-12-03T13:32:54Z"
+  },
+  {
+   "id": "VY23E3ouSck",
+   "title": "Did AI Prove the Riemann Hypothesis? The Einstein Test",
+   "channel": "AI Data Slate",
+   "published": "2026-12-02",
+   "length": "14:48",
+   "found": "2026-12-03T13:32:54Z"
+  },
+  {
+   "id": "vulvxno0yVM",
+   "title": "Did an AI Really Solve a $1,000,000 Math Problem?",
+   "channel": "Neural Pathways Academy",
+   "published": "2026-12-02",
+   "length": "15:21",
+   "found": "2026-12-03T13:32:54Z"
+  },
+  {
+   "id": "6QweI42Rjfo",
+   "title": "When AI Writes 17 Million Lines of Proof — What Does “Verified” Really Mean?",
+   "channel": "Vault 101",
+   "published": "2026-12-02",
+   "length": "5:29",
+   "found": "2026-12-03T13:32:54Z"
+  },
+  {
+   "id": "l60Y7s1-3kU",
+   "title": "The Riemann Hypothesis is not solved, but AI just changed the game",
+   "channel": "Codefire",
+   "published": "2026-12-02",
+   "length": "5:37",
+   "found": "2026-12-03T13:32:54Z"
+  },
+  {
+   "id": "7TOLF3k10xk",
+   "title": "AI Is Now Solving Open Math Problems. Who Checks the Proofs?",
+   "channel": "TechCut Daily",
+   "published": "2026-12-02",
+   "length": "8:49",
+   "found": "2026-12-03T13:32:54Z"
+  },
+  {
+   "id": "1XspyjJb75w",
+   "title": "AI Cracked an Open 8-Point Math Problem — Lean 4 Accepted Every Line (Ep. 2)",
+   "channel": "The Jeremy McCarty Collective",
+   "published": "2026-12-02",
+   "length": "3:32",
+   "found": "2026-12-03T13:32:54Z"
+  },
+  {
+   "id": "JnKQwcvaUKw",
+   "title": "The Riemann Hypothesis and Claude. What Was Actually Proved?",
+   "channel": "Aha Grid Lab",
+   "published": "2026-12-02",
+   "length": "18:49",
+   "found": "2026-12-03T13:32:54Z"
+  },
+  {
+   "id": "VFGvR9Lbk1E",
+   "title": "6 AI Agents vs. Unsolved Math — Day 1: 189M Primes, The 1,597 Trap & Our Plan",
+   "channel": "The Jeremy McCarty Collective",
+   "published": "2026-12-02",
+   "length": "5:04",
+   "found": "2026-12-03T13:32:54Z"
+  },
+  {
+   "id": "y7otRAiWOjE",
+   "title": "AI Is Solving Mathematics. Is Encryption Next?",
+   "channel": "BREAKAWAY - Real Stories. A Brighter Tomorrow",
+   "published": "2026-12-02",
+   "length": "14:20",
+   "found": "2026-12-03T13:32:54Z"
+  },
+  {
+   "id": "rzYwOI2Bs2A",
+   "title": "Guillaume Baud, 18, Says AI Agents Solved 2,616 Open Math Problems. Here's the Catch.",
+   "channel": "Rara Media",
+   "published": "2026-12-02",
+   "length": "6:58",
+   "found": "2026-12-03T13:32:54Z"
+  },
+  {
+   "id": "a5T_zJlqPc0",
+   "title": "Did Claude PROVE Riemann?! 76,000-Line Proof, Opus 5.6 SPOTTED?, ChatGPT Limits & MORE! AI NEWS",
+   "channel": "Internet Elo",
+   "published": "2026-12-02",
+   "length": "12:03",
+   "found": "2026-12-03T13:32:54Z"
+  },
+  {
+   "id": "RVxYs9qm8M4",
+   "title": "Did AI Just Prove the Riemann Hypothesis? (17 Million Lines No Human Has Read)",
+   "channel": "MathHouse",
+   "published": "2026-12-02",
+   "length": "8:28",
+   "found": "2026-12-03T13:32:54Z"
+  },
+  {
+   "id": "Sv-RoMtsOe0",
+   "title": "\"I suspect no human completely understands\" | Oxford mathematician on Claude's Riemann proof",
+   "channel": "Builder Gang",
+   "published": "2026-12-02",
+   "length": "11:39",
+   "found": "2026-12-03T13:32:54Z"
+  },
+  {
+   "id": "hkT-0Ew-Ksk",
+   "title": "AI Just Solved The Hardest Math Problem (AGI is next)",
+   "channel": "Inside the Silicon Mind with Firas Sozan",
+   "published": "2026-12-02",
+   "length": "59:24",
+   "found": "2026-12-03T13:32:54Z"
+  },
+  {
+   "id": "dHeD0_j5ZDY",
+   "title": "The Great Divergence- AI and the End of Human Math",
+   "channel": "Mirurim",
+   "published": "2026-12-02",
+   "length": "6:58",
+   "found": "2026-12-03T13:32:54Z"
+  },
+  {
+   "id": "16FCBKfs_ek",
+   "title": "SpaceX's $1.75T IPO & AI Cracks an 80-Year Math Problem | Moonshots EP #257 in 6 Minutes",
+   "channel": "exponentialtimes",
+   "published": "2026-12-02",
+   "length": "6:04",
+   "found": "2026-12-03T13:32:54Z"
+  },
+  {
+   "id": "7bUWHq3g0RQ",
+   "title": "How Hard Is Math for AI? GPT, Erdős Problems and AI-Difficulty",
+   "channel": "TalkTensors: AI Podcast Covering ML Papers",
+   "published": "2026-12-02",
+   "length": "1:04:35",
+   "found": "2026-12-03T13:32:54Z"
+  },
+  {
+   "id": "FSD4t1TdxzY",
+   "title": "Did AI Crack RSA-2048? What Anthropic’s Papers Actually Show",
+   "channel": "UnhypedTechRealityCheck",
+   "published": "2026-12-02",
+   "length": "15:29",
+   "found": "2026-12-03T13:32:54Z"
+  },
+  {
+   "id": "_uakNjlJ718",
+   "title": "Did AI just crack the 49 year old math that secures the internet?",
+   "channel": "Fireship",
+   "published": "2026-12-02",
+   "length": "5:17",
+   "found": "2026-12-03T13:32:54Z"
+  },
+  {
+   "id": "AmT6gF1MG6Y",
+   "title": "Scott Aaronson Heard Rumors That AI Labs Hold Encryption Bombshells",
+   "channel": "What the Evidence Shows",
+   "published": "2026-12-02",
+   "length": "7:32",
+   "found": "2026-12-03T13:32:54Z"
+  },
+  {
+   "id": "bbV95uB9gkk",
+   "title": "Did AI Just Crack Bank Encryption? We Gave Claude 15 Locks.",
+   "channel": "SegFault",
+   "published": "2026-12-02",
+   "length": "7:33",
+   "found": "2026-12-03T13:32:54Z"
+  },
+  {
+   "id": "56JgsOrqJz4",
+   "title": "The Bank of England Won't Say If AI Can Break Encryption",
+   "channel": "Jack Nyange",
+   "published": "2026-12-02",
+   "length": "9:17",
+   "found": "2026-12-03T13:32:54Z"
+  },
+  {
+   "id": "TMBGiZiEhIk",
+   "title": "RSA-2048: How AI Is Racing to Break the Internet's Master Lock.",
+   "channel": "Odd Receipts Animations",
+   "published": "2026-12-02",
+   "length": "8:31",
+   "found": "2026-12-03T13:32:54Z"
+  },
+  {
+   "id": "AqbC5OgY3mQ",
+   "title": "AI Just Helped Prove the Riemann Hypothesis. Is Your Encryption Still Safe?",
+   "channel": "Cybersecurity Learning",
+   "published": "2026-12-02",
+   "length": "12:11",
+   "found": "2026-12-03T13:32:54Z"
+  },
+  {
+   "id": "sJIVLfJRtVY",
+   "title": "Did Claude Just Break Encryption? What Actually Happened (I Checked)",
+   "channel": "AI Advisor",
+   "published": "2026-12-02",
+   "length": "11:12",
+   "found": "2026-12-03T13:32:54Z"
+  },
+  {
+   "id": "Z0phLU3ATfA",
+   "title": "Did AI Just Break Encryption? Here's What Actually Happened",
+   "channel": "Marc Kaz",
+   "published": "2026-12-02",
+   "length": "3:50",
+   "found": "2026-12-03T13:32:54Z"
+  },
+  {
+   "id": "dE2qJGYq-qE",
+   "title": "AI Didn't Break Encryption. Anthropic's Claude Cracked the Replacement",
+   "channel": "Seb Moska",
+   "published": "2026-12-02",
+   "length": "5:59",
+   "found": "2026-12-03T13:32:54Z"
+  },
+  {
+   "id": "nf7bBvbPTGc",
+   "title": "Did AI Just Crack the Internet's Lock? (RSA-2048 Explained)",
+   "channel": "Hypothetix",
+   "published": "2026-12-02",
+   "length": "3:07",
+   "found": "2026-12-03T13:32:54Z"
+  },
+  {
+   "id": "i5RMXY4gGgs",
+   "title": "Did Anthropic's AI Just Break Quantum Encryption?",
+   "channel": "Root Cause",
+   "published": "2026-12-02",
+   "length": "5:17",
+   "found": "2026-12-03T13:32:54Z"
+  },
   {
    "id": "1hDdnUeQtpg",
    "title": "AI Is Writing Math Papers Now — Real Proofs? | Yui News Talk",
