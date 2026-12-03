@@ -1,0 +1,610 @@
+{
+ "id": "new-world-order",
+ "cat": "world",
+ "region": "world",
+ "g": "g3",
+ "glow": "rgba(200,150,80,.4)",
+ "shelf": true,
+ "name": "The new world order: politics and economics",
+ "stance": "Tracked",
+ "status": "Leaders (Xi, Putin) and the UN (Guterres) now say multipolarity is here; realists (Mearsheimer) date it to 2017; Bremmer argues the US is not declining and the world is leaderless (G-Zero). The economic lens follows debt, the dollar and BRICS money; the Global South asks what the new order offers it. Conspiracy-theory uses of the phrase are left out. Tracked daily.",
+ "claim": "The US-led order is giving way to a contested, multipolar one; who wins depends on power, money and who the Global South sides with.",
+ "born": 2017,
+ "watched": 20,
+ "eps": [
+  {
+   "n": "Episode 1",
+   "title": "Meet the voices",
+   "why": "The leaders who claim the new order, the thinkers who explain it, and the economists who follow the money. One line each.",
+   "videos": [
+    {
+     "id": "2mD1E8OUsWo",
+     "title": "Why Can’t America Contain China? | Ask The Professor",
+     "channel": "John Mearsheimer - Offensive Realism",
+     "length": "10:15",
+     "published": "2026-10-16",
+     "name": "\"In 2017 the US moved out of the unipolar world\"",
+     "role": "John Mearsheimer · University of Chicago, realist scholar",
+     "why": "The realist: power, not ideas, decides.",
+     "start": 294,
+     "end": 318,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "faAC-Kf_iYA",
+     "title": "The false Thucydides trap?  | GZERO Media",
+     "channel": "GZERO Media",
+     "length": "4:30",
+     "published": "2026-06-20",
+     "name": "\"We are not in the old order we thought we were in\"",
+     "role": "Ian Bremmer · founder, Eurasia Group and GZERO Media",
+     "why": "Named the leaderless 'G-Zero' world in 2012.",
+     "start": 24,
+     "end": 47,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "cjiBelnHPbA",
+     "title": "Expert who wrote about \"Thucydides trap\" reacts to Xi Jinping warning to Trump about U.S. and China",
+     "channel": "CBS News",
+     "length": "5:34",
+     "published": "2026-05-15",
+     "name": "\"War is not inevitable, but...\"",
+     "role": "Graham Allison · Harvard Kennedy School, author of the Thucydides Trap",
+     "why": "A rising power against a ruling one.",
+     "start": 80,
+     "end": 99,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "1D5S-2Q14ck",
+     "title": "The US-China battle for global dominance | Ian Bremmer Explains",
+     "channel": "GZERO Media",
+     "length": "3:28",
+     "published": "2026-10-02",
+     "name": "\"An equal and orderly multipolar world\"",
+     "role": "Xi Jinping · President of China",
+     "why": "China's own phrase for what it wants.",
+     "start": 91,
+     "end": 105,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "3UyQPV5r4sE",
+     "title": "Russia’s Putin calls for reset of World Order, targets West as he speaks at BRICS Summit 2026",
+     "channel": "ANI News",
+     "length": "6:56",
+     "published": "2026-09-12",
+     "name": "\"The unipolar system... is becoming a thing of the past\"",
+     "role": "Vladimir Putin · President of Russia",
+     "why": "At the 2026 BRICS summit in New Delhi.",
+     "start": 149,
+     "end": 174,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "36wNibURU-w",
+     "title": "UN Chief António Guterres on global power, AI, and a world in crisis | GZERO World with Ian Bremmer",
+     "channel": "GZERO Media",
+     "length": "23:46",
+     "published": "2026-09-25",
+     "name": "\"An irreversible trend to multipolarity\"",
+     "role": "António Guterres · UN Secretary-General",
+     "why": "The view from the institution that was built for the old order.",
+     "start": 336,
+     "end": 350,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "spvsVYpiKUQ",
+     "title": "Why the World Order Is Shifting | Ray Dalio - World Governments Summit",
+     "channel": "World Governments Summit",
+     "length": "8:21",
+     "published": "2026-11-11",
+     "name": "\"What is the value of money? What is debt money? How does that work?\"",
+     "role": "Ray Dalio · Founder of Bridgewater Associates",
+     "why": "",
+     "start": 69,
+     "end": 91,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "ZfLzk8aqlgQ",
+     "title": "14th USLS 2026 - Kishore Mahbubani",
+     "channel": "Humanitarian Affairs Asia",
+     "length": "30:27",
+     "published": "2026-11-03",
+     "name": "\"Democracies are designed to be selfish. They're designed to take care of the interests of \"",
+     "role": "Kishore Mahbubani · Political Scientist and Former President of the United Nations Security Council",
+     "why": "",
+     "start": 1564,
+     "end": 1601,
+     "sells": "",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "n": "Episode 2",
+   "title": "Origin: the order being replaced",
+   "why": "After 1991 one superpower set the rules and tried to fold China in through trade. Mearsheimer dates the end of that to 2017.",
+   "videos": [
+    {
+     "id": "2mD1E8OUsWo",
+     "title": "Why Can’t America Contain China? | Ask The Professor",
+     "channel": "John Mearsheimer - Offensive Realism",
+     "length": "10:15",
+     "published": "2026-10-16",
+     "name": "Why engagement with China delayed the pivot",
+     "role": "John Mearsheimer · University of Chicago, realist scholar",
+     "why": "The old bet: make China rich and it becomes like us.",
+     "start": 116,
+     "end": 261,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "2mD1E8OUsWo",
+     "title": "Why Can’t America Contain China? | Ask The Professor",
+     "channel": "John Mearsheimer - Offensive Realism",
+     "length": "10:15",
+     "published": "2026-10-16",
+     "name": "The transition to a multipolar world",
+     "role": "John Mearsheimer · University of Chicago, realist scholar",
+     "why": "China and Russia become great powers.",
+     "start": 265,
+     "end": 354,
+     "sells": "",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "n": "Episode 3",
+   "title": "The political lens: 2026, in date order",
+   "why": "Europe sidelined, the Thucydides warning between Xi and Trump, BRICS in New Delhi, the UN admitting its institutions are out of date, and the realists' view of what China will do next.",
+   "videos": [
+    {
+     "id": "ZYIi1HThqKc",
+     "title": "Trump administration sidelines, threatens Europe in Iran war: EU flounders in new world order",
+     "channel": "FRANCE 24 English",
+     "length": "12:36",
+     "published": "2026-03-27",
+     "name": "March: Europe sidelined by Washington",
+     "role": "Saskia Bricmont · Member of the European Parliament",
+     "why": "Traditional diplomacy against unilateralism.",
+     "start": 71,
+     "end": 253,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "97Ew4_B0z8I",
+     "title": "Is the World Order Actually Disintegrating? | with Ian Bremmer",
+     "channel": "What Could Go Right? Podcast",
+     "length": "37:11",
+     "published": "2026-04-22",
+     "name": "April: why China is stronger in the long term",
+     "role": "Ian Bremmer · founder, Eurasia Group and GZERO Media",
+     "why": "",
+     "start": 514,
+     "end": 573,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "cjiBelnHPbA",
+     "title": "Expert who wrote about \"Thucydides trap\" reacts to Xi Jinping warning to Trump about U.S. and China",
+     "channel": "CBS News",
+     "length": "5:34",
+     "published": "2026-05-15",
+     "name": "May: the Thucydides Trap, after Xi warns Trump",
+     "role": "Graham Allison · Harvard Kennedy School",
+     "why": "",
+     "start": 23,
+     "end": 99,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "faAC-Kf_iYA",
+     "title": "The false Thucydides trap?  | GZERO Media",
+     "channel": "GZERO Media",
+     "length": "4:30",
+     "published": "2026-06-20",
+     "name": "June: \"the false Thucydides trap?\"",
+     "role": "Ian Bremmer · founder, Eurasia Group and GZERO Media",
+     "why": "China's own use of the idea.",
+     "start": 81,
+     "end": 160,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "3UyQPV5r4sE",
+     "title": "Russia’s Putin calls for reset of World Order, targets West as he speaks at BRICS Summit 2026",
+     "channel": "ANI News",
+     "length": "6:56",
+     "published": "2026-09-12",
+     "name": "September: \"the unipolar order is ending\"",
+     "role": "Vladimir Putin · President of Russia",
+     "why": "BRICS summit, New Delhi.",
+     "start": 130,
+     "end": 230,
+     "sells": "",
+     "note": "",
+     "camp": {
+      "position": "Multipolar is here",
+      "watch_for": "BRICS as the vehicle."
+     }
+    },
+    {
+     "id": "Za7whJ1ctcc",
+     "title": "FULL SPEECH: Xi Jinping Says China, US 'Must Act as Responsible' Powers",
+     "channel": "Times Now World",
+     "length": "13:44",
+     "published": "2026-09-25",
+     "name": "September: \"a new approach for major countries to get along\"",
+     "role": "Xi Jinping · President of China",
+     "why": "Speaking alongside Trump.",
+     "start": 609,
+     "end": 719,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "36wNibURU-w",
+     "title": "UN Chief António Guterres on global power, AI, and a world in crisis | GZERO World with Ian Bremmer",
+     "channel": "GZERO Media",
+     "length": "23:46",
+     "published": "2026-09-25",
+     "name": "September: \"they don't correspond to the realities of today's world\"",
+     "role": "António Guterres · UN Secretary-General",
+     "why": "On the UN's own institutions.",
+     "start": 238,
+     "end": 300,
+     "sells": "",
+     "note": "",
+     "camp": {
+      "position": "Multipolar is here",
+      "watch_for": "Reform of the Security Council."
+     }
+    },
+    {
+     "id": "1D5S-2Q14ck",
+     "title": "The US-China battle for global dominance | Ian Bremmer Explains",
+     "channel": "GZERO Media",
+     "length": "3:28",
+     "published": "2026-10-02",
+     "name": "October: competing visions for the world order",
+     "role": "Ian Bremmer · founder, Eurasia Group and GZERO Media",
+     "why": "",
+     "start": 55,
+     "end": 131,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "faAC-Kf_iYA",
+     "title": "The false Thucydides trap?  | GZERO Media",
+     "channel": "GZERO Media",
+     "length": "4:30",
+     "published": "2026-06-20",
+     "name": "\"The US is not declining\": America's relative strength",
+     "role": "Ian Bremmer · founder, Eurasia Group and GZERO Media",
+     "why": "The strongest case against the decline story.",
+     "start": 157,
+     "end": 263,
+     "sells": "",
+     "note": "",
+     "camp": {
+      "position": "The US is still strongest",
+      "watch_for": "Economy, military, technology measured, not felt."
+     }
+    },
+    {
+     "id": "QeXpdeRVt3E",
+     "title": "'Try To Be…': Prof. Mearsheimer Explains What He Would Tell Xi Jinping If He Were An Advisor",
+     "channel": "NDTV World",
+     "length": "22:52",
+     "published": "2026-11-22",
+     "name": "November: Xi's Monroe Doctrine",
+     "role": "John Mearsheimer · University of Chicago, realist scholar",
+     "why": "\"If we have a Monroe Doctrine, they should have a Monroe Doctrine.\"",
+     "start": 67,
+     "end": 207,
+     "sells": "",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "n": "Episode 4",
+   "title": "The economic lens: debt, the dollar and BRICS money",
+   "why": "Behind the politics: debt cycles, whether the dollar is losing its place, and what BRICS can and cannot do with money.",
+   "videos": [
+    {
+     "id": "spvsVYpiKUQ",
+     "title": "Why the World Order Is Shifting | Ray Dalio - World Governments Summit",
+     "channel": "World Governments Summit",
+     "length": "8:21",
+     "published": "2026-11-11",
+     "name": "The five forces driving the changing world order",
+     "role": "Ray Dalio · Founder of Bridgewater Associates",
+     "why": "Five forces of world order",
+     "start": 71,
+     "end": 176,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "spvsVYpiKUQ",
+     "title": "Why the World Order Is Shifting | Ray Dalio - World Governments Summit",
+     "channel": "World Governments Summit",
+     "length": "8:21",
+     "published": "2026-11-11",
+     "name": "The world will change dramatically in 10 years",
+     "role": "Ray Dalio · Founder of Bridgewater Associates",
+     "why": "Future outlook",
+     "start": 230,
+     "end": 331,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "SLigyc-6qKY",
+     "title": "Ray Dalio: The World Order Has Unraveled",
+     "channel": "Prof G Markets",
+     "length": "30:26",
+     "published": "2026-04-30",
+     "name": "Multilateralism is over replaced by a power rules world order",
+     "role": "Ray Dalio · Founder of Bridgewater Associates and global macro investor",
+     "why": "The breakdown of the post-1945 international order",
+     "start": 284,
+     "end": 371,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "SLigyc-6qKY",
+     "title": "Ray Dalio: The World Order Has Unraveled",
+     "channel": "Prof G Markets",
+     "length": "30:26",
+     "published": "2026-04-30",
+     "name": "Gold surpasses currencies as the second largest central bank reserve",
+     "role": "Ray Dalio · Founder of Bridgewater Associates and global macro investor",
+     "why": "The shifting landscape of global reserve assets",
+     "start": 796,
+     "end": 857,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "0m4GpI2PbBc",
+     "title": "Ray Dalio Warns of US Debt Crisis Within Three Years",
+     "channel": "Bloomberg Television",
+     "length": "8:37",
+     "published": "2026-10-06",
+     "name": "Understanding Debt and Monetary Cycles",
+     "role": "Ray Dalio · Founder of Bridgewater Associates",
+     "why": "Debt mechanics and government spending imbalances",
+     "start": 31,
+     "end": 231,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "FoIeLnRSANk",
+     "title": "What De-Dollarization Means for You and Your Portfolio | Ken Rogoff",
+     "channel": "The David Lin Report Clips",
+     "length": "4:31",
+     "published": "2026-04-03",
+     "name": "The King of a Smaller Hill: The Dollar in a Multipolar Currency World",
+     "role": "Kenneth Rogoff · Professor of Economics, Harvard University",
+     "why": "Multipolar currency dynamics and dollar share",
+     "start": 96,
+     "end": 194,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "FoIeLnRSANk",
+     "title": "What De-Dollarization Means for You and Your Portfolio | Ken Rogoff",
+     "channel": "The David Lin Report Clips",
+     "length": "4:31",
+     "published": "2026-04-03",
+     "name": "How Sanctions and Underground Trade Drive De-Dollarization via RMB and Crypto",
+     "role": "Kenneth Rogoff · Professor of Economics, Harvard University",
+     "why": "De-dollarization settlement methods",
+     "start": 25,
+     "end": 98,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "wjRp5pJjjPg",
+     "title": "Is the world giving up on the US dollar? | The Global Story",
+     "channel": "BBC News",
+     "length": "26:31",
+     "published": "2026-09-02",
+     "name": "Reserve currency status allows the US to borrow more at lower rates",
+     "role": "Kenneth Rogoff · Harvard Economics Professor and former IMF Chief Economist",
+     "why": "Dollar/Debt",
+     "start": 89,
+     "end": 204,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "wjRp5pJjjPg",
+     "title": "Is the world giving up on the US dollar? | The Global Story",
+     "channel": "BBC News",
+     "length": "26:31",
+     "published": "2026-09-02",
+     "name": "The dollar has peaked and will face a more diversified future",
+     "role": "Kenneth Rogoff · Harvard Economics Professor and former IMF Chief Economist",
+     "why": "Future/Crypto",
+     "start": 1413,
+     "end": 1554,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "mOOqmVshh_s",
+     "title": "Is the Dollar Losing Its Luster?",
+     "channel": "Bloomberg Television",
+     "length": "9:39",
+     "published": "2026-06-06",
+     "name": "US Fiscal Problems and the Rise of a Multipolar Order",
+     "role": "Kenneth Rogoff · Harvard University Economics Professor and former IMF Chief Economist",
+     "why": "US national debt, domestic politics, and global multipolarity",
+     "start": 354,
+     "end": 426,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "mOOqmVshh_s",
+     "title": "Is the Dollar Losing Its Luster?",
+     "channel": "Bloomberg Television",
+     "length": "9:39",
+     "published": "2026-06-06",
+     "name": "Erosion of Safe-Haven Status and Market Liquidity",
+     "role": "Kenneth Rogoff · Harvard University Economics Professor and former IMF Chief Economist",
+     "why": "Treasury debt premiums and structural dollar dominance",
+     "start": 423,
+     "end": 579,
+     "sells": "",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "n": "Episode 5",
+   "title": "The Global South and Africa",
+   "why": "What a multipolar world offers, and costs, countries outside the West.",
+   "videos": [
+    {
+     "id": "3UyQPV5r4sE",
+     "title": "Russia’s Putin calls for reset of World Order, targets West as he speaks at BRICS Summit 2026",
+     "channel": "ANI News",
+     "length": "6:56",
+     "published": "2026-09-12",
+     "name": "A Security Council seat for the Global South",
+     "role": "Vladimir Putin · President of Russia",
+     "why": "The offer BRICS makes.",
+     "start": 228,
+     "end": 291,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "ZfLzk8aqlgQ",
+     "title": "14th USLS 2026 - Kishore Mahbubani",
+     "channel": "Humanitarian Affairs Asia",
+     "length": "30:27",
+     "published": "2026-11-03",
+     "name": "The Paradox of Education",
+     "role": "Kishore Mahbubani · Political Scientist and Former President of the United Nations Security Council",
+     "why": "Humanity's education vs. reality",
+     "start": 72,
+     "end": 310,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "uTVISV-jaY4",
+     "title": "BRICS Offers a Path to Multipolarity, Says Former South African Minister",
+     "channel": "CGTN Europe",
+     "length": "3:48",
+     "published": "2026-09-13",
+     "name": "BRICS and the Multipolar World Order",
+     "role": "Rob Davies · Former Minister of Trade and Industry of South Africa",
+     "why": "How BRICS offers developing nations an alternative pathway to equitable global development.",
+     "start": 5,
+     "end": 137,
+     "sells": "",
+     "note": ""
+    }
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Unipolar / multipolar",
+   "meaning": "One superpower sets the rules (after 1991) against several great powers competing (from about 2017, says Mearsheimer).",
+   "who": "John Mearsheimer",
+   "added": "2026-12-03"
+  },
+  {
+   "term": "G-Zero",
+   "meaning": "A world where no country or group is willing and able to lead.",
+   "who": "Ian Bremmer",
+   "added": "2026-12-03"
+  },
+  {
+   "term": "Thucydides Trap",
+   "meaning": "The danger of war when a rising power threatens to displace a ruling one.",
+   "who": "Graham Allison",
+   "added": "2026-12-03"
+  },
+  {
+   "term": "Containment",
+   "meaning": "Holding a rival back by alliances and military position, as the US did with the Soviet Union.",
+   "who": "John Mearsheimer",
+   "added": "2026-12-03"
+  },
+  {
+   "term": "Monroe Doctrine",
+   "meaning": "A great power's claim that its own region is off-limits to rivals; Mearsheimer says China will want one too.",
+   "who": "John Mearsheimer",
+   "added": "2026-12-03"
+  },
+  {
+   "term": "BRICS",
+   "meaning": "Brazil, Russia, India, China, South Africa and newer members; pitched as the Global South's alternative bloc.",
+   "who": "Vladimir Putin",
+   "added": "2026-12-03"
+  },
+  {
+   "term": "De-dollarisation",
+   "meaning": "Countries reducing their use of the US dollar in trade and reserves.",
+   "who": "Economists",
+   "added": "2026-12-03"
+  }
+ ],
+ "deeper": [
+  {
+   "id": "36wNibURU-w",
+   "start": 594,
+   "end": 768,
+   "channel": "GZERO Media",
+   "label": "The limits of superpower and the rise of impunity",
+   "why": "Guterres with Ian Bremmer"
+  },
+  {
+   "id": "QeXpdeRVt3E",
+   "start": 307,
+   "end": 435,
+   "channel": "NDTV World",
+   "label": "How fast high-end weapons run out",
+   "why": "Mearsheimer on what a war would actually cost"
+  }
+ ],
+ "debate": {
+  "statement": "Is the US-led order over, or is the US still the strongest power in a leaderless world?",
+  "camps": [
+   "Multipolar is here",
+   "The US is still strongest"
+  ]
+ },
+ "pieces": 34,
+ "updated": "2026-12-03"
+}
