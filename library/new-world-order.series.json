@@ -7,7 +7,7 @@
  "shelf": true,
  "name": "The new world order: politics and economics",
  "stance": "Tracked",
- "status": "Leaders (Xi, Putin) and the UN (Guterres) now say multipolarity is here; realists (Mearsheimer) date it to 2017; Bremmer argues the US is not declining and the world is leaderless (G-Zero). The economic lens follows debt, the dollar and BRICS money; the Global South asks what the new order offers it. Conspiracy-theory uses of the phrase are left out. Tracked daily.",
+ "status": "Leaders and analysts continue to map out the economic and political shifts of the emerging multipolar order, with new focus on reserve asset diversification and BRICS policy implementation.",
  "claim": "The US-led order is giving way to a contested, multipolar one; who wins depends on power, money and who the Global South sides with.",
  "born": 2017,
  "watched": 20,
@@ -322,6 +322,21 @@
      "end": 207,
      "sells": "",
      "note": ""
+    },
+    {
+     "id": "xkX-8zoHQEI",
+     "title": "PUTIN, XI & TRUMP — THE BATTLE FOR A NEW WORLD ORDER HAS BEGUN! | PEPE ESCOBAR",
+     "channel": "Mohamed Elouardi",
+     "length": "10:01",
+     "published": "2026-12-02",
+     "name": "Petroleum production and the ICC's waning authority",
+     "role": "Pepe Escobar · geopolitical analyst",
+     "why": "It highlights BRICS consensus on petroleum supply and the wider loss of faith in Western legal institutions.",
+     "start": 77,
+     "end": 133,
+     "sells": "",
+     "note": "",
+     "added": "2026-12-03"
     }
    ]
   },
@@ -454,7 +469,13 @@
      "start": 1413,
      "end": 1554,
      "sells": "",
-     "note": ""
+     "note": "",
+     "echo": [
+      {
+       "date": "2026-12-03",
+       "how": "New insights on Treasury bond demand and de-dollarization reaffirm Rogoff's points on a diversified currency future."
+      }
+     ]
     },
     {
      "id": "mOOqmVshh_s",
@@ -483,6 +504,21 @@
      "end": 579,
      "sells": "",
      "note": ""
+    },
+    {
+     "id": "wSn65FYqRS4",
+     "title": "Gold Revaluation Incoming! De-dollarization and Global Reserve Trends | Luke Gromen Silver & Gold",
+     "channel": "Gold Silver Investing",
+     "length": "16:59",
+     "published": "2026-12-03",
+     "name": "Foreigners buying gold instead of Treasury bonds",
+     "role": "Guest · financial commentator",
+     "why": "It adds recent evidence on how central banks are shifting their FX reserves away from Treasuries.",
+     "start": 379,
+     "end": 459,
+     "sells": "",
+     "note": "",
+     "added": "2026-12-03"
     }
    ]
   },
@@ -578,6 +614,12 @@
    "meaning": "Countries reducing their use of the US dollar in trade and reserves.",
    "who": "Economists",
    "added": "2026-12-03"
+  },
+  {
+   "term": "Refined petroleum products",
+   "meaning": "Processed oil supplies whose increased production BRICS members plan to target.",
+   "who": "Pepe Escobar",
+   "added": "2026-12-03"
   }
  ],
  "deeper": [
@@ -605,6 +647,37 @@
    "The US is still strongest"
   ]
  },
- "pieces": 34,
- "updated": "2026-12-03"
+ "pieces": 36,
+ "updated": "2026-12-03",
+ "considered": [
+  "wSn65FYqRS4",
+  "xkX-8zoHQEI"
+ ],
+ "quiet": 0,
+ "changes": [
+  {
+   "date": "2026-12-03",
+   "watched": 2,
+   "added": [
+    {
+     "name": "Foreigners buying gold instead of Treasury bonds",
+     "role": "Guest · financial commentator",
+     "episode": "The economic lens: debt, the dollar and BRICS money"
+    },
+    {
+     "name": "Petroleum production and the ICC's waning authority",
+     "role": "Pepe Escobar · geopolitical analyst",
+     "episode": "The political lens: 2026, in date order"
+    }
+   ],
+   "echoed": [
+    {
+     "name": "The dollar has peaked and will face a more diversified future",
+     "how": "New insights on Treasury bond demand and de-dollarization reaffirm Rogoff's points on a diversified currency future."
+    }
+   ],
+   "dropped": [],
+   "headline": "New commentary details how foreign buyers shift from Treasury bonds to gold and outlines BRICS petroleum strategies."
+  }
+ ]
 }
