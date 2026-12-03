@@ -7,10 +7,10 @@
  "shelf": true,
  "name": "Reading the Fed chair's tone",
  "stance": "Tracked",
- "status": "Each meeting: Kevin Warsh's moments tagged hawkish, dovish or balanced, then the market reaction. Warsh has chaired since June 2026: hold in June and July, a hawkish Jackson Hole speech in August, the first hike in three years on 16 September, a hold on 28 October with two officials wanting a hike. Next: 9 December. Still being watched: 5 clips (the Jackson Hole speech and market-reaction coverage); they are added as they arrive. Tracked daily.",
+ "status": "Each meeting: Kevin Warsh's moments tagged hawkish, dovish or balanced, then the market reaction. Warsh has chaired since June 2026: hold in June and July, a hawkish Jackson Hole speech in August, the first hike in three years on 16 September, a hold on 28 October with two officials wanting a hike. Next: 9 December. Tracked daily.",
  "claim": "Warsh signals in plain, unhedged sentences; the market answers through yields, the dollar, stocks and commodities.",
  "born": 2026,
- "watched": 19,
+ "watched": 24,
  "eps": [
   {
    "n": "Meeting 1",
@@ -201,6 +201,21 @@
      "verdict": "Dovish",
      "start": 272,
      "end": 320,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "sFtbuWPhFbY",
+     "title": "Bond Yields at 19-Year High After Fed Holds; Tech Earnings Lift Stocks | Bloomberg Brief 07/30/2026",
+     "channel": "Bloomberg Television",
+     "length": "42:55",
+     "published": "2026-07-30",
+     "name": "Reaction: bond yields at a 19-year high, tech earnings lift stocks",
+     "role": "Bloomberg Brief, 30 July",
+     "why": "The morning after: where yields, stocks and the dollar went.",
+     "verdict": "Market reaction",
+     "start": 223,
+     "end": 347,
      "sells": "",
      "note": ""
     },
@@ -427,6 +442,51 @@
      "end": 108,
      "sells": "",
      "note": ""
+    },
+    {
+     "id": "OT4SkwAbsxE",
+     "title": "US hikes interest rates as fears grow of global oil shock over Iran War | BBC News",
+     "channel": "BBC News",
+     "length": "7:01",
+     "published": "2026-09-16",
+     "name": "Reaction: the hike, and fears of an oil shock",
+     "role": "BBC News",
+     "why": "Oil and the global picture on hike day.",
+     "verdict": "Market reaction",
+     "start": 0,
+     "end": 39,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "lL7WFIpgyoA",
+     "title": "BOJ Fails to Support Yen in Hawkish Central Bank Week: Market Analysis",
+     "channel": "Bloomberg Television",
+     "length": "3:06",
+     "published": "2026-09-18",
+     "name": "Reaction: the yen in a hawkish central bank week",
+     "role": "Bloomberg",
+     "why": "Currencies after the Fed and the Bank of Japan.",
+     "verdict": "Market reaction",
+     "start": 4,
+     "end": 60,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "E1jayUe-ATw",
+     "title": "Two More Interest Rate Hikes \"Very Likely\" for 2026, Earnings Boost Investor Confidence",
+     "channel": "Schwab Network",
+     "length": "6:27",
+     "published": "2026-09-25",
+     "name": "Reaction: two more hikes \"very likely\", and stocks",
+     "role": "Schwab Network",
+     "why": "A week later: what stocks and rate bets priced in.",
+     "verdict": "Market reaction",
+     "start": 23,
+     "end": 102,
+     "sells": "",
+     "note": ""
     }
    ]
   },
@@ -492,6 +552,21 @@
      "verdict": "Hawkish",
      "start": 448,
      "end": 473,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "ByVBGZCGkvw",
+     "title": "Bloomberg Brief 10/29/2026",
+     "channel": "Bloomberg Television",
+     "length": "43:23",
+     "published": "2026-10-29",
+     "name": "Reaction: the morning after the hold",
+     "role": "Bloomberg Brief, 29 October",
+     "why": "Stocks, yields and the dollar after the hold.",
+     "verdict": "Market reaction",
+     "start": 13,
+     "end": 330,
      "sells": "",
      "note": ""
     }
@@ -573,6 +648,6 @@
    "Behind the curve"
   ]
  },
- "pieces": 30,
+ "pieces": 35,
  "updated": "2026-12-01"
 }
