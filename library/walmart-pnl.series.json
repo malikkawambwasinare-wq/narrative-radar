@@ -1,0 +1,592 @@
+{
+ "id": "walmart-pnl",
+ "cat": "money",
+ "region": "world",
+ "g": "g2",
+ "glow": "rgba(80,150,255,.4)",
+ "shelf": true,
+ "name": "Walmart: can the shopper keep paying?",
+ "stance": "Tracked",
+ "status": "Third-quarter results on 19 November 2026 beat expectations and the outlook was raised for the third time this year; in August the shares fell 7-9% on weak sales; going into the holidays the Chief Merchant calls the consumer \"pretty resilient\". Tracked daily: results, guidance, and what moves profit: prices and tariffs, fuel, membership, advertising, and the shopper. Not found on video yet: Walmart workers or suppliers speaking about the results.",
+ "claim": "Walmart can keep prices low and still grow profit, because membership, advertising and online sales now pay for the low prices.",
+ "born": 2023,
+ "watched": 12,
+ "eps": [
+  {
+   "n": "Episode 1",
+   "title": "Origin: how Walmart makes its money",
+   "why": "Before the numbers: the machine behind them. Groceries bring people in every week; what they buy on the way out is where the profit is.",
+   "videos": [
+    {
+     "id": "mEgZajtRJmI",
+     "title": "How Walmart Is Beating Everyone In Groceries",
+     "channel": "CNBC",
+     "length": "12:04",
+     "published": "2023-10-22",
+     "name": "From the first supermarket to Walmart's entry into groceries",
+     "role": "CNBC · Stacy Mitchell, Institute for Local Self-Reliance",
+     "why": "October 2023: how American grocery consolidated, and how Walmart walked in.",
+     "start": 164,
+     "end": 321,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "mEgZajtRJmI",
+     "title": "How Walmart Is Beating Everyone In Groceries",
+     "channel": "CNBC",
+     "length": "12:04",
+     "published": "2023-10-22",
+     "name": "Scale and frequency: how groceries make the profit possible",
+     "role": "CNBC · Melissa Repko, retail reporter, with analysts",
+     "why": "Over $300 billion of groceries a year with Sam's Club; people buy food every week, so they keep coming back.",
+     "start": 319,
+     "end": 557,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "mEgZajtRJmI",
+     "title": "How Walmart Is Beating Everyone In Groceries",
+     "channel": "CNBC",
+     "length": "12:04",
+     "published": "2023-10-22",
+     "name": "\"That's really where it makes its money\"",
+     "role": "Melissa Repko · CNBC retail reporter",
+     "why": "The cross-aisle: you come for milk and leave with a lamp. The line to keep in mind all evening.",
+     "start": 682,
+     "end": 715,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "b3mS_CSdtnc",
+     "title": "How Doug McMillon Turned Walmart Into a $1T Tech Giant | WSJ Leadership Institute",
+     "channel": "WSJ Podcasts",
+     "length": "31:15",
+     "published": "2026-02-09",
+     "name": "Twelve years ago everyone said Walmart was toast",
+     "role": "Doug McMillon · Walmart CEO 2014–2026",
+     "why": "The man who ran it for twelve years: why the stores came first, e-commerce second.",
+     "start": 64,
+     "end": 235,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "b3mS_CSdtnc",
+     "title": "How Doug McMillon Turned Walmart Into a $1T Tech Giant | WSJ Leadership Institute",
+     "channel": "WSJ Podcasts",
+     "length": "31:15",
+     "published": "2026-02-09",
+     "name": "Paying workers more before Wall Street wanted it",
+     "role": "Doug McMillon · Walmart CEO 2014–2026",
+     "why": "Two expensive, controversial decisions: wages and prices. Why he says the stores would not have recovered without them.",
+     "start": 232,
+     "end": 404,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "b3mS_CSdtnc",
+     "title": "How Doug McMillon Turned Walmart Into a $1T Tech Giant | WSJ Leadership Institute",
+     "channel": "WSJ Podcasts",
+     "length": "31:15",
+     "published": "2026-02-09",
+     "name": "Buying Jet.com, and the losses that built the online business",
+     "role": "Doug McMillon · Walmart CEO 2014–2026",
+     "why": "\"We had to go through pain including a bunch of losses to get there.\" Where today's e-commerce profit came from.",
+     "start": 401,
+     "end": 676,
+     "sells": "",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "n": "Episode 2",
+   "title": "Catch-up: 2026, quarter by quarter",
+   "why": "In date order, from the May results to the holiday push this week: what the company said, and what the market heard.",
+   "videos": [
+    {
+     "id": "CbTgjdYKIpQ",
+     "title": "Walmart CFO John David Rainey: We have the ability to navigate higher fuel prices",
+     "channel": "CNBC Television",
+     "length": "4:02",
+     "published": "2026-05-21",
+     "name": "May: sales beat, but fuel eats into profit",
+     "role": "John David Rainey · Walmart CFO",
+     "why": "First-quarter results: revenue good, operating income hit by higher fuel costs.",
+     "start": 0,
+     "end": 57,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "CbTgjdYKIpQ",
+     "title": "Walmart CFO John David Rainey: We have the ability to navigate higher fuel prices",
+     "channel": "CNBC Television",
+     "length": "4:02",
+     "published": "2026-05-21",
+     "name": "May: the gap between richer and poorer shoppers widens",
+     "role": "John David Rainey · Walmart CFO",
+     "why": "\"Does the consumer have the ability to navigate the higher fuel prices?\" His answer: a little pressure, mostly lower down.",
+     "start": 55,
+     "end": 132,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "CbTgjdYKIpQ",
+     "title": "Walmart CFO John David Rainey: We have the ability to navigate higher fuel prices",
+     "channel": "CNBC Television",
+     "length": "4:02",
+     "published": "2026-05-21",
+     "name": "May: SNAP cuts and late tax refunds hit the start of the quarter",
+     "role": "John David Rainey · Walmart CFO",
+     "why": "Government benefits are part of Walmart's sales. When they move, the quarter moves.",
+     "start": 130,
+     "end": 172,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "70Zno2UjI2U",
+     "title": "Walmart Tumbles on Sales; Coty Falls on Forecast | Stock Movers",
+     "channel": "Bloomberg Podcasts",
+     "length": "4:09",
+     "published": "2026-08-20",
+     "name": "August: Walmart falls 7% on the day",
+     "role": "Alix Steel · Bloomberg Radio",
+     "why": "Second-quarter results disappoint; the market reaction in real time, and the higher-income shopper behind the growth.",
+     "start": 0,
+     "end": 84,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "G2atrFSX5D4",
+     "title": "Walmart looks to pass tariff refunds onto shoppers after disappointing earnings report",
+     "channel": "CBS News",
+     "length": "3:13",
+     "published": "2026-08-20",
+     "name": "August: low prices, and still a slump",
+     "role": "Kelly O'Grady · CBS MoneyWatch",
+     "why": "Gas prices squeezing what shoppers spend in store. \"To see this from Walmart was pretty crazy.\"",
+     "start": 27,
+     "end": 108,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "PQORnk7zuLc",
+     "title": "Walmart CEO unveils new membership offer with Sam’s Club",
+     "channel": "Good Morning America",
+     "length": "3:29",
+     "published": "2026-10-20",
+     "name": "October: one membership for Walmart+ and Sam's Club",
+     "role": "John Furner · Walmart CEO",
+     "why": "Announced on Good Morning America: a bundle priced under Amazon Prime's $139.",
+     "start": 0,
+     "end": 34,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "yeUTov6Mfa0",
+     "title": "WMT Earnings Add Consumer Muscle, Rising Inflation Raises Risks",
+     "channel": "Schwab Network",
+     "length": "8:22",
+     "published": "2026-11-19",
+     "name": "November 19: the third-quarter numbers",
+     "role": "Marley Kayden · Schwab Network",
+     "why": "Revenue, earnings per share and the e-commerce breakdown, read straight from the release.",
+     "start": 81,
+     "end": 130,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "yeUTov6Mfa0",
+     "title": "WMT Earnings Add Consumer Muscle, Rising Inflation Raises Risks",
+     "channel": "Schwab Network",
+     "length": "8:22",
+     "published": "2026-11-19",
+     "name": "Outlook raised for the third time this year",
+     "role": "Marley Kayden · Schwab Network",
+     "why": "And the capital spending behind it: more than 80% of US online orders are filled from stores.",
+     "start": 194,
+     "end": 267,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "WkMM5Aftyik",
+     "title": "Walmart CEO John Furner on Q3 results: Customers continue to look for value",
+     "channel": "CNBC Television",
+     "length": "6:50",
+     "published": "2026-11-19",
+     "name": "The CEO on the quarter: \"customers continue to look for value\"",
+     "role": "John Furner · Walmart CEO",
+     "why": "Furner's first year in the job, in his words on CNBC.",
+     "start": 41,
+     "end": 114,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "WkMM5Aftyik",
+     "title": "Walmart CEO John Furner on Q3 results: Customers continue to look for value",
+     "channel": "CNBC Television",
+     "length": "6:50",
+     "published": "2026-11-19",
+     "name": "Who is shopping now: the higher-income customer",
+     "role": "John Furner · Walmart CEO",
+     "why": "\"Let's go to what you are seeing with the consumer right now.\" Why richer households matter to the margin.",
+     "start": 256,
+     "end": 335,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "1HxXzGKxS0I",
+     "title": "Walmart Leaning on Value and AI for Holidays",
+     "channel": "Bloomberg Podcasts",
+     "length": "6:09",
+     "published": "2026-11-28",
+     "name": "November 28: \"the consumer's pretty resilient\"",
+     "role": "Julie Barber · Walmart Chief Merchant",
+     "why": "The latest, going into the holidays: careful, but still spending.",
+     "start": 22,
+     "end": 78,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "1HxXzGKxS0I",
+     "title": "Walmart Leaning on Value and AI for Holidays",
+     "channel": "Bloomberg Podcasts",
+     "length": "6:09",
+     "published": "2026-11-28",
+     "name": "Where Walmart is winning share: style and food",
+     "role": "Julie Barber · Walmart Chief Merchant",
+     "why": "After raising the full-year forecast: the categories taking share from rivals.",
+     "start": 75,
+     "end": 105,
+     "sells": "",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "n": "Episode 3",
+   "title": "The other camp: a great company at too high a price?",
+   "why": "Nobody here says Walmart is a bad business. The argument is about the price of its shares, its margins, and the shopper at the bottom.",
+   "videos": [
+    {
+     "id": "EvX2VmQA9Kc",
+     "title": "Walmart Boosted from E-Commerce, Agentic Shopping",
+     "channel": "Bloomberg Television",
+     "length": "3:43",
+     "published": "2026-11-19",
+     "name": "The case for: high-margin services pay for low prices",
+     "role": "Sarah Henry · Logan Capital Management, portfolio manager",
+     "why": "The flywheel: advertising and membership let Walmart price at rock bottom and still hold its margin.",
+     "start": 0,
+     "end": 71,
+     "sells": "",
+     "note": "",
+     "camp": {
+      "position": "The flywheel works",
+      "watch_for": "Which services she names, and how big they are next to groceries."
+     }
+    },
+    {
+     "id": "HXfcLGOhGoo",
+     "title": "'Fast Money' traders talk how high gas prices are impacting consumers following Walmart results",
+     "channel": "CNBC Television",
+     "length": "4:42",
+     "published": "2026-05-22",
+     "name": "Advertising: the stat that changes the comparison with Amazon",
+     "role": "Steve Grasso · CNBC Fast Money trader",
+     "why": "Ad revenue out of the release, and why he would buy the dip.",
+     "start": 190,
+     "end": 266,
+     "sells": "",
+     "note": "",
+     "camp": {
+      "position": "The flywheel works",
+      "watch_for": "Advertising is a small share of sales; listen for its share of profit."
+     }
+    },
+    {
+     "id": "HXfcLGOhGoo",
+     "title": "'Fast Money' traders talk how high gas prices are impacting consumers following Walmart results",
+     "channel": "CNBC Television",
+     "length": "4:42",
+     "published": "2026-05-22",
+     "name": "A price war with Kroger, paid for in margin",
+     "role": "Dan Nathan · Risk Reversal Advisors",
+     "why": "When rivals cut prices, Walmart has to follow, \"to a consumer that's strapped right now.\"",
+     "start": 47,
+     "end": 111,
+     "sells": "",
+     "note": "",
+     "camp": {
+      "position": "Margins under pressure",
+      "watch_for": "Whether the price war shows up in Walmart's own numbers."
+     }
+    },
+    {
+     "id": "HXfcLGOhGoo",
+     "title": "'Fast Money' traders talk how high gas prices are impacting consumers following Walmart results",
+     "channel": "CNBC Television",
+     "length": "4:42",
+     "published": "2026-05-22",
+     "name": "Card data: low-income shoppers run out before payday",
+     "role": "Julie Biel · CNBC Fast Money",
+     "why": "The end-of-month pullback in credit card data, and why the valuation leaves no room for it.",
+     "start": 109,
+     "end": 192,
+     "sells": "",
+     "note": "",
+     "camp": {
+      "position": "Margins under pressure",
+      "watch_for": "Data from cards, not from Walmart."
+     }
+    },
+    {
+     "id": "y7FnwMKsDEc",
+     "title": "Walmart's (WMT) 9% Drop: When a Great Stock Gets Too Expensive",
+     "channel": "James Harrington",
+     "length": "13:05",
+     "published": "2026-08-23",
+     "name": "\"Valuation matters, even for great companies\"",
+     "role": "J. Washington · independent investment commentator",
+     "why": "After the 9% August drop: you can lose money on a great company if you pay too much.",
+     "start": 0,
+     "end": 68,
+     "sells": "",
+     "note": "",
+     "camp": {
+      "position": "Priced for perfection",
+      "watch_for": "He judges the share price, not the business."
+     }
+    },
+    {
+     "id": "y7FnwMKsDEc",
+     "title": "Walmart's (WMT) 9% Drop: When a Great Stock Gets Too Expensive",
+     "channel": "James Harrington",
+     "length": "13:05",
+     "published": "2026-08-23",
+     "name": "Why \"buy the dip\" can be dangerous here",
+     "role": "J. Washington · independent investment commentator",
+     "why": "Where the price sat after the fall, against what the earnings support.",
+     "start": 258,
+     "end": 354,
+     "sells": "",
+     "note": "",
+     "camp": {
+      "position": "Priced for perfection",
+      "watch_for": "The earnings growth he assumes."
+     }
+    },
+    {
+     "id": "yeUTov6Mfa0",
+     "title": "WMT Earnings Add Consumer Muscle, Rising Inflation Raises Risks",
+     "channel": "Schwab Network",
+     "length": "8:22",
+     "published": "2026-11-19",
+     "name": "A fund manager's caution: \"I don't expect a lot of upside here\"",
+     "role": "Joe Tigay · Rational Equity Armor Fund, portfolio manager",
+     "why": "After the November beat, as the market faded: why he is protecting his position rather than adding.",
+     "start": 368,
+     "end": 448,
+     "sells": "",
+     "note": "",
+     "camp": {
+      "position": "Priced for perfection",
+      "watch_for": "He still owns it."
+     }
+    }
+   ]
+  },
+  {
+   "n": "Episode 4",
+   "title": "Spin-off: what moves the profit and loss next",
+   "why": "The lines to watch on the next release: tariffs and prices, membership, the shift to a tech company, and AI shopping.",
+   "videos": [
+    {
+     "id": "G2atrFSX5D4",
+     "title": "Walmart looks to pass tariff refunds onto shoppers after disappointing earnings report",
+     "channel": "CBS News",
+     "length": "3:13",
+     "published": "2026-08-20",
+     "name": "Tariff refunds: billions back, passed on as lower prices",
+     "role": "Kelly O'Grady · CBS MoneyWatch",
+     "why": "Walmart and Target say refunds of tariffs will go into price cuts. Who keeps the difference?",
+     "start": 106,
+     "end": 193,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "PQORnk7zuLc",
+     "title": "Walmart CEO unveils new membership offer with Sam’s Club",
+     "channel": "Good Morning America",
+     "length": "3:29",
+     "published": "2026-10-20",
+     "name": "\"$1,300 more a month on the same goods\": rollbacks at scale",
+     "role": "John Furner · Walmart CEO",
+     "why": "Cutting prices as a strategy, and what it costs the margin.",
+     "start": 31,
+     "end": 69,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "WkMM5Aftyik",
+     "title": "Walmart CEO John Furner on Q3 results: Customers continue to look for value",
+     "channel": "CNBC Television",
+     "length": "6:50",
+     "published": "2026-11-19",
+     "name": "Membership and delivery speed: the recurring income",
+     "role": "John Furner · Walmart CEO",
+     "why": "Fees that arrive every year, whatever shoppers buy.",
+     "start": 117,
+     "end": 240,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "EvX2VmQA9Kc",
+     "title": "Walmart Boosted from E-Commerce, Agentic Shopping",
+     "channel": "Bloomberg Television",
+     "length": "3:43",
+     "published": "2026-11-19",
+     "name": "From retailer to tech stock: the Nasdaq move",
+     "role": "Sarah Henry · Logan Capital Management",
+     "why": "Why Walmart moved its listing, and why investors now value it like a tech company. \"We're in early days.\"",
+     "start": 69,
+     "end": 138,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "CbTgjdYKIpQ",
+     "title": "Walmart CFO John David Rainey: We have the ability to navigate higher fuel prices",
+     "channel": "CNBC Television",
+     "length": "4:02",
+     "published": "2026-05-21",
+     "name": "Fashion and home: the higher-margin goods gaining share",
+     "role": "John David Rainey · Walmart CFO",
+     "why": "General merchandise earns more per dollar than groceries; the mix is a lever on profit.",
+     "start": 170,
+     "end": 242,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "WkMM5Aftyik",
+     "title": "Walmart CEO John Furner on Q3 results: Customers continue to look for value",
+     "channel": "CNBC Television",
+     "length": "6:50",
+     "published": "2026-11-19",
+     "name": "Sparky: AI agents doing the shopping",
+     "role": "John Furner · Walmart CEO",
+     "why": "Early adoption of Walmart's shopping assistant.",
+     "start": 346,
+     "end": 410,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "EvX2VmQA9Kc",
+     "title": "Walmart Boosted from E-Commerce, Agentic Shopping",
+     "channel": "Bloomberg Television",
+     "length": "3:43",
+     "published": "2026-11-19",
+     "name": "Agentic shopping makes baskets bigger",
+     "role": "Sarah Henry · Logan Capital Management",
+     "why": "Why an investor thinks AI agents raise how much each customer buys.",
+     "start": 136,
+     "end": 223,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "b3mS_CSdtnc",
+     "title": "How Doug McMillon Turned Walmart Into a $1T Tech Giant | WSJ Leadership Institute",
+     "channel": "WSJ Podcasts",
+     "length": "31:15",
+     "published": "2026-02-09",
+     "name": "McMillon on the next decade: why AI needed a new CEO",
+     "role": "Doug McMillon · Walmart CEO 2014–2026",
+     "why": "\"John is better suited to lead these transformations.\" The handover, explained.",
+     "start": 1634,
+     "end": 1713,
+     "sells": "",
+     "note": ""
+    }
+   ]
+  }
+ ],
+ "deeper": [
+  {
+   "id": "mEgZajtRJmI",
+   "start": 555,
+   "end": 684,
+   "channel": "CNBC",
+   "label": "What Walmart's grocery dominance does to small grocers",
+   "why": "Independent markets on competing with the biggest grocer"
+  },
+  {
+   "id": "1HxXzGKxS0I",
+   "start": 102,
+   "end": 264,
+   "channel": "Bloomberg Podcasts",
+   "label": "The holiday plan: value, and luxury fragrance",
+   "why": "The Chief Merchant on what shoppers are buying for the holidays"
+  },
+  {
+   "id": "1HxXzGKxS0I",
+   "start": 261,
+   "end": 371,
+   "channel": "Bloomberg Podcasts",
+   "label": "Shoppers researching gifts with Sparky",
+   "why": "How AI shows up in the holiday season"
+  },
+  {
+   "id": "b3mS_CSdtnc",
+   "start": 685,
+   "end": 735,
+   "channel": "WSJ Podcasts",
+   "label": "Flipkart: the India bet",
+   "why": "McMillon on the other big e-commerce purchase"
+  }
+ ],
+ "debate": {
+  "statement": "Is Walmart a cheaper Amazon that deserves a tech price, or a grocer priced for perfection?",
+  "camps": [
+   1,
+   2
+  ]
+ },
+ "pieces": 33,
+ "updated": "2026-12-03",
+ "considered": [
+  "CK-YV8qi7ME",
+  "fw19bc7o8bY"
+ ],
+ "quiet": 1,
+ "changes": [
+  {
+   "date": "2026-12-03",
+   "watched": 2,
+   "added": [],
+   "echoed": [],
+   "dropped": [],
+   "headline": "No new developments today; the story remains as tracked on November 29."
+  }
+ ]
+}
