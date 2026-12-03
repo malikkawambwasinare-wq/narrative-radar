@@ -1,0 +1,571 @@
+{
+ "id": "kenya-infrastructure-fund",
+ "cat": "money",
+ "region": "africa",
+ "g": "g3",
+ "glow": "rgba(60,200,160,.4)",
+ "shelf": true,
+ "name": "Kenya's National Infrastructure Fund",
+ "stance": "Contested",
+ "status": "As of late November 2026, the government continues to pitch the National Infrastructure Fund to investors and link its asset-recycling model to major projects like Mombasa Port and the Nairobi-Mombasa road, even as legal battles over the Safaricom stake sale and the CEO's appointment remain active.",
+ "claim": "Kenya can build major infrastructure without more public debt by putting state assets, starting with a Safaricom stake, into a fund.",
+ "born": 2025,
+ "watched": 41,
+ "eps": [
+  {
+   "n": "Episode 1",
+   "title": "The government's case, and where it began",
+   "why": "First, the people who built it, in their own words: what it is, where the money comes from, and the rules it runs by.",
+   "videos": [
+    {
+     "id": "uvo3WVBr4Xs",
+     "title": "Ruto unveils national infrastructure and sovereign wealth funds to finance major projects",
+     "channel": "Citizen TV Kenya",
+     "length": "3:37",
+     "published": "2025-11-20",
+     "role": "President William Ruto · announcing it to Parliament",
+     "why": "November 2025: \"We will establish the National Infrastructure Fund\", and a Sovereign Wealth Fund beside it.",
+     "start": 67,
+     "sells": "",
+     "note": "",
+     "end": 170,
+     "name": "\"We will establish the National Infrastructure Fund\""
+    },
+    {
+     "id": "OqiWngjxIE8",
+     "title": "Kenya's National Infrastructure Fund explained : The Singapore dream | African growth 2026",
+     "channel": "Next Gen Africa Media",
+     "length": "9:34",
+     "published": "2026-01-11",
+     "role": "Explainer · the idea in plain terms",
+     "why": "A single pot of money for long-term projects, the Singapore model behind it, and what it promises.",
+     "start": 54,
+     "sells": "",
+     "note": "",
+     "end": 252,
+     "name": "One pot of money for long projects: the idea, and the Singapore model"
+    },
+    {
+     "id": "r2wrZqZ4oVQ",
+     "title": "| TONIGHT | GoK TO SELL SAFARICOM STAKE | CS JOHN MBADI | PART 2 |",
+     "channel": "Citizen TV Kenya",
+     "length": "18:43",
+     "published": "2025-12-04",
+     "role": "John Mbadi · Treasury Cabinet Secretary",
+     "why": "Why sell 15% of Safaricom: a mature investment turned into roads, power and irrigation.",
+     "start": 207,
+     "sells": "",
+     "note": "",
+     "end": 433,
+     "name": "Why sell Safaricom: \"unlocking value\" from a mature investment"
+    },
+    {
+     "id": "Z3FiN0H8xTM",
+     "title": "Ndindi Nyoro Is Wrong About Safaricom Shares Sale | Treasury CS John Mbadi",
+     "channel": "NTV Kenya",
+     "length": "44:57",
+     "published": "2025-12-05",
+     "name": "What the state owns in Safaricom, and what it is selling",
+     "role": "John Mbadi · Treasury Cabinet Secretary",
+     "why": "The government holds about 35 percent, plans to sell 15, and keeps 20.",
+     "start": 204,
+     "end": 275,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "OjDASiX1BVs",
+     "title": "MPs Pass Controversial Sh5 Trillion Infrastructure Fund Bill",
+     "channel": "KTN News Kenya",
+     "length": "4:10",
+     "published": "2026-03-05",
+     "role": "KTN News · the rules of the fund",
+     "why": "The 5 trillion shilling target, who sits on the board, and the rule that the fund may not borrow.",
+     "start": 60,
+     "sells": "",
+     "note": "",
+     "end": 192,
+     "name": "The rules: five trillion shillings, an independent board, no borrowing"
+    },
+    {
+     "id": "5dzKAgLg4CE",
+     "title": "Dr. James Mworia on Kenya's National Infrastructure Fund at the Forward 2027 Breakfast",
+     "channel": "Cradle Markets",
+     "length": "23:14",
+     "published": "2026-11-24",
+     "name": "The problem the fund was built to solve",
+     "role": "Dr. James Mworia · the fund's chief executive",
+     "why": "In his own framing: how do you finance commercial projects without piling up public debt?",
+     "start": 401,
+     "end": 540,
+     "sells": "",
+     "note": "",
+     "echo": [
+      {
+       "date": "2026-12-03",
+       "how": "Repeats the core mechanism of funding commercial infrastructure without accumulating public debt."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": "Episode 2",
+   "title": "Catch-up: what has happened so far",
+   "why": "From a Bill that split Parliament to a chief executive pitching investors, cut to the moment that moved the story.",
+   "videos": [
+    {
+     "id": "rf--cQwYS_U",
+     "title": "National Infrastructure Fund Bill sparks debate over executive control and funding of projects",
+     "channel": "Citizen TV Kenya",
+     "length": "4:26",
+     "published": "2026-03-04",
+     "role": "Parliament · March 2026, the Bill divides MPs",
+     "why": "The board, the fear of \"another debt book\", and the assurance given in reply.",
+     "start": 36,
+     "sells": "",
+     "note": "",
+     "end": 165,
+     "name": "The Bill divides Parliament"
+    },
+    {
+     "id": "V_hDNtL-ACQ",
+     "title": "CS Mbadi admits he misled Kenyans about National Infrastructure Fund being registered as an entity",
+     "channel": "NTV Kenya",
+     "length": "3:20",
+     "published": "2026-03-04",
+     "role": "John Mbadi · admits a mistake",
+     "why": "March 2026: the Treasury Secretary concedes the fund was wrongly registered as an investment entity, and takes it to Parliament.",
+     "start": 3,
+     "sells": "",
+     "note": "",
+     "end": 87,
+     "name": "The Treasury admits the fund was wrongly registered"
+    },
+    {
+     "id": "MNk91xOWmUU",
+     "title": "NIF got launched to curb rising debt and fund infrastructure- Govt",
+     "channel": "Citizen TV Kenya",
+     "length": "3:54",
+     "published": "2026-03-09",
+     "role": "State House · signed into law",
+     "why": "The government's argument at the signing: patient capital in place of expensive debt.",
+     "start": 65,
+     "sells": "",
+     "note": "",
+     "end": 225,
+     "name": "Signed into law: patient capital in place of debt"
+    },
+    {
+     "id": "0imN3pnqaqc",
+     "title": "Why the Controller of Budget is Against the  National Infrastructure Fund",
+     "channel": "Ivy Oyori ",
+     "length": "10:52",
+     "published": "2026-07-29",
+     "role": "The Controller of Budget · the official who approves public spending",
+     "why": "July 2026: she accuses Treasury of setting up a fund that avoids her supervision.",
+     "start": 0,
+     "sells": "",
+     "note": "",
+     "end": 70,
+     "name": "The Controller of Budget says she is being kept out",
+     "echo": [
+      {
+       "date": "2026-12-03",
+       "how": "Reinforces ongoing oversight concerns regarding the fund's independent financial structures."
+      }
+     ]
+    },
+    {
+     "id": "gepXFG0saFE",
+     "title": "James Mworia’s appointment as the National Infrastructure Fund (NIF) CEO challenged in High Court",
+     "channel": "The Informer Media Group",
+     "length": "4:00",
+     "published": "2026-09-29",
+     "role": "The High Court · the CEO's appointment challenged",
+     "why": "September 2026: petitioners ask whether James Mworia disclosed his interests and how he was chosen.",
+     "start": 0,
+     "sells": "",
+     "note": "",
+     "end": 57,
+     "name": "The chief executive's appointment goes to court"
+    },
+    {
+     "id": "jKIuNn9V6hQ",
+     "title": "The Nakala Report: UDA Controversy, Linda Wananchi Rally & Safaricom Share Ruling",
+     "channel": "Mint Glint Media",
+     "length": "31:37",
+     "published": "2026-09-19",
+     "role": "The High Court · the Safaricom sale struck down",
+     "why": "September 2026, as reported on a current-affairs podcast: the court nullifies the sale of the 15% stake for lack of public participation and concealed information, and orders the shares returned to the state.",
+     "start": 1014,
+     "end": 1081,
+     "sells": "",
+     "note": "Reported by podcast hosts reading the ruling, not the court's own footage.",
+     "name": "The High Court strikes down the Safaricom sale"
+    },
+    {
+     "id": "seQozGHVh8g",
+     "title": "DP Kindiki woos global investors to Kenya's National Infrastructure Fund",
+     "channel": "Citizen TV Kenya",
+     "length": "4:53",
+     "published": "2026-11-04",
+     "role": "Kithure Kindiki · Deputy President, to investors",
+     "why": "November 2026: $2.7 billion to start, and ten dollars raised for every one. \"That is a good place to invest in.\"",
+     "start": 8,
+     "sells": "",
+     "note": "",
+     "end": 166,
+     "name": "The pitch to investors: ten dollars for every one"
+    },
+    {
+     "id": "21cWb2Ka8GQ",
+     "title": "Pres. Ruto: Investments in infrastructure will be facilitated by our National Infrastructure Fund",
+     "channel": "State House Kenya",
+     "length": "3:40",
+     "published": "2026-11-25",
+     "name": "The President lists what the fund will pay for: Mombasa port and the Nairobi road",
+     "role": "President William Ruto · State House Kenya",
+     "why": "Posted November 25: the expansion and modernisation of Mombasa Port and dualling the Mombasa-Nairobi road, \"all those investments, majority of them, will be facilitated by our National Infrastructure Fund.\"",
+     "start": 172,
+     "end": 220,
+     "sells": "",
+     "note": "Posted by State House on 25 November 2026, but earlier in the same speech he gives start dates of January 2025, so it may be an older speech posted now."
+    },
+    {
+     "id": "5dzKAgLg4CE",
+     "title": "Dr. James Mworia on Kenya's National Infrastructure Fund at the Forward 2027 Breakfast",
+     "channel": "Cradle Markets",
+     "length": "23:14",
+     "published": "2026-11-24",
+     "role": "Dr. James Mworia · the fund's chief executive",
+     "why": "The latest, November 24: the problem the fund was built to solve, and how it pays for projects without a government guarantee.",
+     "start": 538,
+     "sells": "",
+     "note": "",
+     "end": 737,
+     "deeper": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "name": "Where the money comes from, and the $600 million it expects to draw in"
+    }
+   ]
+  },
+  {
+   "n": "Episode 3",
+   "title": "The critics",
+   "why": "The people who say no, each on the point they own. Then the reply to the loudest of them.",
+   "videos": [
+    {
+     "id": "XYEKBZCE_eQ",
+     "title": "Ruto's Infrastructure Fund is modern-day Goldenberg and Anglo-Leasing - Maliba",
+     "channel": "TV47 Kenya",
+     "length": "7:26",
+     "published": "2025-12-16",
+     "role": "Arnold Maliba · party leader, Progress Plus Alliance",
+     "why": "\"Why I have got a problem with the infrastructure fund\": it lets the President spend outside the budget.",
+     "start": 91,
+     "sells": "",
+     "note": "",
+     "end": 228,
+     "camp": {
+      "position": "A way round Parliament",
+      "watch_for": "Whether he shows a rule being broken, or fears one will be."
+     },
+     "name": "\"Why I have got a problem with the infrastructure fund\""
+    },
+    {
+     "id": "2axu7aRJsMk",
+     "title": "MP Ndindi Nyoro blasts Ruto's infrastructure fund, says it's a rogue way of accessing more debt. ",
+     "channel": "Jua Sasa TV",
+     "length": "5:33",
+     "published": "2026-02-28",
+     "role": "Ndindi Nyoro · MP, former budget committee chair",
+     "why": "\"That primary reason is called borrowing and leveraging.\" Five trillion shillings, on top of what?",
+     "start": 87,
+     "sells": "",
+     "note": "",
+     "end": 140,
+     "camp": {
+      "position": "Debt in disguise",
+      "watch_for": "The Act bars the fund itself from borrowing. Listen for who he says will borrow."
+     },
+     "name": "\"Five trillion shillings, on top of what?\""
+    },
+    {
+     "id": "FYjDNgHK3k8",
+     "title": "Opposition Rejects Sh5 Trillion Infrastructure Fund Bill",
+     "channel": "KTN News Kenya",
+     "length": "4:20",
+     "published": "2026-03-05",
+     "role": "Kalonzo Musyoka and Eugene Wamalwa · opposition party leaders",
+     "why": "Why they reject the Bill and the Safaricom sale: who may buy the shares, and who audits the fund.",
+     "start": 83,
+     "sells": "",
+     "note": "",
+     "end": 234,
+     "camp": {
+      "position": "Reject the Bill",
+      "watch_for": "Which objections are about this fund, and which are about the government."
+     },
+     "name": "The opposition rejects the Bill and the sale"
+    }
+   ]
+  },
+  {
+   "n": "Episode 4",
+   "title": "Those who dig further: experts, business and ordinary Kenyans",
+   "why": "The questions asked by people with no seat in Parliament: economists, bankers, pension funds, traders and residents.",
+   "videos": [
+    {
+     "id": "5J7g7fxsLYg",
+     "title": "| DAY BREAK | The National Infrastructure Fund [ Part 1]",
+     "channel": "Citizen TV Kenya",
+     "length": "21:40",
+     "published": "2026-03-17",
+     "role": "Dr. Abraham Rugo · Bajeti Hub, budget watchdog",
+     "why": "\"What exactly are we trying to solve?\" Kenya already had at least 75 funds before this one.",
+     "start": 155,
+     "sells": "",
+     "note": "",
+     "end": 180,
+     "name": "\"What exactly are we trying to solve?\" Kenya already had 75 funds"
+    },
+    {
+     "id": "5J7g7fxsLYg",
+     "title": "| DAY BREAK | The National Infrastructure Fund [ Part 1]",
+     "channel": "Citizen TV Kenya",
+     "length": "21:40",
+     "published": "2026-03-17",
+     "name": "Ethiopia built more railway for less. Why did Kenya's cost so much?",
+     "role": "Odhiambo Ramogi · economist, CEO of Elim Capital",
+     "why": "An economist on the question behind the fund: not only where the money comes from, but why Kenyan projects cost more, and who gains.",
+     "start": 917,
+     "end": 978,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "md7Q1uwDAW8",
+     "title": "Vodafone to buy Safaricom shares in $1.6 billion deal with Kenya",
+     "channel": "CGTN Africa",
+     "length": "8:36",
+     "published": "2025-12-09",
+     "role": "Kwame Owino · CEO, Institute of Economic Affairs",
+     "why": "An independent economist, asked directly about the fund: the hidden risks if the promises do not come true.",
+     "start": 274,
+     "sells": "",
+     "note": "",
+     "name": "An independent economist on the hidden risks"
+    },
+    {
+     "id": "Z3FiN0H8xTM",
+     "title": "Ndindi Nyoro Is Wrong About Safaricom Shares Sale | Treasury CS John Mbadi",
+     "channel": "NTV Kenya",
+     "length": "44:57",
+     "published": "2025-12-05",
+     "role": "John Mbadi · answering \"How did you arrive at the valuation?\"",
+     "why": "The Treasury Secretary on how the Safaricom price was set, and why he says a different route would have raised less.",
+     "start": 706,
+     "sells": "",
+     "note": "",
+     "end": 776,
+     "name": "\"How did you arrive at the valuation?\""
+    },
+    {
+     "id": "Z3FiN0H8xTM",
+     "title": "Ndindi Nyoro Is Wrong About Safaricom Shares Sale | Treasury CS John Mbadi",
+     "channel": "NTV Kenya",
+     "length": "44:57",
+     "published": "2025-12-05",
+     "name": "How the proceeds can stay outside the main budget",
+     "role": "John Mbadi · Treasury Cabinet Secretary",
+     "why": "The Treasury Secretary himself on how asset-sale money can bypass the consolidated fund. The critics' oversight point, from the other side.",
+     "start": 2077,
+     "end": 2120,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "V87y8qw6mhM",
+     "title": "James Mwangi: Sovereign wealth fund is beyond a revolutionary moment.",
+     "channel": "Kalenjin Digital News",
+     "length": "3:52",
+     "published": "2026-07-08",
+     "role": "James Mwangi · CEO, Equity Group",
+     "why": "Equity's chief executive at the signing of the Sovereign Wealth Fund, the fund launched alongside this one, and what Norway's fund owns of his own bank.",
+     "start": 9,
+     "sells": "",
+     "note": "",
+     "end": 162,
+     "camp": {
+      "position": "In favour",
+      "watch_for": "He speaks at State House, in front of the President."
+     },
+     "name": "A banker's praise for the sister fund: \"beyond a revolutionary moment\""
+    },
+    {
+     "id": "nKUnO9EWZJ0",
+     "title": "The National Infrastructure Fund: Thoughts from founder CEO, Dr. James Mworia & CPF CEO, Hosea Kili",
+     "channel": "Cradle Markets",
+     "length": "37:51",
+     "published": "2026-09-11",
+     "name": "What an investor in these projects would earn",
+     "role": "Dr. James Mworia · the fund's chief executive",
+     "why": "Returns pegged to government bond rates plus a premium for the risk.",
+     "start": 157,
+     "end": 215,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "nKUnO9EWZJ0",
+     "title": "The National Infrastructure Fund: Thoughts from founder CEO, Dr. James Mworia & CPF CEO, Hosea Kili",
+     "channel": "Cradle Markets",
+     "length": "37:51",
+     "published": "2026-09-11",
+     "role": "Hosea Kili · CEO of a pension fund",
+     "why": "The money that would co-invest: why pension funds want a second, private fund beside the government's.",
+     "start": 810,
+     "sells": "",
+     "note": "",
+     "end": 838,
+     "name": "Why pension funds want a second fund beside the government's"
+    },
+    {
+     "id": "ap60osnU8ZE",
+     "title": "Safaricom dealers warn government stake sale could threaten thousands of small businesses",
+     "channel": "NTV Kenya",
+     "length": "3:04",
+     "published": "2026-01-14",
+     "role": "Safaricom dealers and accountants · small business",
+     "why": "The dealers who built the network: thousands of small businesses at risk, and a question about the price.",
+     "start": 27,
+     "sells": "",
+     "note": "",
+     "end": 177,
+     "name": "The dealers who built the network fear for small businesses"
+    },
+    {
+     "id": "CKaSJWkeo-s",
+     "title": "Government seeks public input on Safaricom 15% share sale to Vodacom",
+     "channel": "Citizen TV Kenya",
+     "length": "3:31",
+     "published": "2026-02-04",
+     "role": "Residents of Nakuru, Bahati, Rongai and Nyeri · the public hearings",
+     "why": "Ordinary Kenyans at the government's own forums: some back the sale, many ask who benefits.",
+     "start": 31,
+     "sells": "",
+     "note": "",
+     "end": 156,
+     "name": "Ordinary Kenyans at the public hearings"
+    }
+   ]
+  },
+  {
+   "n": "Episode 5",
+   "title": "Spin-off: how the rest of Africa pays for it",
+   "why": "Kenya is not alone. The same question is being answered across the continent.",
+   "videos": [
+    {
+     "id": "o43Cp_TLPhI",
+     "title": "Sovereign Wealth Fund:NSIA Invested Over $500M In Domestic Infrastructure,$1BN 3rd Party Investments",
+     "channel": "Plus TV Africa",
+     "length": "5:04",
+     "published": "2023-08-23",
+     "role": "Aminu Umar-Sadiq · head of Nigeria's sovereign fund",
+     "why": "What Nigeria's fund has put into infrastructure, and the outside money it drew in.",
+     "start": 29,
+     "sells": "",
+     "note": "",
+     "end": 98,
+     "name": "What Nigeria's fund has built"
+    },
+    {
+     "id": "4HngF5KZ7bU",
+     "title": "The $3 Trillion Challenge: Closing Africa’s Infrastructure Funding Gap",
+     "channel": "AUDA - NEPAD",
+     "length": "6:36",
+     "published": "2026-04-08",
+     "role": "AUDA-NEPAD · the African Union's development agency",
+     "why": "The $3 trillion gap, and what pension and sovereign funds can do about it.",
+     "start": 7,
+     "sells": "",
+     "note": "",
+     "end": 186,
+     "name": "Africa's $3 trillion gap, and who can fill it"
+    }
+   ]
+  }
+ ],
+ "deeper": [
+  {
+   "id": "WDL5aX60gyU",
+   "start": 307,
+   "end": 737,
+   "channel": "Finance & Investment",
+   "label": "Sovereign wealth fund or infrastructure fund?",
+   "why": "The two funds are different. What each one is for"
+  },
+  {
+   "id": "Qz7KfP23_js",
+   "start": 0,
+   "end": 68,
+   "channel": "Kenya Vision 2060",
+   "label": "Ruto: why we established it",
+   "why": "The President's own one-minute summary"
+  },
+  {
+   "id": "0imN3pnqaqc",
+   "start": 301,
+   "end": 403,
+   "channel": "Ivy Oyori",
+   "label": "How the money moves outside the budget",
+   "why": "Why the Controller of Budget says she cannot stop a withdrawal"
+  },
+  {
+   "id": "Vp3UPcenzS4",
+   "start": 340,
+   "end": 570,
+   "channel": "NTV Kenya",
+   "label": "Parliament's finance chair on the safeguards",
+   "why": "Kuria Kimani: no politicians on the board, the Auditor-General audits it, and the investment plan comes to Parliament"
+  }
+ ],
+ "debate": {
+  "statement": "Is the fund a way to build without debt, or a way to spend outside the budget?",
+  "camps": [
+   1,
+   2
+  ]
+ },
+ "pieces": 30,
+ "updated": "2026-12-03",
+ "considered": [
+  "c2kQkUj3TTk",
+  "jExcjDm-axM"
+ ],
+ "quiet": 1,
+ "changes": [
+  {
+   "date": "2026-12-03",
+   "watched": 2,
+   "added": [],
+   "echoed": [
+    {
+     "name": "The problem the fund was built to solve",
+     "how": "Repeats the core mechanism of funding commercial infrastructure without accumulating public debt."
+    },
+    {
+     "name": "The Controller of Budget says she is being kept out",
+     "how": "Reinforces ongoing oversight concerns regarding the fund's independent financial structures."
+    }
+   ],
+   "dropped": [],
+   "headline": "No new developments published today; the story remains centered on government investor pitches and ongoing legal challenges."
+  }
+ ]
+}
