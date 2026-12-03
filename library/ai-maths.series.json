@@ -1,0 +1,896 @@
+{
+ "id": "ai-maths",
+ "cat": "world",
+ "region": "world",
+ "g": "g3",
+ "glow": "rgba(120,140,230,.4)",
+ "shelf": true,
+ "name": "AI is doing new maths: what's real, who did it, what it changes",
+ "stance": "Tracked",
+ "status": "The Clay Mathematics Institute's president, Martin Bridson, has now addressed the AI claims, describing math as the 'canary in the coal mine' for AI's power. While the Riemann and Navier-Stokes claims are Lean-verified, top theorists like James Maynard warn that it may take years of human effort to understand the 17 million lines of code produced by models like Claude. The two-year publication review period for the Millennium Prizes remains the formal timeline for validation.",
+ "claim": "AI is now producing real mathematics, but who understands it, who gets credit, and what it unlocks are still open.",
+ "born": 2024,
+ "watched": 30,
+ "eps": [
+  {
+   "n": "Episode 1",
+   "title": "Meet the voices",
+   "why": "The mathematicians whose word decides what counts, and the builders of the tools. One short piece each: who they are, why they matter, what they are watching.",
+   "videos": [
+    {
+     "id": "5f9IgCnsYHE",
+     "title": "Terence Tao On AI Solving Erdős Problems",
+     "channel": "Dwarkesh Clips",
+     "length": "3:19",
+     "published": "2026-03-26",
+     "name": "\"About 50 solved with AI, about 600 to go\"",
+     "role": "Terence Tao · UCLA, Fields Medal 2006",
+     "why": "The mathematician everyone asks. He keeps the count on the Erdős problems, the clearest scoreboard there is.",
+     "start": 0,
+     "end": 43,
+     "sells": "",
+     "note": "",
+     "echo": [
+      {
+       "date": "2026-12-03",
+       "how": "The Clay Institute's president validates the importance of the scoreboard Tao has been tracking."
+      }
+     ]
+    },
+    {
+     "id": "EsR15-VXQIo",
+     "title": "Timothy Gowers Keynote: Can an AI Mathematician Be More Than Just a Black Box? | GOSIM Paris 2026",
+     "channel": "GOSIM Foundation",
+     "length": "20:38",
+     "published": "2026-05-25",
+     "name": "From olympiad silver to gold in a year",
+     "role": "Sir Timothy Gowers · Collège de France and Cambridge, Fields Medal 1998",
+     "why": "He endorsed OpenAI's Erdős result, and he is building tools so AI proofs can be read, not just trusted.",
+     "start": 209,
+     "end": 293,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "SvO2PYUhGmA",
+     "title": "Kevin Buzzard on AI, Lean and What Makes a Beautiful Proof of Fermat’s Last Theorem",
+     "channel": "Vidak Rajovic",
+     "length": "28:37",
+     "published": "2026-11-23",
+     "name": "Humans and AI in the maths of the future",
+     "role": "Kevin Buzzard · Imperial College London",
+     "why": "He leads the project putting Fermat's Last Theorem into Lean, the proof checker every AI claim now leans on.",
+     "start": 710,
+     "end": 829,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "zqzk43bSdDI",
+     "title": "We've been asking: “What if AI solved the Riemann Hypothesis?”",
+     "channel": "3Blue1Brown",
+     "length": "13:39",
+     "published": "2026-11-22",
+     "name": "What a proof checker actually checks",
+     "role": "Leo de Moura · creator of Lean",
+     "why": "The person behind the software that says \"verified\". When a claim says Lean-checked, this is what it means.",
+     "start": 141,
+     "end": 195,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "Ya23XsjcjFc",
+     "title": "Daniel Litt (University of Toronto) -- Human Mathematicians in the Age of AI",
+     "channel": "Alvaro Lozano-Robledo",
+     "length": "19:57",
+     "published": "2026-08-07",
+     "name": "How a working mathematician uses AI every day",
+     "role": "Daniel Litt · University of Toronto",
+     "why": "The careful middle: uses the tools daily, and calls out claims that don't hold.",
+     "start": 4,
+     "end": 94,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "G8HMa_tgM34",
+     "title": "Navier-Stokes, AI and the Future of Mathematics with Martin Hairer (2014 Fields Medal)",
+     "channel": "Tom Rocks Maths",
+     "length": "39:42",
+     "published": "2026-09-20",
+     "name": "What AI is genuinely good at: the counter-example",
+     "role": "Martin Hairer · EPFL and Imperial, Fields Medal 2014",
+     "why": "An expert on the equations behind fluids and noise, the field of the Navier-Stokes claim.",
+     "start": 811,
+     "end": 893,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "kMB8WeXrkQM",
+     "title": "AI Progress Is ‘Absolutely Frightening’ | Fields Medal Winner James Maynard",
+     "channel": "Times Radio",
+     "length": "8:28",
+     "published": "2026-09-17",
+     "name": "How fast it sped up",
+     "role": "James Maynard · Oxford, Fields Medal 2022",
+     "why": "He called the progress \"absolutely frightening\" and wants politicians involved.",
+     "start": 353,
+     "end": 448,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "NYM8TGA59gc",
+     "title": "Can AI Prove the Riemann Hypothesis? | Tudor Achim (Harmonic) | aboutlogic #20",
+     "channel": "aboutlogic",
+     "length": "40:37",
+     "published": "2026-09-09",
+     "name": "A maths AI company's scorecard",
+     "role": "Tudor Achim · CEO, Harmonic (Aristotle)",
+     "why": "A builder: his company sells a theorem prover whose every answer is checked in Lean.",
+     "start": 607,
+     "end": 753,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "mTPyjR3qmTA",
+     "title": "2026 Fields Medal: Hong Wang",
+     "channel": "Simons Foundation",
+     "length": "5:23",
+     "published": "2026-07-23",
+     "name": "The needle problem she solved without AI",
+     "role": "Hong Wang · NYU and IHES, Fields Medal 2026",
+     "why": "With Joshua Zahl she proved the Kakeya conjecture in three dimensions, the year's biggest human-only result.",
+     "start": 205,
+     "end": 289,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "rDvs8sgwJJ0",
+     "title": "AI helped solve the greatest mystery in maths. But who gets the $1m prize? - BBC World Service",
+     "channel": "BBC World Service",
+     "length": "6:57",
+     "published": "2026-12-02",
+     "name": "The Canary in the Coal Mine",
+     "role": "Martin Bridson · President, Clay Mathematics Institute",
+     "why": "As the head of the body that awards the Millennium Prizes, his perspective defines what 'counts' as progress.",
+     "start": 157,
+     "end": 233,
+     "sells": "",
+     "note": "",
+     "added": "2026-12-03"
+    }
+   ]
+  },
+  {
+   "n": "Episode 2",
+   "title": "Origin: from olympiad to research",
+   "why": "2024: AI reaches silver at the International Mathematical Olympiad. 2025: gold, from both OpenAI and Google DeepMind. Then the first claims on real research problems, and the first embarrassment.",
+   "videos": [
+    {
+     "id": "Bk1_7z20vnA",
+     "title": "AI just broke maths. Here’s why you should care",
+     "channel": "Sky News",
+     "length": "8:57",
+     "published": "2026-11-29",
+     "name": "The timeline, in under three minutes",
+     "role": "Rowland Manthorpe · Sky News, science and technology correspondent",
+     "why": "Silver in 2024, gold in 2025, and the research claims that followed.",
+     "start": 0,
+     "end": 172,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "xlXIi6GZNGY",
+     "title": "⚡️Math Olympiad gold medalist explains OpenAI and Google DeepMind IMO Gold Performances",
+     "channel": "Latent Space",
+     "length": "33:07",
+     "published": "2025-07-24",
+     "name": "July 2025: two labs claim olympiad gold",
+     "role": "Jasper Zhang · IMO gold medallist",
+     "why": "Someone who won gold himself, on what the AI golds did and did not show.",
+     "start": 80,
+     "end": 281,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "LJjfHX-kEOE",
+     "title": "OpenAI Cracks Erdős Maths Problem After 80 Years | Vantage on Firstpost | 4K",
+     "channel": "Firstpost",
+     "length": "6:03",
+     "published": "2026-05-22",
+     "name": "The first embarrassment, then a real result",
+     "role": "Firstpost · Vantage newsroom",
+     "why": "OpenAI said GPT-5 solved 10 Erdős problems; the answers were already published. Seven months later, Gowers and Noga Alon endorsed a new one.",
+     "start": 184,
+     "end": 311,
+     "sells": "",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "n": "Episode 3",
+   "title": "Catch-up: 2026, claim by claim",
+   "why": "In date order. Each claim with the team behind it: which lab, which people, and whether a proof checker signed it off.",
+   "videos": [
+    {
+     "id": "LJjfHX-kEOE",
+     "title": "OpenAI Cracks Erdős Maths Problem After 80 Years | Vantage on Firstpost | 4K",
+     "channel": "Firstpost",
+     "length": "6:03",
+     "published": "2026-05-22",
+     "name": "May: an 80-year-old Erdős conjecture falls",
+     "role": "Firstpost · Vantage newsroom",
+     "why": "Team: OpenAI's internal reasoning model. It borrowed ideas from number theory instead of searching by brute force.",
+     "start": 100,
+     "end": 186,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "PsWR1rQEWYo",
+     "title": "Why Navier-Stokes Pushes Math and Physics to the Edge",
+     "channel": "Quanta Magazine",
+     "length": "13:50",
+     "published": "2026-09-17",
+     "name": "September: humans with AI, then OpenAI alone, on Navier-Stokes",
+     "role": "Quanta Magazine",
+     "why": "Team one: mathematicians Tristan Buckmaster and Levent Alpoge working with AI models. Team two: OpenAI, which then claimed the same result. Checked in Lean.",
+     "start": 688,
+     "end": 770,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "G8HMa_tgM34",
+     "title": "Navier-Stokes, AI and the Future of Mathematics with Martin Hairer (2014 Fields Medal)",
+     "channel": "Tom Rocks Maths",
+     "length": "39:42",
+     "published": "2026-09-20",
+     "name": "\"Corporate brute-forcing\" of a million-dollar problem",
+     "role": "Martin Hairer · Fields Medal 2014",
+     "why": "A Fields medallist in that exact field on how the Navier-Stokes result was reached.",
+     "start": 74,
+     "end": 216,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "GweKOBSJvEY",
+     "title": "NYU's Tristan Buckmaster on the controversy over OpenAI's math findings",
+     "channel": "CNBC Television",
+     "length": "14:11",
+     "published": "2026-10-08",
+     "name": "October: OpenAI releases hundreds of findings at once",
+     "role": "Becky Quick · CNBC Squawk Box",
+     "why": "The business press meets the maths story: hundreds of results across algebra, number theory and logic.",
+     "start": 0,
+     "end": 138,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "bAnwMdfcMVw",
+     "title": "No More Heroes - Terence Tao Talks to Numberphile About AI",
+     "channel": "Numberphile",
+     "length": "19:45",
+     "published": "2026-10-15",
+     "name": "\"The biggest advance on Riemann in 50 years\"",
+     "role": "Terence Tao · UCLA, Fields Medal 2006",
+     "why": "Tao on OpenAI's quasi-Riemann result: big, and still short of the real thing.",
+     "start": 358,
+     "end": 463,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "fvN_vCRuBec",
+     "title": "'Where do we go next?' Mathematics after AI cracks the Riemann hypothesis • FRANCE 24 English",
+     "channel": "FRANCE 24 English",
+     "length": "6:17",
+     "published": "2026-11-22",
+     "name": "November: a mathematician and Claude claim the Riemann Hypothesis",
+     "role": "Peter O'Brien · FRANCE 24",
+     "why": "Team: Levent Alpoge working with Anthropic's Claude. The proof is 17 million lines of Lean code.",
+     "start": 15,
+     "end": 88,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "PjGlt3y-Nco",
+     "title": "How did they crack the Riemann Hypothesis? - Numberphile",
+     "channel": "Numberphile",
+     "length": "26:32",
+     "published": "2026-11-23",
+     "name": "Two proofs on the same day: one with AI, one without",
+     "role": "Jon Keating · Oxford, number theorist",
+     "why": "Claude's Lean-checked proof, and Alessandro Masullo's 940-page human manuscript.",
+     "start": 51,
+     "end": 155,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "Bk1_7z20vnA",
+     "title": "AI just broke maths. Here’s why you should care",
+     "channel": "Sky News",
+     "length": "8:57",
+     "published": "2026-11-29",
+     "name": "Why it is speeding up",
+     "role": "Rowland Manthorpe · Sky News",
+     "why": "Maths suits AI: hard to solve, easy to mark. And labs now use AI to build the next AI.",
+     "start": 223,
+     "end": 338,
+     "sells": "",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "n": "Episode 4",
+   "title": "Who did it: AI teams and human-only teams",
+   "why": "No one publishes a clean breakthrough rate for teams with AI against teams without, so this compares like with like: the same problem done both ways, the team structures, and the scoreboard Tao keeps (about 50 Erdős problems solved with AI help, about 600 open, pure one-shot AI solutions now rare).",
+   "videos": [
+    {
+     "id": "mTPyjR3qmTA",
+     "title": "2026 Fields Medal: Hong Wang",
+     "channel": "Simons Foundation",
+     "length": "5:23",
+     "published": "2026-07-23",
+     "name": "Human-only: two mathematicians, years of work, sticky Kakeya sets",
+     "role": "Hong Wang · Fields Medal 2026",
+     "why": "The baseline. Wang and Zahl, no AI, the idea that cracked the 3D case.",
+     "start": 139,
+     "end": 207,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "PjGlt3y-Nco",
+     "title": "How did they crack the Riemann Hypothesis? - Numberphile",
+     "channel": "Numberphile",
+     "length": "26:32",
+     "published": "2026-11-23",
+     "name": "The same problem both ways: Masullo's proof against Claude's",
+     "role": "Jon Keating · Oxford",
+     "why": "The cleanest comparison of the year: a human strategy and an AI strategy for the Riemann Hypothesis, side by side.",
+     "start": 1130,
+     "end": 1256,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "PjGlt3y-Nco",
+     "title": "How did they crack the Riemann Hypothesis? - Numberphile",
+     "channel": "Numberphile",
+     "length": "26:32",
+     "published": "2026-11-23",
+     "name": "\"Maths is becoming a team sport\"",
+     "role": "Jon Keating · Oxford",
+     "why": "Who gets the credit when the team is a mathematician and a model.",
+     "start": 166,
+     "end": 220,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "bAnwMdfcMVw",
+     "title": "No More Heroes - Terence Tao Talks to Numberphile About AI",
+     "channel": "Numberphile",
+     "length": "19:45",
+     "published": "2026-10-15",
+     "name": "The end of the lone hero",
+     "role": "Terence Tao · UCLA, Fields Medal 2006",
+     "why": "Why the industrial era favours large teams with machines over individual geniuses.",
+     "start": 75,
+     "end": 201,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "5f9IgCnsYHE",
+     "title": "Terence Tao On AI Solving Erdős Problems",
+     "channel": "Dwarkesh Clips",
+     "length": "3:19",
+     "published": "2026-03-26",
+     "name": "Jumping machines: higher than us, often the wrong way",
+     "role": "Terence Tao · UCLA, Fields Medal 2006",
+     "why": "Where AI teams beat human teams, and where they still lose: partial progress.",
+     "start": 71,
+     "end": 199,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "Ya23XsjcjFc",
+     "title": "Daniel Litt (University of Toronto) -- Human Mathematicians in the Age of AI",
+     "channel": "Alvaro Lozano-Robledo",
+     "length": "19:57",
+     "published": "2026-08-07",
+     "name": "Bridging fields no single human knows",
+     "role": "Daniel Litt · University of Toronto",
+     "why": "The real edge of AI-assisted teams: reading across every specialty at once.",
+     "start": 302,
+     "end": 382,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "8cWMZTZz0S4",
+     "title": "AI is changing math but not how you think | DW News",
+     "channel": "DW News",
+     "length": "14:03",
+     "published": "2026-12-03",
+     "name": "AI is now better at proving precisely stated conjectures",
+     "role": "Daniel Litt · University of Toronto",
+     "why": "He identifies the specific threshold where models have surpassed human capability: well-defined research conjectures.",
+     "start": 671,
+     "end": 837,
+     "sells": "",
+     "note": "",
+     "added": "2026-12-03"
+    }
+   ]
+  },
+  {
+   "n": "Episode 5",
+   "title": "Real, or hype? The camps",
+   "why": "Everyone agrees something big happened. They disagree on what it is worth when no human can read the proof.",
+   "videos": [
+    {
+     "id": "SvO2PYUhGmA",
+     "title": "Kevin Buzzard on AI, Lean and What Makes a Beautiful Proof of Fermat’s Last Theorem",
+     "channel": "Vidak Rajovic",
+     "length": "28:37",
+     "published": "2026-11-23",
+     "name": "Finish the game: let the machines complete maths",
+     "role": "Kevin Buzzard · Imperial College London",
+     "why": "The optimist with the checker in hand.",
+     "start": 41,
+     "end": 240,
+     "sells": "",
+     "note": "",
+     "camp": {
+      "position": "It's real, and it changes the job",
+      "watch_for": "Everything rests on Lean being right."
+     }
+    },
+    {
+     "id": "EsR15-VXQIo",
+     "title": "Timothy Gowers Keynote: Can an AI Mathematician Be More Than Just a Black Box? | GOSIM Paris 2026",
+     "channel": "GOSIM Foundation",
+     "length": "20:38",
+     "published": "2026-05-25",
+     "name": "The black box, and why struggle matters",
+     "role": "Sir Timothy Gowers",
+     "why": "He accepts the results and worries about what is lost.",
+     "start": 635,
+     "end": 818,
+     "sells": "",
+     "note": "",
+     "camp": {
+      "position": "Results without understanding",
+      "watch_for": "He is building a fix, not just complaining."
+     }
+    },
+    {
+     "id": "G8HMa_tgM34",
+     "title": "Navier-Stokes, AI and the Future of Mathematics with Martin Hairer (2014 Fields Medal)",
+     "channel": "Tom Rocks Maths",
+     "length": "39:42",
+     "published": "2026-09-20",
+     "name": "Why AI proofs make trust harder",
+     "role": "Martin Hairer · Fields Medal 2014",
+     "why": "When a proof is too long to read, who vouches for it?",
+     "start": 576,
+     "end": 778,
+     "sells": "",
+     "note": "",
+     "camp": {
+      "position": "Results without understanding",
+      "watch_for": "Trust, not correctness."
+     },
+     "echo": [
+      {
+       "date": "2026-12-03",
+       "how": "Maynard confirms Hairer's concern by noting it could take years for humans to understand the logic behind the Riemann verification."
+      }
+     ]
+    },
+    {
+     "id": "bAnwMdfcMVw",
+     "title": "No More Heroes - Terence Tao Talks to Numberphile About AI",
+     "channel": "Numberphile",
+     "length": "19:45",
+     "published": "2026-10-15",
+     "name": "\"Strip-mining\" mathematics",
+     "role": "Terence Tao · UCLA, Fields Medal 2006",
+     "why": "AI uses up the problems young mathematicians used to train on.",
+     "start": 460,
+     "end": 570,
+     "sells": "",
+     "note": "",
+     "camp": {
+      "position": "Results without understanding",
+      "watch_for": "A cost that shows up in ten years, not now."
+     }
+    },
+    {
+     "id": "fvN_vCRuBec",
+     "title": "'Where do we go next?' Mathematics after AI cracks the Riemann hypothesis • FRANCE 24 English",
+     "channel": "FRANCE 24 English",
+     "length": "6:17",
+     "published": "2026-11-22",
+     "name": "The anti-climax",
+     "role": "Tony Padilla · physicist, University of Nottingham",
+     "why": "A physicist on what it feels like when the answer arrives with no story.",
+     "start": 86,
+     "end": 203,
+     "sells": "",
+     "note": "",
+     "camp": {
+      "position": "Results without understanding",
+      "watch_for": "Joy, not truth."
+     }
+    },
+    {
+     "id": "GweKOBSJvEY",
+     "title": "NYU's Tristan Buckmaster on the controversy over OpenAI's math findings",
+     "channel": "CNBC Television",
+     "length": "14:11",
+     "published": "2026-10-08",
+     "name": "\"The one-shot maths solver is a myth\"",
+     "role": "Tristan Buckmaster · NYU",
+     "why": "He worked on Navier-Stokes himself. His account: OpenAI used 10,000 agents and millions in compute, racing Anthropic. OpenAI's side is not in this clip.",
+     "start": 487,
+     "end": 708,
+     "sells": "",
+     "note": "",
+     "camp": {
+      "position": "Check the claims",
+      "watch_for": "Compute and credit, not whether the maths is right."
+     }
+    },
+    {
+     "id": "zqzk43bSdDI",
+     "title": "We've been asking: “What if AI solved the Riemann Hypothesis?”",
+     "channel": "3Blue1Brown",
+     "length": "13:39",
+     "published": "2026-11-22",
+     "name": "What a proof is, when no one reads it",
+     "role": "Alex Kontorovich · Rutgers",
+     "why": "The question underneath all the others.",
+     "start": 509,
+     "end": 603,
+     "sells": "",
+     "note": "",
+     "camp": {
+      "position": "Check the claims",
+      "watch_for": "Verification is not understanding."
+     }
+    },
+    {
+     "id": "rDvs8sgwJJ0",
+     "title": "AI helped solve the greatest mystery in maths. But who gets the $1m prize? - BBC World Service",
+     "channel": "BBC World Service",
+     "length": "6:57",
+     "published": "2026-12-02",
+     "name": "Years to understand how Claude solved it",
+     "role": "James Maynard · Oxford, Fields Medal 2022",
+     "why": "He quantifies the gap between a machine-verified proof and actual human mathematical insight.",
+     "start": 4,
+     "end": 85,
+     "sells": "",
+     "note": "",
+     "added": "2026-12-03"
+    }
+   ]
+  },
+  {
+   "n": "Episode 6",
+   "title": "What it changes, now and later",
+   "why": "Out of the seminar room: encryption and your bank, safe software, physics and engineering, research itself, and the people who do maths for a living.",
+   "videos": [
+    {
+     "id": "elXsQ9xP6g4",
+     "title": "AI advances may threaten RSA encryption before quantum computing",
+     "channel": "Kevin Curran",
+     "length": "7:12",
+     "published": "2026-11-28",
+     "name": "The Bank of England raises encryption",
+     "role": "Richard Quest · CNN",
+     "why": "Now: a central bank warns that AI maths could reach the codes banks rely on.",
+     "start": 94,
+     "end": 217,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "elXsQ9xP6g4",
+     "title": "AI advances may threaten RSA encryption before quantum computing",
+     "channel": "Kevin Curran",
+     "length": "7:12",
+     "published": "2026-11-28",
+     "name": "The RSA rumour, and what is actually known",
+     "role": "Kevin Curran · Ulster University, cybersecurity",
+     "why": "Now: no confirmed break. Later: AI against AI, and post-quantum codes.",
+     "start": 215,
+     "end": 328,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "nOrep8CAynk",
+     "title": "Did AI Just Break RSA Encryption? Here’s What We Know",
+     "channel": "Ryan McBeth",
+     "length": "8:42",
+     "published": "2026-11-30",
+     "name": "Scott Aaronson's clarification",
+     "role": "Ryan McBeth · security analyst",
+     "why": "Now: what the leading complexity theorist actually wrote, against what social media said.",
+     "start": 287,
+     "end": 347,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "bgONnPA8QU8",
+     "title": "How AI could be coming for your bank account | BBC News",
+     "channel": "BBC News",
+     "length": "15:56",
+     "published": "2026-11-27",
+     "name": "AI code-breaking and the need to swap codes fast",
+     "role": "Daniel Shiu · Professor of Cryptography",
+     "why": "Later: banks need to change their encryption quickly when a crack appears.",
+     "start": 481,
+     "end": 610,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "NYM8TGA59gc",
+     "title": "Can AI Prove the Riemann Hypothesis? | Tudor Achim (Harmonic) | aboutlogic #20",
+     "channel": "aboutlogic",
+     "length": "40:37",
+     "published": "2026-09-09",
+     "name": "Software that cannot fail",
+     "role": "Tudor Achim · CEO, Harmonic",
+     "why": "Now and later: aircraft, chips and medical devices, checked by the same proof tools.",
+     "start": 453,
+     "end": 587,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "1r7OD-izBS0",
+     "title": "Innovation & Impact Episode 13: \"The Future of Reasoning with Byron Cook\" | Penn Engineering",
+     "channel": "Penn Engineering",
+     "length": "24:52",
+     "published": "2026-10-06",
+     "name": "Checking what AI agents write",
+     "role": "Byron Cook · AWS, Automated Reasoning",
+     "why": "Now: the proof methods behind maths checking now guard cloud security and AI agents' code.",
+     "start": 384,
+     "end": 548,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "K05Dh-QjM8c",
+     "title": "AI That Designs Its Own Chips: Ricursive's Anna Goldie and Azalia Mirhoseini",
+     "channel": "Sequoia Capital",
+     "length": "10:38",
+     "published": "2026-05-06",
+     "name": "The \"designless\" chip era",
+     "role": "Azalia Mirhoseini · co-founder, Ricursive (ex-Google AlphaChip)",
+     "why": "Now and later: chip layout as a maths search problem.",
+     "start": 375,
+     "end": 516,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "DWMZYqS79VA",
+     "title": "Demis Hassabis: How AI Solves Impossible Problems",
+     "channel": "Intelligence Squared",
+     "length": "13:54",
+     "published": "2026-10-15",
+     "name": "AI as a general problem solver",
+     "role": "Demis Hassabis · CEO, Google DeepMind",
+     "why": "Later: from maths to drug discovery and materials.",
+     "start": 368,
+     "end": 499,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "wCRzZ0ccP_0",
+     "title": "AI Is Breaking Math. Will It Solve Physics Next?",
+     "channel": "PBS Space Time",
+     "length": "24:46",
+     "published": "2026-11-17",
+     "name": "Physics next: an AI-assisted cosmic-strings result",
+     "role": "Matt O'Dowd · PBS Space Time, astrophysicist",
+     "why": "Later: the same methods move from pure maths into physics.",
+     "start": 188,
+     "end": 301,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "1KitV-zjy18",
+     "title": "The world's best mathematicians already overtaken by AI",
+     "channel": "Sky News",
+     "length": "5:54",
+     "published": "2026-09-22",
+     "name": "The career crisis for young mathematicians",
+     "role": "Sky News",
+     "why": "Now: PhD students asking whether the job still exists.",
+     "start": 161,
+     "end": 226,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "Ya23XsjcjFc",
+     "title": "Daniel Litt (University of Toronto) -- Human Mathematicians in the Age of AI",
+     "channel": "Alvaro Lozano-Robledo",
+     "length": "19:57",
+     "published": "2026-08-07",
+     "name": "What maths looks like in 2030",
+     "role": "Daniel Litt · University of Toronto",
+     "why": "Later: a careful forecaster on autonomous research.",
+     "start": 380,
+     "end": 498,
+     "sells": "",
+     "note": ""
+    }
+   ]
+  }
+ ],
+ "deeper": [
+  {
+   "id": "Bk1_7z20vnA",
+   "start": 335,
+   "end": 537,
+   "channel": "Sky News",
+   "label": "AI doing the research on AI",
+   "why": "Rowland Manthorpe on the loop that speeds everything else up"
+  },
+  {
+   "id": "c79PsbkHw4A",
+   "start": 983,
+   "end": 1395,
+   "channel": "Stand-up Maths",
+   "label": "AI against human mathematics",
+   "why": "Matt Parker weighs the Navier-Stokes claim and the drama around it"
+  },
+  {
+   "id": "PjGlt3y-Nco",
+   "start": 709,
+   "end": 1013,
+   "channel": "Numberphile",
+   "label": "Claude went back to an idea from 1850",
+   "why": "Jon Keating on how the AI's Riemann proof actually works"
+  },
+  {
+   "id": "sVEcpLAVykg",
+   "start": 1424,
+   "end": 1644,
+   "channel": "Hard Fork",
+   "label": "The shift to \"big maths\"",
+   "why": "Tao on what a maths team looks like now"
+  },
+  {
+   "id": "PjGlt3y-Nco",
+   "start": 1411,
+   "end": 1575,
+   "channel": "Numberphile",
+   "label": "Next target: Birch and Swinnerton-Dyer",
+   "why": "What falls next, and why it matters to cryptography"
+  },
+  {
+   "id": "hRpcWpAeWng",
+   "start": 747,
+   "end": 1179,
+   "channel": "Quanta Magazine",
+   "label": "The proof of the 3D Kakeya conjecture",
+   "why": "Hong Wang, Joshua Zahl and Terence Tao: the human-only breakthrough in full"
+  },
+  {
+   "id": "PjGlt3y-Nco",
+   "start": 294,
+   "end": 533,
+   "channel": "Numberphile",
+   "label": "What the Riemann Hypothesis says, via prime counting",
+   "why": "Jon Keating's plain explanation of the problem itself"
+  },
+  {
+   "id": "sVEcpLAVykg",
+   "start": 817,
+   "end": 1005,
+   "channel": "Hard Fork",
+   "label": "How AI scoops mathematicians",
+   "why": "Tao on being beaten to your own result"
+  },
+  {
+   "id": "xlXIi6GZNGY",
+   "start": 572,
+   "end": 948,
+   "channel": "Latent Space",
+   "label": "Why olympiad maths is not research maths",
+   "why": "Jasper Zhang on what the gold medals did not prove"
+  }
+ ],
+ "debate": {
+  "statement": "Is it maths if no human understands the proof?",
+  "camps": [
+   4,
+   5
+  ]
+ },
+ "pieces": 47,
+ "updated": "2026-12-03",
+ "considered": [
+  "8cWMZTZz0S4",
+  "rDvs8sgwJJ0"
+ ],
+ "terms": [
+  {
+   "term": "Canary in the coal mine",
+   "meaning": "Martin Bridson's description of mathematics as the first field to signal the massive power of AI to the rest of society.",
+   "who": "Martin Bridson",
+   "added": "2026-12-03"
+  },
+  {
+   "term": "Precisely stated open conjecture",
+   "meaning": "A mathematical problem with a clear, unambiguous goal, where AI now displays a superior edge over human solvers.",
+   "who": "Daniel Litt",
+   "added": "2026-12-03"
+  }
+ ],
+ "quiet": 0,
+ "changes": [
+  {
+   "date": "2026-12-03",
+   "watched": 2,
+   "added": [
+    {
+     "name": "The Canary in the Coal Mine",
+     "role": "Martin Bridson · President, Clay Mathematics Institute",
+     "episode": "Meet the voices"
+    },
+    {
+     "name": "AI is now better at proving precisely stated conjectures",
+     "role": "Daniel Litt · University of Toronto",
+     "episode": "Who did it: AI teams and human-only teams"
+    },
+    {
+     "name": "Years to understand how Claude solved it",
+     "role": "James Maynard · Oxford, Fields Medal 2022",
+     "episode": "Real, or hype? The camps"
+    }
+   ],
+   "echoed": [
+    {
+     "name": "Why AI proofs make trust harder",
+     "how": "Maynard confirms Hairer's concern by noting it could take years for humans to understand the logic behind the Riemann verification."
+    },
+    {
+     "name": "\"About 50 solved with AI, about 600 to go\"",
+     "how": "The Clay Institute's president validates the importance of the scoreboard Tao has been tracking."
+    }
+   ],
+   "dropped": [],
+   "headline": "The President of the Clay Mathematics Institute weighs in on the Riemann claim, as experts warn that translating the AI's logic into human understanding could take years."
+  }
+ ]
+}
