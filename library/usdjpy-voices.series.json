@@ -1,0 +1,624 @@
+{
+ "id": "usdjpy-voices",
+ "cat": "money",
+ "region": "world",
+ "g": "g4",
+ "glow": "rgba(230,120,80,.4)",
+ "shelf": true,
+ "name": "The yen: what the people who move it are saying",
+ "stance": "Tracked",
+ "status": "December 2026: The yen has breached 160.75, returning to what traders call 'intervention territory' after months of volatility. While the Bank of Japan's record rate hike in September failed to hold the line, the focus has shifted to the US Federal Reserve; analysts now argue a sustained yen recovery depends on the Fed signaling rate cuts by mid-2027 to narrow the rate gap.",
+ "claim": "Tokyo and Washington can hold the yen near 160, if the Bank of Japan keeps raising rates.",
+ "born": 2022,
+ "watched": 15,
+ "eps": [
+  {
+   "n": "Episode 1",
+   "title": "Meet the voices",
+   "why": "Who moves the dollar-yen rate, and who trades it. One short piece each: who they are, why they matter, and what they watch. Follow any of them from here.",
+   "videos": [
+    {
+     "id": "Baf8yow3hEw",
+     "title": "Treasury Sec. Bessent: A stable yen is important not only for the U.S., but for the entire region",
+     "channel": "CNBC Television",
+     "length": "6:55",
+     "published": "2026-08-04",
+     "name": "The man who can buy yen with US money",
+     "role": "Scott Bessent · US Treasury Secretary",
+     "why": "He backed the first joint US-Japan intervention in 15 years. Watch for: \"a framework\" and \"a more normal equilibrium price\".",
+     "start": 41,
+     "end": 113,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "b2iVKYjZtgE",
+     "title": "BlackRock's Rieder Urges Hawkish BOJ Tilt to Boost Yen",
+     "channel": "Bloomberg Television",
+     "length": "5:32",
+     "published": "2026-08-13",
+     "name": "What moves the yen, from one of the world's biggest bond investors",
+     "role": "Rick Rieder · BlackRock, CIO of Global Fixed Income",
+     "why": "He runs trillions in bonds, so he watches what the Bank of Japan does to rates, not what officials say.",
+     "start": 13,
+     "end": 114,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "oS7JVF6Vuco",
+     "title": "Intervention alone won't stop USD/JPY from retesting 165 in a few weeks: Currency strategist",
+     "channel": "CNBC International Live",
+     "length": "5:04",
+     "published": "2026-08-04",
+     "name": "\"The yen is massively undervalued\", and intervention isn't enough",
+     "role": "Gareth Berry · Macquarie, Head of FX and Rates Strategy",
+     "why": "A bank strategist who sets clients' views. He watches the line officials defend, 160 to 165.",
+     "start": 0,
+     "end": 53,
+     "sells": "",
+     "note": "",
+     "echo": [
+      {
+       "date": "2026-12-03",
+       "how": "Newman's report of the 160.75 breach confirms Berry's focus on 160 as the critical line of defense."
+      }
+     ]
+    },
+    {
+     "id": "u2h3YfnuGws",
+     "title": "Japan’s fiscal gamble has JGB market ‘flashing warning signs’, says Nomura",
+     "channel": "CNBC International Live",
+     "length": "5:58",
+     "published": "2026-09-23",
+     "name": "Where dollar-yen goes from here",
+     "role": "Rob Subbaraman · Nomura, Head of Global Macro Research",
+     "why": "Japan's largest bank's macro chief. He watches government bonds (JGBs) and the Bank of Japan's pace.",
+     "start": 254,
+     "end": 358,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "BnWCb2t2QPo",
+     "title": "What the Market’s Missing about the Yen and Japan’s Debt Crisis?",
+     "channel": "David Woo Unbound",
+     "length": "10:36",
+     "published": "2026-08-09",
+     "name": "\"Japan is trapped by its massive debt\"",
+     "role": "David Woo · former head of global rates and FX research, Bank of America",
+     "why": "Now independent. The sharpest bear: every intervention is \"another opportunity to sell\".",
+     "start": 544,
+     "end": 618,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "z6v8dkBW0CE",
+     "title": "What's Behind the Rare US-Japan Yen Intervention?",
+     "channel": "Bloomberg Television",
+     "length": "3:40",
+     "published": "2026-08-03",
+     "name": "The talk on the street in Tokyo",
+     "role": "Masahiko Loo · State Street, Tokyo",
+     "why": "The person anchors call for what Tokyo's traders are saying the morning after.",
+     "start": 157,
+     "end": 220,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "OiAy_aYFUTg",
+     "title": "Rahm Emanuel Says Bessent's Rhetoric Overshoots His Actions",
+     "channel": "Bloomberg Podcasts",
+     "length": "10:17",
+     "published": "2026-09-10",
+     "name": "\"He degrades the credibility of America\"",
+     "role": "Rahm Emanuel · former US Ambassador to Japan",
+     "why": "A political voice who knows Tokyo: Bessent's words go further than his actions.",
+     "start": 573,
+     "end": 617,
+     "sells": "",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "n": "Episode 2",
+   "title": "Origin: why the yen moves",
+   "why": "Japan kept rates near zero for decades, so the world borrowed yen to buy everything else. That borrowing is the carry trade, and when it unwinds, markets shake.",
+   "videos": [
+    {
+     "id": "kI4qhULFG2o",
+     "title": "Why Japan's Currency Is So Volatile",
+     "channel": "Bloomberg Originals",
+     "length": "10:23",
+     "published": "2024-08-23",
+     "name": "August 2024: the biggest one-day crash since 1987",
+     "role": "Ruth Carson · Bloomberg News, senior FX reporter",
+     "why": "The day the yen moved the world: \"Do we need to rethink the role of the yen?\"",
+     "start": 0,
+     "end": 50,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "udpctPKVPks",
+     "title": "Why Japan's yen is becoming a problem for the US I Business Beyond",
+     "channel": "DW News",
+     "length": "18:04",
+     "published": "2026-11-06",
+     "name": "Thirty years of Japan paying the world to borrow its money",
+     "role": "Enno Hinz · DW Business",
+     "why": "How the carry trade began, in plain terms.",
+     "start": 124,
+     "end": 333,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "kI4qhULFG2o",
+     "title": "Why Japan's Currency Is So Volatile",
+     "channel": "Bloomberg Originals",
+     "length": "10:23",
+     "published": "2024-08-23",
+     "name": "How the carry trade works, and why it unwinds all at once",
+     "role": "Ruth Carson · Bloomberg News",
+     "why": "\"It starts to be self-fulfilled, unwinds and unwinds.\"",
+     "start": 191,
+     "end": 283,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "kI4qhULFG2o",
+     "title": "Why Japan's Currency Is So Volatile",
+     "channel": "Bloomberg Originals",
+     "length": "10:23",
+     "published": "2024-08-23",
+     "name": "Japan's army of retail traders",
+     "role": "Shigeru Fujimoto · day trader, Japan",
+     "why": "Ordinary Japanese savers betting on the yen, and what the crash did to them.",
+     "start": 281,
+     "end": 385,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "kI4qhULFG2o",
+     "title": "Why Japan's Currency Is So Volatile",
+     "channel": "Bloomberg Originals",
+     "length": "10:23",
+     "published": "2024-08-23",
+     "name": "A weak yen fills the hotels",
+     "role": "Yoshiko Ota · general manager, Towa Ryokan",
+     "why": "Tourism is the bright spot of a cheap yen, until it swings back.",
+     "start": 383,
+     "end": 463,
+     "sells": "",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "n": "Episode 3",
+   "title": "Catch-up: 2026, from 160 to 160",
+   "why": "In date order: the yen hits the 160 line, the US and Japan step in together, the Bank of Japan raises rates, and the yen falls anyway.",
+   "videos": [
+    {
+     "id": "gEgvv93y8wQ",
+     "title": "Bessent Tells Japan That FX Volatility Is 'Undesirable'",
+     "channel": "Bloomberg Podcasts",
+     "length": "7:31",
+     "published": "2026-05-12",
+     "name": "May: Bessent calls FX volatility \"undesirable\" in Tokyo",
+     "role": "Ken Weinstein · Hudson Institute, Japan Chair",
+     "why": "The US Treasury Secretary stops in Japan on his way to China. What his words told the market.",
+     "start": 15,
+     "end": 143,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "_d4GUYFY1bQ",
+     "title": "Dollar-Yen at 160 triggers intervention, seen as 'psychological bottleneck' for Japan consumers",
+     "channel": "CNBC International Live",
+     "length": "6:25",
+     "published": "2026-05-23",
+     "name": "May: 160, the line neither Washington nor Tokyo wants crossed",
+     "role": "Andrew McCagg · Nomura Asset Management",
+     "why": "\"Sanae-nomics\" as a copy of Abenomics, and why 160 is a psychological line for Japanese shoppers.",
+     "start": 0,
+     "end": 131,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "z6v8dkBW0CE",
+     "title": "What's Behind the Rare US-Japan Yen Intervention?",
+     "channel": "Bloomberg Television",
+     "length": "3:40",
+     "published": "2026-08-03",
+     "name": "August 3: the first joint US-Japan intervention in 15 years",
+     "role": "Bloomberg TV · Haslinda Amin and Andre de Silva",
+     "why": "Japan and the US buy yen together and warn they may do it again.",
+     "start": 0,
+     "end": 85,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "oQE3Pb2pFgs",
+     "title": "Why a Weak Yen Is America’s Problem | Big Take",
+     "channel": "Bloomberg Podcasts",
+     "length": "17:54",
+     "published": "2026-08-04",
+     "name": "Why this is not just Japan's problem any more",
+     "role": "Wan Ha · Bloomberg Big Take Asia",
+     "why": "\"A historic, high-stakes\" week, and what America has at stake.",
+     "start": 8,
+     "end": 135,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "Baf8yow3hEw",
+     "title": "Treasury Sec. Bessent: A stable yen is important not only for the U.S., but for the entire region",
+     "channel": "CNBC Television",
+     "length": "6:55",
+     "published": "2026-08-04",
+     "name": "Bessent: policy matters more than intervention",
+     "role": "Scott Bessent · US Treasury Secretary",
+     "why": "\"At the end of the day you can give market signals.\" He points at the Bank of Japan.",
+     "start": 331,
+     "end": 415,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "mUV8r40Vnnw",
+     "title": "Bessent Dares Traders to Bet Against Yen | Bloomberg Daybreak: Asia Edition",
+     "channel": "Bloomberg Podcasts",
+     "length": "19:33",
+     "published": "2026-09-09",
+     "name": "September: what to watch at the Bank of Japan",
+     "role": "Mark Cranfield · Bloomberg Markets Live strategist",
+     "why": "Two things: how the board votes on the hike, and what Governor Ueda says.",
+     "start": 282,
+     "end": 383,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "j-xqmuQvLQ8",
+     "title": "Why didn't Japan's record rate hike lift the yen? | Morning Bid",
+     "channel": "Reuters",
+     "length": "6:58",
+     "published": "2026-09-18",
+     "name": "September 18: a record rate hike, and the yen falls",
+     "role": "Elena Casas and Peter Devlin · Reuters",
+     "why": "The hike was expected and not hawkish enough, so the pressure from the US rate gap stayed.",
+     "start": 27,
+     "end": 163,
+     "sells": "",
+     "note": "",
+     "echo": [
+      {
+       "date": "2026-12-03",
+       "how": "Newman reinforces that the US rate gap remains the dominant pressure despite Japanese hiking efforts."
+      }
+     ]
+    },
+    {
+     "id": "AM1g3BJNw1c",
+     "title": "Yen could strengthen to 130 per dollar by mid-2027 as rate gap narrows: Strategist",
+     "channel": "CNBC International Live",
+     "length": "3:11",
+     "published": "2026-12-02",
+     "name": "The yen breaches 160.75 as intervention talk returns",
+     "role": "Neil Newman · Japan Equity Strategist",
+     "why": "It provides the most current update on the 160 level being breached in December.",
+     "start": 53,
+     "end": 115,
+     "sells": "",
+     "note": "",
+     "added": "2026-12-03"
+    }
+   ]
+  },
+  {
+   "n": "Episode 4",
+   "title": "The camps: can anyone hold the line?",
+   "why": "One camp says intervention plus Bank of Japan hikes will turn the yen. The other says the rate gap and Japan's debt decide, and every rally is one to sell.",
+   "videos": [
+    {
+     "id": "oS7JVF6Vuco",
+     "title": "Intervention alone won't stop USD/JPY from retesting 165 in a few weeks: Currency strategist",
+     "channel": "CNBC International Live",
+     "length": "5:04",
+     "published": "2026-08-04",
+     "name": "To turn it, Ueda must say more, and money must come home",
+     "role": "Gareth Berry · Macquarie",
+     "why": "What a lasting yen recovery needs: a clear hiking path and Japanese investors bringing money back.",
+     "start": 51,
+     "end": 138,
+     "sells": "",
+     "note": "",
+     "camp": {
+      "position": "It can turn",
+      "watch_for": "Whether Ueda actually signals a faster pace."
+     }
+    },
+    {
+     "id": "b2iVKYjZtgE",
+     "title": "BlackRock's Rieder Urges Hawkish BOJ Tilt to Boost Yen",
+     "channel": "Bloomberg Television",
+     "length": "5:32",
+     "published": "2026-08-13",
+     "name": "Markets test interventions, and the US signal mattered",
+     "role": "Rick Rieder · BlackRock",
+     "why": "Why US involvement changed the trade for big investors.",
+     "start": 112,
+     "end": 263,
+     "sells": "",
+     "note": "",
+     "camp": {
+      "position": "It can turn",
+      "watch_for": "He calls it a signal, not a solution."
+     }
+    },
+    {
+     "id": "oS7JVF6Vuco",
+     "title": "Intervention alone won't stop USD/JPY from retesting 165 in a few weeks: Currency strategist",
+     "channel": "CNBC International Live",
+     "length": "5:04",
+     "published": "2026-08-04",
+     "name": "Yen bears will test 165 again",
+     "role": "Gareth Berry · Macquarie",
+     "why": "\"165, that seems to be the intervention threshold, doesn't it?\" On the bet that the US has run out of firepower.",
+     "start": 136,
+     "end": 224,
+     "sells": "",
+     "note": "",
+     "camp": {
+      "position": "Back to 165",
+      "watch_for": "A level, not a date."
+     }
+    },
+    {
+     "id": "BnWCb2t2QPo",
+     "title": "What the Market’s Missing about the Yen and Japan’s Debt Crisis?",
+     "channel": "David Woo Unbound",
+     "length": "10:36",
+     "published": "2026-08-09",
+     "name": "Why intervention fades: sterilised buying changes nothing",
+     "role": "David Woo · former head of rates and FX research, Bank of America",
+     "why": "Buying yen without changing monetary policy only buys time.",
+     "start": 28,
+     "end": 145,
+     "sells": "",
+     "note": "",
+     "camp": {
+      "position": "Japan is trapped",
+      "watch_for": "He sells research; listen for the argument, not the call."
+     }
+    },
+    {
+     "id": "BnWCb2t2QPo",
+     "title": "What the Market’s Missing about the Yen and Japan’s Debt Crisis?",
+     "channel": "David Woo Unbound",
+     "length": "10:36",
+     "published": "2026-08-09",
+     "name": "Capital flows, the rate gap, and Takaichi's spending",
+     "role": "David Woo",
+     "why": "Why the rate gap and fiscal worries outweigh the trade surplus.",
+     "start": 354,
+     "end": 546,
+     "sells": "",
+     "note": "",
+     "camp": {
+      "position": "Japan is trapped",
+      "watch_for": "The link from Takaichi's budget to bond yields."
+     }
+    },
+    {
+     "id": "u2h3YfnuGws",
+     "title": "Japan’s fiscal gamble has JGB market ‘flashing warning signs’, says Nomura",
+     "channel": "CNBC International Live",
+     "length": "5:58",
+     "published": "2026-09-23",
+     "name": "The government bond market is \"flashing warning signs\"",
+     "role": "Rob Subbaraman · Nomura",
+     "why": "Fiscal stimulus against BoJ hikes, and why that pushes against what the US wants.",
+     "start": 125,
+     "end": 257,
+     "sells": "",
+     "note": "",
+     "camp": {
+      "position": "Japan is trapped",
+      "watch_for": "JGB yields as the gauge to watch."
+     }
+    },
+    {
+     "id": "AM1g3BJNw1c",
+     "title": "Yen could strengthen to 130 per dollar by mid-2027 as rate gap narrows: Strategist",
+     "channel": "CNBC International Live",
+     "length": "3:11",
+     "published": "2026-12-02",
+     "name": "The Fed's rate path is now the critical pivot point",
+     "role": "Neil Newman · Japan Equity Strategist",
+     "why": "It identifies the US Federal Reserve's timing as more critical than local Bank of Japan action.",
+     "start": 112,
+     "end": 193,
+     "sells": "",
+     "note": "",
+     "added": "2026-12-03"
+    }
+   ]
+  },
+  {
+   "n": "Episode 5",
+   "title": "The trader's dashboard: what the voices are watching",
+   "why": "Across every piece the same gauges come up: the line officials defend (160, then 165), the US-Japan rate gap, the size of the carry trade, Japan's bond yields, Bank of Japan votes, and who pays for an intervention.",
+   "videos": [
+    {
+     "id": "oQE3Pb2pFgs",
+     "title": "Why a Weak Yen Is America’s Problem | Big Take",
+     "channel": "Bloomberg Podcasts",
+     "length": "17:54",
+     "published": "2026-08-04",
+     "name": "How big the carry trade is",
+     "role": "Ruth Carson · Bloomberg News, Asia FX reporter",
+     "why": "The size of the borrowed-yen bets, and the pros and cons of measuring it.",
+     "start": 365,
+     "end": 504,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "z6v8dkBW0CE",
+     "title": "What's Behind the Rare US-Japan Yen Intervention?",
+     "channel": "Bloomberg Television",
+     "length": "3:40",
+     "published": "2026-08-03",
+     "name": "Faster hikes may help only for a while",
+     "role": "Louise Loo, Bruce Kirk and Julia Wang · Oxford Economics, Goldman Sachs, Nomura",
+     "why": "What intervention and rate hikes do to Japan's economy and stocks.",
+     "start": 83,
+     "end": 159,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "oS7JVF6Vuco",
+     "title": "Intervention alone won't stop USD/JPY from retesting 165 in a few weeks: Currency strategist",
+     "channel": "CNBC International Live",
+     "length": "5:04",
+     "published": "2026-08-04",
+     "name": "Why the US sold euros, not dollars, to buy yen",
+     "role": "Gareth Berry · Macquarie",
+     "why": "How the US paid for its share without looking like it was weakening the dollar.",
+     "start": 222,
+     "end": 304,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "Baf8yow3hEw",
+     "title": "Treasury Sec. Bessent: A stable yen is important not only for the U.S., but for the entire region",
+     "channel": "CNBC Television",
+     "length": "6:55",
+     "published": "2026-08-04",
+     "name": "Bessent on Japan's debt",
+     "role": "Scott Bessent · US Treasury Secretary",
+     "why": "\"There are a lot of ways of accounting it.\" How Washington reads Japan's balance sheet.",
+     "start": 137,
+     "end": 179,
+     "sells": "",
+     "note": ""
+    }
+   ]
+  }
+ ],
+ "deeper": [
+  {
+   "id": "udpctPKVPks",
+   "start": 626,
+   "end": 1080,
+   "channel": "DW News",
+   "label": "The intervention dilemma, and the Fed's FIMA repo",
+   "why": "How Japan raises the dollars it spends, and what that does to US bonds"
+  },
+  {
+   "id": "mUV8r40Vnnw",
+   "start": 10,
+   "end": 284,
+   "channel": "Bloomberg Podcasts",
+   "label": "Bessent dares traders to bet against the yen",
+   "why": "Mark Cranfield on the US stance and Japan's Treasury holdings"
+  },
+  {
+   "id": "gEgvv93y8wQ",
+   "start": 141,
+   "end": 235,
+   "channel": "Bloomberg Podcasts",
+   "label": "Why Japan matters so much to the US",
+   "why": "Ken Weinstein on the alliance behind the currency"
+  },
+  {
+   "id": "kI4qhULFG2o",
+   "start": 461,
+   "end": 619,
+   "channel": "Bloomberg Originals",
+   "label": "Japan's new economic reality",
+   "why": "Why the yen became so hard to read"
+  }
+ ],
+ "debate": {
+  "statement": "Can Tokyo and Washington hold the yen, or do the rate gap and Japan's debt decide?",
+  "camps": [
+   3,
+   4
+  ]
+ },
+ "pieces": 31,
+ "updated": "2026-12-03",
+ "considered": [
+  "AM1g3BJNw1c"
+ ],
+ "dropped": [
+  {
+   "id": "udpctPKVPks",
+   "start": 331,
+   "name": "November: Japan's debt, and the US Treasuries it holds",
+   "role": "Enno Hinz · DW Business",
+   "channel": "DW News",
+   "dropped": "2026-12-03",
+   "why": "The December breach of 160.75 is more timely than the general November update on debt."
+  }
+ ],
+ "terms": [
+  {
+   "term": "Intervention Territory",
+   "meaning": "The price range where the market expects the BoJ and US Treasury to actively buy yen.",
+   "who": "Neil Newman",
+   "added": "2026-12-03"
+  }
+ ],
+ "quiet": 0,
+ "changes": [
+  {
+   "date": "2026-12-03",
+   "watched": 1,
+   "added": [
+    {
+     "name": "The yen breaches 160.75 as intervention talk returns",
+     "role": "Neil Newman · Japan Equity Strategist",
+     "episode": "Catch-up: 2026, from 160 to 160"
+    },
+    {
+     "name": "The Fed's rate path is now the critical pivot point",
+     "role": "Neil Newman · Japan Equity Strategist",
+     "episode": "The camps: can anyone hold the line?"
+    }
+   ],
+   "echoed": [
+    {
+     "name": "\"The yen is massively undervalued\", and intervention isn't enough",
+     "how": "Newman's report of the 160.75 breach confirms Berry's focus on 160 as the critical line of defense."
+    },
+    {
+     "name": "September 18: a record rate hike, and the yen falls",
+     "how": "Newman reinforces that the US rate gap remains the dominant pressure despite Japanese hiking efforts."
+    }
+   ],
+   "dropped": [
+    {
+     "name": "November: Japan's debt, and the US Treasuries it holds",
+     "why": "The December breach of 160.75 is more timely than the general November update on debt."
+    }
+   ],
+   "headline": "The yen breached 160.75 on December 2, refocusing market attention on the timing of US Federal Reserve rate cuts."
+  }
+ ]
+}
