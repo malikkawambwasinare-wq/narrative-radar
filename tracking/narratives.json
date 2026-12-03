@@ -702,6 +702,52 @@
      "badenoch"
     ]
    ]
+  },
+  {
+   "id": "france-budget",
+   "kind": "story",
+   "name": "France: the budget, the bond market and the euro",
+   "line": "France's budget fights, governments falling, the OAT-Bund spread, rating agencies, and what it does to the euro.",
+   "cat": "money",
+   "queries": [
+    "France budget",
+    "France OAT Bund spread",
+    "French government no confidence",
+    "France credit rating",
+    "euro French politics",
+    "France debt deficit"
+   ],
+   "match": [
+    [
+     "france",
+     "french",
+     "macron",
+     "paris",
+     "oat",
+     "lecornu",
+     "le pen",
+     "assemblée",
+     "assembly"
+    ],
+    [
+     "budget",
+     "deficit",
+     "debt",
+     "spread",
+     "bond",
+     "bonds",
+     "oat",
+     "rating",
+     "downgrade",
+     "confidence",
+     "censure",
+     "euro",
+     "yields",
+     "fitch",
+     "moody",
+     "s&p"
+    ]
+   ]
   }
  ]
 }
