@@ -1,0 +1,71 @@
+{
+ "note": "Predictions a narrative follows. Malik's words; edit freely. Each daily update looks for news on these and records how far it has travelled: 1 specialists, 2 financial press, 3 mainstream news, 4 a decision.",
+ "predictions": [
+  {
+   "id": "fr-49-3",
+   "series": "france-budget",
+   "made": "2026-12-03",
+   "by": "draft for Malik",
+   "statement": "Lecornu forces the 2027 budget through with Article 49.3 before Christmas, and survives the censure vote.",
+   "decide_by": "2026-12-31",
+   "watch_for": [
+    "the Socialists' price for not censuring",
+    "National Rally on pension de-indexation",
+    "a censure motion filed and its vote count",
+    "ordinances as the fallback"
+   ],
+   "keywords": [
+    "49.3",
+    "49-3",
+    "censure",
+    "no-confidence",
+    "no confidence",
+    "without a vote",
+    "lecornu"
+   ]
+  },
+  {
+   "id": "fr-spread-150",
+   "series": "france-budget",
+   "made": "2026-12-03",
+   "by": "draft for Malik",
+   "statement": "Markets push first: the gap between French and German 10-year yields goes back above 1.5 percentage points before France has a 2027 budget.",
+   "decide_by": "2027-03-31",
+   "watch_for": [
+    "the OAT-Bund spread (about 1.28 on 3 Dec, 1.78 at the 22 Oct peak)",
+    "strategists saying 'markets will force it'",
+    "the euro falling on French news"
+   ],
+   "keywords": [
+    "spread",
+    "oat",
+    "french bonds",
+    "french yields",
+    "bond market",
+    "bond vigilantes"
+   ]
+  },
+  {
+   "id": "fr-downgrade",
+   "series": "france-budget",
+   "made": "2026-12-03",
+   "by": "draft for Malik",
+   "statement": "A rating agency (Fitch, Moody's or S&P) cuts France's credit rating again by the end of June 2027.",
+   "decide_by": "2027-06-30",
+   "watch_for": [
+    "rating reviews on the calendar",
+    "'negative outlook' language",
+    "the 2027 deficit missing 5% of GDP",
+    "recession confirmed"
+   ],
+   "keywords": [
+    "downgrade",
+    "credit rating",
+    "fitch",
+    "moody",
+    "s&p",
+    "outlook"
+   ]
+  }
+ ]
+}
