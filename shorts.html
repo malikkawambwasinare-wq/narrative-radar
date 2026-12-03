@@ -20,22 +20,22 @@
   * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
   html, body { margin: 0; height: 100%; background: var(--bg); color: var(--ink); font: 15px/1.45 Inter, system-ui, sans-serif; overflow: hidden; overscroll-behavior: none; }
   button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; }
-  #app { position: fixed; inset: 0; display: grid; grid-template-rows: auto 1fr; max-width: 560px; margin: 0 auto; }
-  header { display: flex; align-items: center; gap: 8px; padding: calc(10px + env(safe-area-inset-top)) 14px 8px; }
+  #app { position: fixed; inset: 0; display: grid; grid-template-rows: auto 1fr; grid-template-columns: minmax(0, 1fr); width: 100%; max-width: 560px; margin: 0 auto; }
+  header { min-width: 0; display: flex; align-items: center; gap: 8px; padding: calc(10px + env(safe-area-inset-top)) 14px 8px; }
   .modes { display: flex; gap: 4px; background: var(--panel); border-radius: 99px; padding: 3px; }
   .modes button { padding: 6px 12px; border-radius: 99px; color: var(--muted); font-weight: 600; font-size: 13px; }
   .modes button.on { background: var(--ink); color: var(--bg); }
-  .story { flex: 1; min-width: 0; text-align: right; font-size: 12px; color: var(--muted); }
+  .story { flex: 1; min-width: 0; text-align: right; font-size: 12px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .story b { color: var(--ink); display: block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-size: 13px; }
   .bar { height: 3px; background: var(--edge); border-radius: 3px; margin: 0 14px; overflow: hidden; }
   .bar i { display: block; height: 100%; background: var(--accent); width: 0; transition: width .3s; }
-  main { position: relative; overflow: hidden; touch-action: none; }
+  main { min-width: 0; position: relative; overflow: hidden; touch-action: none; }
   .stage { position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: center; padding: 10px 14px 18px; transition: transform .28s ease, opacity .28s; }
   .player { position: relative; width: 100%; aspect-ratio: 16 / 9; background: #000; border-radius: 12px; overflow: hidden; }
   .player > div, .player iframe { position: absolute; inset: 0; width: 100%; height: 100%; }
-  .card { display: grid; grid-template-columns: 1fr auto; gap: 12px; margin-top: 14px; }
-  .who { font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
-  .name { font-size: 19px; font-weight: 700; line-height: 1.25; margin: 4px 0 6px; }
+  .card { display: grid; grid-template-columns: minmax(0, 1fr) auto; min-width: 0; gap: 12px; margin-top: 14px; }
+  .who { overflow-wrap: anywhere; font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+  .name { overflow-wrap: anywhere; font-size: 19px; font-weight: 700; line-height: 1.25; margin: 4px 0 6px; }
   .why { color: var(--muted); font-size: 14px; }
   .src { color: var(--muted); font-size: 12px; margin-top: 8px; }
   .pills { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 8px; }
@@ -62,6 +62,23 @@
   .sheet .pick button span { color: var(--muted); font-size: 12px; display: block; }
   .scrim { position: fixed; inset: 0; background: rgba(0,0,0,.45); opacity: 0; pointer-events: none; transition: opacity .2s; z-index: 4; }
   .scrim.open { opacity: 1; pointer-events: auto; }
+  /* Home (Malik, 2026-12-03): pick what to watch; the tap also unlocks playback. */
+  .home { position: fixed; inset: 0; z-index: 9; background: var(--bg); overflow-y: auto; -webkit-overflow-scrolling: touch;
+          padding: calc(18px + env(safe-area-inset-top)) 16px calc(24px + env(safe-area-inset-bottom)); }
+  .home.hidden { display: none; }
+  .home-in { max-width: 560px; margin: 0 auto; }
+  .home h1 { font-size: 28px; margin: 0 0 4px; } .home .lede { color: var(--muted); margin: 0 0 18px; font-size: 14px; }
+  .home h2 { font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin: 22px 0 10px; }
+  .fy { width: 100%; text-align: left; display: block; padding: 16px; border-radius: 16px; background: linear-gradient(135deg, #1b4d43, #15201d); }
+  .fy b { display: block; font-size: 18px; } .fy span { color: #b9d8cf; font-size: 13px; }
+  .cards { display: grid; gap: 12px; }
+  .sc { width: 100%; text-align: left; display: grid; grid-template-columns: 112px minmax(0, 1fr); gap: 12px; align-items: start; padding: 10px; border-radius: 14px; background: var(--panel); }
+  .sc img { width: 112px; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 8px; background: #000; display: block; }
+  .sc b { display: block; font-size: 15px; line-height: 1.3; overflow-wrap: anywhere; }
+  .sc .cl { color: var(--muted); font-size: 12px; line-height: 1.35; margin-top: 4px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .sc .ct { font-size: 12px; margin-top: 6px; color: var(--muted); } .sc .ct em { font-style: normal; color: var(--accent); font-weight: 600; }
+  .homebtn { flex: none; width: 34px; height: 34px; display: grid; place-items: center; border-radius: 99px; background: var(--panel); }
+  .homebtn svg { width: 18px; height: 18px; }
   .gate { position: fixed; inset: 0; display: grid; place-items: center; background: var(--bg); z-index: 9; text-align: center; padding: 24px; }
   .gate h1 { font-size: 30px; margin: 0 0 8px; } .gate p { color: var(--muted); max-width: 340px; margin: 0 auto 22px; }
   .gate button { background: var(--accent); color: #062019; font-weight: 700; padding: 14px 26px; border-radius: 99px; font-size: 16px; }
@@ -74,6 +91,7 @@
 <body>
 <div id="app">
   <header>
+    <button class="homebtn" id="homeBtn" aria-label="Home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11l9-7 9 7v9h-6v-6H9v6H3z"/></svg></button>
     <div class="modes"><button data-mode="story" class="on">Story</button><button data-mode="foryou">For you</button></div>
     <button class="story" id="storyBtn"><b id="storyName">Loading…</b><span id="storyPos"></span></button>
   </header>
@@ -85,7 +103,7 @@
 </div>
 <div class="scrim" id="scrim"></div>
 <div class="sheet" id="sheet"></div>
-<div class="gate" id="gate"><div><h1>Story Shorts</h1><p>Short clips from the people who matter, in story order. Swipe up for the next, sideways for another story, or just let it play.</p><button id="go">Start watching</button></div></div>
+<div class="home" id="home"><div class="home-in"><h1>Story Shorts</h1><p class="lede">Loading your stories…</p></div></div>
 <div class="toast" id="toast"></div>
 <script>
 const $ = s => document.querySelector(s);
@@ -234,6 +252,35 @@ function story(d) {
 }
 function setModeButtons() { document.querySelectorAll("[data-mode]").forEach(b => b.classList.toggle("on", b.dataset.mode === S.mode)); }
 
+// ---- home: choose For you or a story
+const thumb = id => `https://i.ytimg.com/vi/${id}/mqdefault.jpg`;
+const newCount = s => s.pieces.filter(p => !sig.seen[keyOf(p)]).length;
+function renderHome(shared) {
+  const total = STORIES.reduce((a, s) => a + newCount(s), 0);
+  $("#home").innerHTML = `<div class="home-in">
+    <h1>Story Shorts</h1>
+    <p class="lede">Short clips from the people who matter, in story order. Swipe up for the next, sideways for another story, or just let it play.</p>
+    ${shared ? `<button class="fy" data-home="shared"><b>Open the short you were sent</b><span>${esc(shared.name || shared.title)}</span></button><h2>Or pick</h2>` : ""}
+    <button class="fy" data-home="foryou"><b>For you</b><span>A mix across your stories, newest and most-liked first${total ? ` · ${total} new` : ""}</span></button>
+    <h2>Stories</h2>
+    <div class="cards">${STORIES.map((s, i) => { const n = newCount(s), f = s.pieces.find(p => !sig.seen[keyOf(p)]) || s.pieces[0];
+      return `<button class="sc" data-home="${i}"><img src="${thumb(f.id)}" alt="" loading="lazy"><span><b>${esc(s.name)}</b>
+        ${s.claim ? `<span class="cl">${esc(s.claim)}</span>` : ""}
+        <span class="ct">${s.pieces.length} shorts · ${n ? `<em>${n} new to you</em>` : "caught up"}</span></span></button>`; }).join("")}</div>
+  </div>`;
+}
+function showHome() {
+  noteLeave(); if (player) { try { player.pauseVideo(); } catch (e) {} }
+  closeSheet(); renderHome(); $("#home").classList.remove("hidden"); $("#home").scrollTop = 0;
+}
+async function leaveHome(choice) {
+  $("#home").classList.add("hidden");
+  if (!started) { started = true; await loadYT(); ytReady = true; setTimeout(() => $("#hint").style.opacity = 0, 6000); }
+  if (choice === "foryou") { S.mode = "foryou"; S.queue = buildForYou(); S.qi = 0; }
+  else if (choice !== "shared") { S.mode = "story"; S.si = +choice; const f = STORIES[S.si].pieces.findIndex(x => !sig.seen[keyOf(x)]); S.pi = f < 0 ? 0 : f; }
+  setModeButtons(); S.cur = null; render(1);
+}
+
 // ---- like, comment, share
 function toast(t) { const el = $("#toast"); el.textContent = t; el.classList.add("on"); setTimeout(() => el.classList.remove("on"), 1600); }
 function sheet(html) { $("#sheet").innerHTML = html; $("#sheet").classList.add("open"); $("#scrim").classList.add("open"); }
@@ -282,6 +329,8 @@ document.addEventListener("keydown", e => {
 document.addEventListener("click", async e => {
   const b = e.target.closest("button, [data-act]"); if (!b) return;
   const p = S.cur;
+  if (b.dataset.home) return leaveHome(b.dataset.home);
+  if (b.id === "homeBtn") return showHome();
   if (b.dataset.mode) { S.mode = b.dataset.mode; setModeButtons(); if (S.mode === "foryou") { S.queue = buildForYou(); S.qi = 0; } return render(1); }
   if (b.id === "storyBtn") return openPicker();
   if (b.dataset.story) { closeSheet(); S.mode = "story"; setModeButtons(); S.si = +b.dataset.story; const s = STORIES[S.si];
@@ -302,9 +351,11 @@ $("#scrim").onclick = closeSheet;
   const want = decodeURIComponent(location.hash.slice(1));
   let found = false;
   if (want) STORIES.forEach((s, i) => s.pieces.forEach((p, j) => { if (!found && keyOf(p) === want) { S.si = i; S.pi = j; found = true; } }));
-  if (!found) { STORIES.sort((a, b) => (b.updated || "").localeCompare(a.updated || "")); const f = STORIES[0].pieces.findIndex(p => !sig.seen[keyOf(p)]); S.pi = f < 0 ? 0 : f; }
-  render();
-  $("#go").onclick = async () => { $("#gate").remove(); started = true; await loadYT(); ytReady = true; play(S.cur); setTimeout(() => $("#hint").style.opacity = 0, 6000); };
+  // Home lists the most recently updated stories first; a shared link offers its short on top.
+  const sharedKey = found ? keyOf(STORIES[S.si].pieces[S.pi]) : null;
+  STORIES.sort((a, b) => (b.updated || "").localeCompare(a.updated || ""));
+  if (sharedKey) STORIES.forEach((s, i) => s.pieces.forEach((p, j) => { if (keyOf(p) === sharedKey) { S.si = i; S.pi = j; } }));
+  renderHome(sharedKey ? STORIES[S.si].pieces[S.pi] : null);
 })();
 </script>
 </body>
