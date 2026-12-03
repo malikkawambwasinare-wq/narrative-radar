@@ -48,6 +48,7 @@
   .rail .liked svg { fill: var(--like); stroke: var(--like); }
   .because { margin-top: 10px; font-size: 12px; color: var(--accent); }
   .hint { position: absolute; left: 0; right: 0; bottom: calc(6px + env(safe-area-inset-bottom)); text-align: center; font-size: 11px; color: var(--muted); }
+  .sheet, .scrim { z-index: 12 !important; } .sheet { z-index: 13 !important; }
   .sheet { position: fixed; left: 0; right: 0; bottom: 0; max-width: 560px; margin: 0 auto; background: var(--panel); border-radius: 18px 18px 0 0; padding: 16px 16px calc(16px + env(safe-area-inset-bottom)); transform: translateY(105%); transition: transform .25s; z-index: 5; max-height: 70vh; overflow: auto; }
   .sheet.open { transform: none; }
   .sheet h3 { margin: 0 0 10px; font-size: 16px; }
@@ -77,6 +78,23 @@
   .sc b { display: block; font-size: 15px; line-height: 1.3; overflow-wrap: anywhere; }
   .sc .cl { color: var(--muted); font-size: 12px; line-height: 1.35; margin-top: 4px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
   .sc .ct { font-size: 12px; margin-top: 6px; color: var(--muted); } .sc .ct em { font-style: normal; color: var(--accent); font-weight: 600; }
+  /* Updates inbox and predictions (Malik, 2026-12-03) */
+  .bell { position: relative; } .bell em { position: absolute; top: -3px; right: -3px; min-width: 16px; height: 16px; padding: 0 4px; border-radius: 99px;
+          background: var(--like); color: #fff; font: 700 10px/16px Inter, system-ui, sans-serif; font-style: normal; text-align: center; }
+  .home-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+  .up { width: 100%; text-align: left; display: block; padding: 12px; border-radius: 14px; background: var(--panel); margin-bottom: 10px; }
+  .up.unread { box-shadow: inset 3px 0 0 var(--accent); }
+  .up .d { font-size: 11px; color: var(--muted); letter-spacing: .04em; text-transform: uppercase; }
+  .up b { display: block; font-size: 14px; margin: 2px 0 4px; overflow-wrap: anywhere; } .up p { margin: 0; font-size: 13px; color: var(--ink); }
+  .up ul { margin: 6px 0 0; padding-left: 16px; font-size: 12px; color: var(--muted); } .up li { margin: 2px 0; }
+  .pr { width: 100%; text-align: left; display: block; padding: 14px; border-radius: 14px; background: var(--panel); margin-bottom: 10px; }
+  .pr .st { font-size: 15px; font-weight: 600; line-height: 1.35; overflow-wrap: anywhere; } .pr .meta { font-size: 12px; color: var(--muted); margin-top: 4px; }
+  .ladder { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 4px; margin-top: 10px; }
+  .ladder span { font-size: 10px; line-height: 1.25; color: var(--muted); border-top: 3px solid var(--edge); padding-top: 4px; }
+  .ladder span.on { color: var(--ink); border-color: var(--accent); } .ladder span i { display: block; font-style: normal; color: var(--muted); }
+  .lean { display: flex; gap: 10px; font-size: 12px; margin-top: 8px; color: var(--muted); } .lean b { color: var(--ink); }
+  .ev { margin: 8px 0 0; padding: 0; list-style: none; font-size: 12px; color: var(--muted); } .ev li { margin: 4px 0; }
+  .sc .pw { display: block; font-size: 12px; color: var(--hawk); margin-top: 6px; }
   .homebtn { flex: none; width: 34px; height: 34px; display: grid; place-items: center; border-radius: 99px; background: var(--panel); }
   .homebtn svg { width: 18px; height: 18px; }
   .gate { position: fixed; inset: 0; display: grid; place-items: center; background: var(--bg); z-index: 9; text-align: center; padding: 24px; }
@@ -92,6 +110,7 @@
 <div id="app">
   <header>
     <button class="homebtn" id="homeBtn" aria-label="Home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11l9-7 9 7v9h-6v-6H9v6H3z"/></svg></button>
+    <button class="homebtn bell" data-act="updates" aria-label="Updates"></button>
     <div class="modes"><button data-mode="story" class="on">Story</button><button data-mode="foryou">For you</button></div>
     <button class="story" id="storyBtn"><b id="storyName">Loading…</b><span id="storyPos"></span></button>
   </header>
@@ -129,7 +148,8 @@ async function load() {
       const s = JSON.parse(m[1]); if (!s.eps) continue;
       const pieces = [];
       s.eps.forEach(e => e.videos.forEach(v => pieces.push({ ...v, sid: s.id, story: s.name, ep: e.title })));
-      if (pieces.length) out.push({ id: s.id, name: s.name, claim: s.claim, pieces, updated: s.updated || "" });
+      if (pieces.length) out.push({ id: s.id, name: s.name, claim: s.claim, pieces, updated: s.updated || "",
+                                    changes: s.changes || [], predictions: s.predictions || [] });
     } catch (e) {}
   }
   STORIES = out;
@@ -255,26 +275,69 @@ function setModeButtons() { document.querySelectorAll("[data-mode]").forEach(b =
 // ---- home: choose For you or a story
 const thumb = id => `https://i.ytimg.com/vi/${id}/mqdefault.jpg`;
 const newCount = s => s.pieces.filter(p => !sig.seen[keyOf(p)]).length;
+const RUNGS = ["Specialists", "Financial press", "Mainstream news", "Decision"];
+const BELL = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4zM10 20a2 2 0 0 0 4 0"/></svg>`;
+const lastRead = () => store.get("updatesRead", "");
+// Every day's change log across stories, newest first; unread = newer than the last time the inbox was opened.
+function allUpdates() {
+  const out = [];
+  STORIES.forEach((s, i) => (s.changes || []).forEach(c => {
+    const moved = (c.added || []).length || (c.dropped || []).length || (c.predictions || []).length || (c.echoed || []).length;
+    if (moved) out.push({ si: i, story: s.name, ...c });
+  }));
+  return out.sort((a, b) => b.date.localeCompare(a.date)).slice(0, 40);
+}
+const unread = () => { const r = lastRead(); return allUpdates().filter(u => u.date > r).length; };
+function updateCard(u, r) {
+  const items = [...(u.predictions || []).map(x => `Prediction: ${x.first ? `reached ${x.rung} for the first time` : `more from ${x.rung}`} (${x.leans}): ${x.note}`),
+    ...(u.added || []).map(a => `New: ${a.name}${a.role ? ` (${a.role})` : ""}`),
+    ...(u.echoed || []).slice(0, 2).map(a => `Repeated: ${a.name}`),
+    ...(u.dropped || []).map(a => `Dropped: ${a.name}`)];
+  return `<button class="up ${u.date > r ? "unread" : ""}" data-home="${u.si}"><span class="d">${esc(u.date)}</span><b>${esc(u.story)}</b>
+    <p>${esc(u.headline || "")}</p>${items.length ? `<ul>${items.slice(0, 5).map(t => `<li>${esc(t)}</li>`).join("")}</ul>` : ""}</button>`;
+}
+function predCard(x, si) {
+  const fr = (x.evidence || []).filter(e => e.leans === "for").length, ag = (x.evidence || []).filter(e => e.leans === "against").length;
+  const today = Object.entries(x.travel || {}).slice(-1)[0];
+  return `<button class="pr" data-home="${si}"><div class="st">${esc(x.statement)}</div>
+    <div class="meta">${esc(STORIES[si].name)} · decides by ${esc(x.decide_by || "open")}${x.by && x.by.startsWith("draft") ? " · draft, yours to change" : ""}</div>
+    <div class="ladder">${RUNGS.map((n, k) => { const g = (x.reached || {})[k + 1]; return `<span class="${g ? "on" : ""}">${n}<i>${g ? esc(g.date) : "not yet"}</i></span>`; }).join("")}</div>
+    <div class="lean"><span>For <b>${fr}</b></span><span>Against <b>${ag}</b></span>${today ? `<span>Mentions today: <b>${today[1].reduce((a, b) => a + b, 0)}</b></span>` : ""}</div>
+    ${(x.evidence || []).length ? `<ul class="ev">${x.evidence.slice(0, 2).map(e => `<li>${esc(e.published)} · ${esc(e.channel)}: ${esc(e.note)}</li>`).join("")}</ul>`
+      : `<div class="meta">Watching for: ${esc((x.watch_for || []).join("; "))}</div>`}</button>`;
+}
+function openUpdates() {
+  const r = lastRead(), ups = allUpdates();
+  sheet(`<h3>Updates</h3>${ups.length ? ups.map(u => updateCard(u, r)).join("") : `<p class="note">No updates yet. Each story is checked every day.</p>`}`);
+  store.set("updatesRead", new Date().toISOString().slice(0, 10)); paintBell();
+}
+function paintBell() { const n = unread(); document.querySelectorAll(".bell").forEach(b => b.innerHTML = BELL + (n ? `<em>${n}</em>` : "")); }
 function renderHome(shared) {
   const total = STORIES.reduce((a, s) => a + newCount(s), 0);
+  const preds = []; STORIES.forEach((s, i) => (s.predictions || []).forEach(x => preds.push([x, i])));
+  const r = lastRead(), fresh = allUpdates().filter(u => u.date > r).slice(0, 3);
   $("#home").innerHTML = `<div class="home-in">
-    <h1>Story Shorts</h1>
+    <div class="home-top"><h1>Story Shorts</h1><button class="homebtn bell" data-act="updates" aria-label="Updates"></button></div>
     <p class="lede">Short clips from the people who matter, in story order. Swipe up for the next, sideways for another story, or just let it play.</p>
     ${shared ? `<button class="fy" data-home="shared"><b>Open the short you were sent</b><span>${esc(shared.name || shared.title)}</span></button><h2>Or pick</h2>` : ""}
     <button class="fy" data-home="foryou"><b>For you</b><span>A mix across your stories, newest and most-liked first${total ? ` · ${total} new` : ""}</span></button>
+    ${fresh.length ? `<h2>New since you last looked</h2>${fresh.map(u => updateCard(u, r)).join("")}` : ""}
+    ${preds.length ? `<h2>Predictions we are following</h2>${preds.map(([x, i]) => predCard(x, i)).join("")}` : ""}
     <h2>Stories</h2>
     <div class="cards">${STORIES.map((s, i) => { const n = newCount(s), f = s.pieces.find(p => !sig.seen[keyOf(p)]) || s.pieces[0];
       return `<button class="sc" data-home="${i}"><img src="${thumb(f.id)}" alt="" loading="lazy"><span><b>${esc(s.name)}</b>
         ${s.claim ? `<span class="cl">${esc(s.claim)}</span>` : ""}
-        <span class="ct">${s.pieces.length} shorts · ${n ? `<em>${n} new to you</em>` : "caught up"}</span></span></button>`; }).join("")}</div>
+        <span class="ct">${s.pieces.length} shorts · ${n ? `<em>${n} new to you</em>` : "caught up"}</span>
+        ${(s.predictions || []).length ? `<span class="pw">Following ${s.predictions.length} prediction${s.predictions.length > 1 ? "s" : ""}</span>` : ""}</span></button>`; }).join("")}</div>
   </div>`;
+  paintBell();
 }
 function showHome() {
   noteLeave(); if (player) { try { player.pauseVideo(); } catch (e) {} }
   closeSheet(); renderHome(); $("#home").classList.remove("hidden"); $("#home").scrollTop = 0;
 }
 async function leaveHome(choice) {
-  $("#home").classList.add("hidden");
+  closeSheet(); $("#home").classList.add("hidden");
   if (!started) { started = true; await loadYT(); ytReady = true; setTimeout(() => $("#hint").style.opacity = 0, 6000); }
   if (choice === "foryou") { S.mode = "foryou"; S.queue = buildForYou(); S.qi = 0; }
   else if (choice !== "shared") { S.mode = "story"; S.si = +choice; const f = STORIES[S.si].pieces.findIndex(x => !sig.seen[keyOf(x)]); S.pi = f < 0 ? 0 : f; }
@@ -341,6 +404,7 @@ document.addEventListener("click", async e => {
   if (a === "share" && p) return openShare(p);
   if (a === "copy" && p) { try { await navigator.clipboard.writeText(shareUrl(p)); toast("Link copied"); } catch (x) { toast(shareUrl(p)); } return closeSheet(); }
   if (a === "nextstory") return story(1);
+  if (a === "updates") return openUpdates();
   if (a === "pick") return openPicker();
 });
 $("#scrim").onclick = closeSheet;
