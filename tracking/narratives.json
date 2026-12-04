@@ -748,6 +748,59 @@
      "s&p"
     ]
    ]
+  },
+  {
+   "id": "us-payrolls",
+   "kind": "story",
+   "name": "The US jobs report",
+   "line": "Nonfarm payrolls, the unemployment rate, revisions, ADP/JOLTS/jobless claims, and what the Fed and markets make of them.",
+   "cat": "money",
+   "queries": [
+    "jobs report",
+    "nonfarm payrolls",
+    "unemployment rate US",
+    "jobless claims",
+    "ADP employment report",
+    "JOLTS job openings",
+    "labor market Fed"
+   ],
+   "match": [
+    [
+     "jobs",
+     "job",
+     "payroll",
+     "payrolls",
+     "nfp",
+     "nonfarm",
+     "unemployment",
+     "jobless",
+     "labor",
+     "labour",
+     "hiring",
+     "layoffs",
+     "adp",
+     "jolts"
+    ],
+    [
+     "report",
+     "data",
+     "market",
+     "fed",
+     "rate",
+     "claims",
+     "november",
+     "december",
+     "january",
+     "economy",
+     "numbers",
+     "bls",
+     "openings",
+     "falls",
+     "rises",
+     "miss",
+     "beat"
+    ]
+   ]
   }
  ]
 }
