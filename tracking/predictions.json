@@ -66,6 +66,40 @@
     "s&p",
     "outlook"
    ]
+  },
+  {
+   "id": "jensen-hearing-1",
+   "series": "jensen-hearing",
+   "made": "2026-12-01",
+   "by": "draft for Malik",
+   "statement": "Jensen Huang will be forced to resign from Nvidia due to security clearance revocation.",
+   "decide_by": "2027-06-01",
+   "watch_for": [
+    "Official notice of clearance revocation",
+    "Board pressure for a new CEO"
+   ],
+   "keywords": [
+    "resignation",
+    "revoked",
+    "clearance"
+   ]
+  },
+  {
+   "id": "jensen-hearing-2",
+   "series": "jensen-hearing",
+   "made": "2026-12-01",
+   "by": "draft for Malik",
+   "statement": "Nvidia board members will testify publicly about failure of CEO oversight.",
+   "decide_by": "2026-12-17",
+   "watch_for": [
+    "Senate Banking Committee hearing schedule",
+    "Board member subpoena compliance"
+   ],
+   "keywords": [
+    "board",
+    "testify",
+    "subpoena"
+   ]
   }
  ]
 }
