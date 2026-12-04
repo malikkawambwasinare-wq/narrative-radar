@@ -100,6 +100,67 @@
     "testify",
     "subpoena"
    ]
+  },
+  {
+   "series": "us-payrolls",
+   "made": "2026-12-04",
+   "by": "draft for Malik",
+   "id": "jobs-fed-dec",
+   "statement": "The Fed still raises rates on 9 December, despite November's payroll drop.",
+   "decide_by": "2026-12-09",
+   "watch_for": [
+    "hike odds after the report (93% before it)",
+    "Fed speakers on 'one noisy month'",
+    "wage growth and the unemployment rate (4.0%)"
+   ],
+   "keywords": [
+    "hike",
+    "rate decision",
+    "warsh",
+    "fed odds",
+    "rate hike"
+   ]
+  },
+  {
+   "series": "us-payrolls",
+   "made": "2026-12-04",
+   "by": "draft for Malik",
+   "id": "jobs-dec-miss",
+   "statement": "December payrolls (out about 8 January) come in below the economists' estimate again.",
+   "decide_by": "2027-01-08",
+   "watch_for": [
+    "weekly jobless claims rising",
+    "ADP and JOLTS in early January",
+    "revisions to November",
+    "layoff announcements (Challenger)"
+   ],
+   "keywords": [
+    "jobs report",
+    "payrolls",
+    "nonfarm",
+    "jobless claims",
+    "adp",
+    "jolts",
+    "layoffs"
+   ]
+  },
+  {
+   "series": "us-payrolls",
+   "made": "2026-12-04",
+   "by": "draft for Malik",
+   "id": "jobs-unemp-up",
+   "statement": "The unemployment rate in the December report is above November's 4.0%.",
+   "decide_by": "2027-01-08",
+   "watch_for": [
+    "continuing jobless claims",
+    "participation falling (which can hide a rise)",
+    "AI-linked layoffs"
+   ],
+   "keywords": [
+    "unemployment rate",
+    "jobless rate",
+    "unemployment"
+   ]
   }
  ]
 }
