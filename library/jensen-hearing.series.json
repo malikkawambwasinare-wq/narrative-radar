@@ -1,0 +1,422 @@
+{
+ "id": "jensen-hearing",
+ "cat": "money",
+ "region": "world",
+ "g": "g2",
+ "glow": "rgba(120,200,120,.4)",
+ "shelf": true,
+ "name": "Jensen Huang before Congress",
+ "stance": "Event",
+ "kind": "hearing",
+ "status": "Jensen Huang faced relentless, hostile questioning from both Republicans and Democrats, who held the upper hand and openly ridiculed his claims of ignorance. The hearings ended with Huang politically isolated, facing bipartisan backlash and threats of criminal perjury referrals. Concerns: 2 partly answered, 2 answered, 1 dodged. The hearings settled none of the underlying allegations and instead intensified legal and political pressure on Nvidia's executive leadership. Observers must now watch for formal criminal perjury referrals, federal investigations into shell distributors, and public House committee hearings in the next Congress.",
+ "claim": "What Congress raised with Nvidia's CEO: the closed-door House committee interviews (2 Dec 2026) and the public Senate Banking hearing (3 Dec): chips diverted to China via Megaspeed, Alice Huang, his power inside Nvidia, his security clearance. Whether he answered each concern, the tone, and where it leaves him and Nvidia.",
+ "born": 2026,
+ "watched": 19,
+ "eps": [
+  {
+   "n": "Episode 1",
+   "title": "The tone",
+   "why": "Jensen Huang faced relentless, hostile questioning from both Republicans and Democrats, who held the upper hand and openly ridiculed his claims of ignorance. The hearings ended with Huang politically isolated, facing bipartisan backlash and threats of criminal perjury referrals.",
+   "videos": [
+    {
+     "id": "wzUjLrmR59M",
+     "title": "Instant Reaction: Key Takeaways From Jensen Huang's Senate Testimony | Bloomberg Intelligence",
+     "channel": "Bloomberg Podcasts",
+     "length": "22:34",
+     "published": "2026-12-03",
+     "name": "Senators show bipartisan hostility toward Jensen Huang",
+     "role": "Ed Ludlow · Bloomberg Tech Anchor",
+     "why": "Tone: Hostile",
+     "start": 90,
+     "end": 246,
+     "sells": "",
+     "note": "",
+     "verdict": "Hostile"
+    },
+    {
+     "id": "HgZ2dXBJBZ8",
+     "title": "Jensen Huang is trying to avoid legal liability, GOP lawmaker argues",
+     "channel": "Fox Business",
+     "length": "8:12",
+     "published": "2026-12-04",
+     "name": "Moolenaar calls Huang deposition response alarming and evasive",
+     "role": "John Moolenaar · US Representative (R-MI) and Chair of the House Select Committee on the CCP",
+     "why": "Tone: Alarmed",
+     "start": 121,
+     "end": 226,
+     "sells": "",
+     "note": "",
+     "verdict": "Alarmed"
+    },
+    {
+     "id": "NPdouNhOWIM",
+     "title": "Nvidia's Jensen Huang insists he did nothing wrong in high-stakes Congress testimony",
+     "channel": "CNA",
+     "length": "5:29",
+     "published": "2026-12-02",
+     "name": "Lawmakers remain unconvinced by Huang testimony on security",
+     "role": "Nick Harper · Correspondent for CNN in Washington DC",
+     "why": "Tone: Skeptical",
+     "start": 107,
+     "end": 205,
+     "sells": "",
+     "note": "",
+     "verdict": "Skeptical"
+    }
+   ]
+  },
+  {
+   "n": "Concern 1",
+   "title": "Did Nvidia chips reach China through smuggling and shell companies like Megaspeed?",
+   "why": "Raised by Sen. Elizabeth Warren, U.S. Senator (D-MA). Partly answered: Huang conceded that computers containing Nvidia chips leak into China through global supply chains but denied knowing Megaspeed was diverting them.",
+   "videos": [
+    {
+     "id": "kp1bBTau6yg",
+     "title": "Senators grill Nvidia’s Jensen Huang over alleged chip diversion to China | Highlights",
+     "channel": "CNA",
+     "length": "15:37",
+     "published": "2026-12-04",
+     "name": "Warren presses Huang on chip smuggling and export law violations",
+     "role": "Elizabeth Warren · US Senator",
+     "why": "Raised by Sen. Elizabeth Warren, U.S. Senator (D-MA)",
+     "start": 352,
+     "end": 556,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "kp1bBTau6yg",
+     "title": "Senators grill Nvidia’s Jensen Huang over alleged chip diversion to China | Highlights",
+     "channel": "CNA",
+     "length": "15:37",
+     "published": "2026-12-04",
+     "name": "Huang acknowledges computers with Nvidia chips are smuggled",
+     "role": "Jensen Huang · CEO of Nvidia",
+     "why": "Huang conceded that computers containing Nvidia chips leak into China through global supply chains but denied knowing Megaspeed was diverting them.",
+     "start": 274,
+     "end": 354,
+     "sells": "",
+     "note": "",
+     "verdict": "Partly answered"
+    }
+   ]
+  },
+  {
+   "n": "Concern 2",
+   "title": "Did Huang mislead the public regarding his affair with Alice Huang?",
+   "why": "Raised by Sen. Jack Reed, U.S. Senator (D-RI). Answered: Huang admitted directly under oath that he withheld the sexual nature of the relationship from Nvidia's spokesperson.",
+   "videos": [
+    {
+     "id": "Fgq8u3SQxdY",
+     "title": "Senator lambasts Jensen Huang at Nvidia hearing: \"It seems you believe you are above the law\"",
+     "channel": "CBS News",
+     "length": "6:39",
+     "published": "2026-12-03",
+     "name": "Reed asks if public statement on Alice Huang affair was true",
+     "role": "Sen. Jack Reed · U.S. Senator (D-RI)",
+     "why": "Raised by Sen. Jack Reed, U.S. Senator (D-RI)",
+     "start": 0,
+     "end": 126,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "Fgq8u3SQxdY",
+     "title": "Senator lambasts Jensen Huang at Nvidia hearing: \"It seems you believe you are above the law\"",
+     "channel": "CBS News",
+     "length": "6:39",
+     "published": "2026-12-03",
+     "name": "Huang admits concealing sexual relationship from PR spokesperson",
+     "role": "Jensen Huang · CEO of Nvidia",
+     "why": "Huang admitted directly under oath that he withheld the sexual nature of the relationship from Nvidia's spokesperson.",
+     "start": 124,
+     "end": 140,
+     "sells": "",
+     "note": "",
+     "verdict": "Answered"
+    }
+   ]
+  },
+  {
+   "n": "Concern 3",
+   "title": "Was Alice Huang an intelligence asset posing a threat to national security?",
+   "why": "Raised by Sen. Jack Reed, U.S. Senator (D-RI). Partly answered: Huang testified he never received a defensive briefing from the government and stated his personal disbelief that she was an intelligence asset, leaving official allegations unaddressed.",
+   "videos": [
+    {
+     "id": "Fgq8u3SQxdY",
+     "title": "Senator lambasts Jensen Huang at Nvidia hearing: \"It seems you believe you are above the law\"",
+     "channel": "CBS News",
+     "length": "6:39",
+     "published": "2026-12-03",
+     "name": "Reed asks if Huang received briefings regarding Chinese spy allegations",
+     "role": "Sen. Jack Reed · U.S. Senator (D-RI)",
+     "why": "Raised by Sen. Jack Reed, U.S. Senator (D-RI)",
+     "start": 166,
+     "end": 190,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "Fgq8u3SQxdY",
+     "title": "Senator lambasts Jensen Huang at Nvidia hearing: \"It seems you believe you are above the law\"",
+     "channel": "CBS News",
+     "length": "6:39",
+     "published": "2026-12-03",
+     "name": "Huang denies presidential briefings and rejects spy label",
+     "role": "Jensen Huang · CEO of Nvidia",
+     "why": "Huang testified he never received a defensive briefing from the government and stated his personal disbelief that she was an intelligence asset, leaving official allegations unaddressed.",
+     "start": 188,
+     "end": 217,
+     "sells": "",
+     "note": "",
+     "verdict": "Partly answered"
+    }
+   ]
+  },
+  {
+   "n": "Concern 4",
+   "title": "Did federal export controls cause major inventory write-offs and harm Nvidia?",
+   "why": "Raised by Sen. Jack Reed, U.S. Senator (D-RI). Answered: Huang explained that an earlier write-off stemmed from the abrupt ban on H20 chips, whereas modern chips are fungible across global clients.",
+   "videos": [
+    {
+     "id": "Fgq8u3SQxdY",
+     "title": "Senator lambasts Jensen Huang at Nvidia hearing: \"It seems you believe you are above the law\"",
+     "channel": "CBS News",
+     "length": "6:39",
+     "published": "2026-12-03",
+     "name": "Reed questions Huang on export controls and inventory write-offs",
+     "role": "Sen. Jack Reed · U.S. Senator (D-RI)",
+     "why": "Raised by Sen. Jack Reed, U.S. Senator (D-RI)",
+     "start": 272,
+     "end": 322,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "Fgq8u3SQxdY",
+     "title": "Senator lambasts Jensen Huang at Nvidia hearing: \"It seems you believe you are above the law\"",
+     "channel": "CBS News",
+     "length": "6:39",
+     "published": "2026-12-03",
+     "name": "Huang explains chip fungibility prevents future inventory write-offs",
+     "role": "Jensen Huang · CEO of Nvidia",
+     "why": "Huang explained that an earlier write-off stemmed from the abrupt ban on H20 chips, whereas modern chips are fungible across global clients.",
+     "start": 320,
+     "end": 377,
+     "sells": "",
+     "note": "",
+     "verdict": "Answered"
+    }
+   ]
+  },
+  {
+   "n": "Concern 5",
+   "title": "Did Huang ignore glaring national security red flags surrounding Megaspeed's purchases?",
+   "why": "Raised by Sen. John Kennedy, U.S. Senator (R-LA). Dodged: Huang repeated that he never believed Megaspeed was diverting chips and promised internal investigations rather than explaining why multibillion-dollar sales went unscrutinized.",
+   "videos": [
+    {
+     "id": "01FZITwc-wE",
+     "title": "See Jensen Huang visibly shaken during hours-long Senate hearing",
+     "channel": "CNN",
+     "length": "10:13",
+     "published": "2026-12-04",
+     "name": "Kennedy presses Huang on red flags with Chinese businesswoman",
+     "role": "Sen. John Kennedy · U.S. Senator (R-LA)",
+     "why": "Raised by Sen. John Kennedy, U.S. Senator (R-LA)",
+     "start": 72,
+     "end": 131,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "hxwpHlck2pU",
+     "title": "Key moments from Nvidia CEO Jensen Huang's Senate testimony",
+     "channel": "Reuters",
+     "length": "3:03",
+     "published": "2026-12-03",
+     "name": "Huang denies knowing Megaspeed diverted chips and pledges cooperation",
+     "role": "Jensen Huang · CEO of Nvidia",
+     "why": "Huang repeated that he never believed Megaspeed was diverting chips and promised internal investigations rather than explaining why multibillion-dollar sales went unscrutinized.",
+     "start": 0,
+     "end": 31,
+     "sells": "",
+     "note": "",
+     "verdict": "Dodged"
+    }
+   ]
+  },
+  {
+   "n": "Where it ended",
+   "title": "Where it ended, and what to follow",
+   "why": "The hearings settled none of the underlying allegations and instead intensified legal and political pressure on Nvidia's executive leadership. Observers must now watch for formal criminal perjury referrals, federal investigations into shell distributors, and public House committee hearings in the next Congress. New angle: The story must now be followed as an acute legal and corporate governance crisis threatening Huang's position as CEO, rather than merely an export compliance dispute, due to bipartisan consensus questioning his honesty and calls for board accountability. Still open: Whether the Senate Banking Committee will issue a formal criminal referral of Huang to the Department of Justice, decided by Senate committee leadership.; Whether federal law enforcement files charges related to Megaspeed and Alice Huang, decided by the FBI and Department of Justice.; Whether the House of Representatives opens public televised hearings into Nvidia's board and executive conduct, decided by incoming House leadership.; Whether Jensen Huang's federal security clearance is formally revoked, decided by U.S. national security clearance authorities.; Whether Congress enacts legislation establishing strict end-user chip tracking requirements, decided by the House and Senate..",
+   "videos": [
+    {
+     "id": "01FZITwc-wE",
+     "title": "See Jensen Huang visibly shaken during hours-long Senate hearing",
+     "channel": "CNN",
+     "length": "10:13",
+     "published": "2026-12-04",
+     "name": "Warren weighs criminal referral while Trump shifts tone",
+     "role": "Erin Burnett · CNN Anchor",
+     "why": "",
+     "start": 0,
+     "end": 74,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "_WePxzq1kC8",
+     "title": "Jensen Huang will end up resigning from Nvidia twice: CNN panel reacts to hearing",
+     "channel": "CNN",
+     "length": "9:06",
+     "published": "2026-12-03",
+     "name": "Taylor predicts Huang will lose clearance and resign",
+     "role": "Miles Taylor · Former Chief of Staff, Department of Homeland Security",
+     "why": "",
+     "start": 301,
+     "end": 446,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "2ljrpyaVldE",
+     "title": "Sen. Elizabeth Warren: Jensen Huang won’t get away with acting like ‘Bambi’ in Senate hearing",
+     "channel": "CNBC Television",
+     "length": "17:34",
+     "published": "2026-12-03",
+     "name": "Warren details three pending bipartisan bills targeting chip exports",
+     "role": "Senator Elizabeth Warren · US Senator (D-MA), Banking Committee Ranking Member",
+     "why": "",
+     "start": 371,
+     "end": 441,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "HgZ2dXBJBZ8",
+     "title": "Jensen Huang is trying to avoid legal liability, GOP lawmaker argues",
+     "channel": "Fox Business",
+     "length": "8:12",
+     "published": "2026-12-04",
+     "name": "Moolenaar highlights ongoing federal investigation into Megaspeed shell company",
+     "role": "John Moolenaar · US Representative (R-MI) and Chair of the House Select Committee on the CCP",
+     "why": "",
+     "start": 413,
+     "end": 486,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "h_CoEcarOOw",
+     "title": "Nvidia's Jensen Huang Delivers Senate Hearing Opening Remarks (FULL)",
+     "channel": "Bloomberg Podcasts",
+     "length": "6:59",
+     "published": "2026-12-03",
+     "name": "Huang defends export compliance and denies sharing sensitive company information",
+     "role": "Jensen Huang · CEO of Nvidia",
+     "why": "Huang committed personal lapses in corporate transparency but acted in good faith regarding national security, as chip diversion occurs through complex global black markets rather than deliberate company violations.",
+     "start": 0,
+     "end": 419,
+     "sells": "",
+     "note": "",
+     "verdict": "Check yourself"
+    }
+   ]
+  }
+ ],
+ "terms": [],
+ "predictions": [
+  {
+   "id": "jensen-hearing-1",
+   "series": "jensen-hearing",
+   "made": "2026-12-01",
+   "by": "draft for Malik",
+   "statement": "Jensen Huang will be forced to resign from Nvidia due to security clearance revocation.",
+   "decide_by": "2027-06-01",
+   "watch_for": [
+    "Official notice of clearance revocation",
+    "Board pressure for a new CEO"
+   ],
+   "keywords": [
+    "resignation",
+    "revoked",
+    "clearance"
+   ],
+   "evidence": [],
+   "reached": {},
+   "travel": {},
+   "stage": 0
+  },
+  {
+   "id": "jensen-hearing-2",
+   "series": "jensen-hearing",
+   "made": "2026-12-01",
+   "by": "draft for Malik",
+   "statement": "Nvidia board members will testify publicly about failure of CEO oversight.",
+   "decide_by": "2026-12-17",
+   "watch_for": [
+    "Senate Banking Committee hearing schedule",
+    "Board member subpoena compliance"
+   ],
+   "keywords": [
+    "board",
+    "testify",
+    "subpoena"
+   ],
+   "evidence": [],
+   "reached": {},
+   "travel": {},
+   "stage": 0
+  }
+ ],
+ "concerns": [
+  {
+   "concern": "Did Nvidia chips reach China through smuggling and shell companies like Megaspeed?",
+   "raised_by": "Sen. Elizabeth Warren, U.S. Senator (D-MA)",
+   "verdict": "Partly answered",
+   "why": "Huang conceded that computers containing Nvidia chips leak into China through global supply chains but denied knowing Megaspeed was diverting them."
+  },
+  {
+   "concern": "Did Huang mislead the public regarding his affair with Alice Huang?",
+   "raised_by": "Sen. Jack Reed, U.S. Senator (D-RI)",
+   "verdict": "Answered",
+   "why": "Huang admitted directly under oath that he withheld the sexual nature of the relationship from Nvidia's spokesperson."
+  },
+  {
+   "concern": "Was Alice Huang an intelligence asset posing a threat to national security?",
+   "raised_by": "Sen. Jack Reed, U.S. Senator (D-RI)",
+   "verdict": "Partly answered",
+   "why": "Huang testified he never received a defensive briefing from the government and stated his personal disbelief that she was an intelligence asset, leaving official allegations unaddressed."
+  },
+  {
+   "concern": "Did federal export controls cause major inventory write-offs and harm Nvidia?",
+   "raised_by": "Sen. Jack Reed, U.S. Senator (D-RI)",
+   "verdict": "Answered",
+   "why": "Huang explained that an earlier write-off stemmed from the abrupt ban on H20 chips, whereas modern chips are fungible across global clients."
+  },
+  {
+   "concern": "Did Huang ignore glaring national security red flags surrounding Megaspeed's purchases?",
+   "raised_by": "Sen. John Kennedy, U.S. Senator (R-LA)",
+   "verdict": "Dodged",
+   "why": "Huang repeated that he never believed Megaspeed was diverting chips and promised internal investigations rather than explaining why multibillion-dollar sales went unscrutinized."
+  }
+ ],
+ "open_threads": [
+  "Whether the Senate Banking Committee will issue a formal criminal referral of Huang to the Department of Justice, decided by Senate committee leadership.",
+  "Whether federal law enforcement files charges related to Megaspeed and Alice Huang, decided by the FBI and Department of Justice.",
+  "Whether the House of Representatives opens public televised hearings into Nvidia's board and executive conduct, decided by incoming House leadership.",
+  "Whether Jensen Huang's federal security clearance is formally revoked, decided by U.S. national security clearance authorities.",
+  "Whether Congress enacts legislation establishing strict end-user chip tracking requirements, decided by the House and Senate."
+ ],
+ "angle": "The story must now be followed as an acute legal and corporate governance crisis threatening Huang's position as CEO, rather than merely an export compliance dispute, due to bipartisan consensus questioning his honesty and calls for board accountability.",
+ "counter": "Huang committed personal lapses in corporate transparency but acted in good faith regarding national security, as chip diversion occurs through complex global black markets rather than deliberate company violations.",
+ "debate": {
+  "statement": "Huang committed personal lapses in corporate transparency but acted in good faith regarding national security, as chip diversion occurs through complex global black markets rather than deliberate company violations.",
+  "camps": [
+   "The dominant story",
+   "The counter reading"
+  ]
+ },
+ "pieces": 18,
+ "updated": "2026-12-01"
+}
