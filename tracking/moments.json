@@ -1,6 +1,480 @@
 {
- "updated": "2026-12-03T13:40:37.780300+00:00",
+ "updated": "2026-12-04T14:06:04.756143+00:00",
  "moments": [
+  {
+   "id": "vklcXG84vro-0",
+   "video": "vklcXG84vro",
+   "channel": "CNA",
+   "title": "Jensen Huang to testify publicly for first time as Nvidia scrutiny deepens",
+   "published": "2026-12-03",
+   "start": 11,
+   "end": 37,
+   "speaker": "Loke Wei Sue",
+   "credential": "CNA anchor",
+   "practises": false,
+   "line": "American investigators have been probing the firm over possible breaches of export control regulations that could have illicitly funneled advanced AI chips to China.",
+   "gist": "US investigators are probing whether a Singapore-based Nvidia client breached export restrictions to funnel advanced AI chips into China.",
+   "kind": "fact",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "co-nvidia",
+     "fit": "yes"
+    },
+    {
+     "id": "nvidia-after-huang",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-04"
+  },
+  {
+   "id": "vklcXG84vro-1",
+   "video": "vklcXG84vro",
+   "channel": "CNA",
+   "title": "Jensen Huang to testify publicly for first time as Nvidia scrutiny deepens",
+   "published": "2026-12-03",
+   "start": 111,
+   "end": 144,
+   "speaker": "Kate Fisher",
+   "credential": "Correspondent, CNA",
+   "practises": false,
+   "line": "He said that he will say he did not see clearly enough until now, until recently, about Nvidia's place in geopolitics.",
+   "gist": "Jensen Huang's testimony conceded he previously failed to grasp Nvidia's geopolitical significance and the illicit tactics used to access restricted AI chips.",
+   "kind": "explanation",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "co-nvidia",
+     "fit": "yes"
+    },
+    {
+     "id": "nvidia-after-huang",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-04"
+  },
+  {
+   "id": "vklcXG84vro-2",
+   "video": "vklcXG84vro",
+   "channel": "CNA",
+   "title": "Jensen Huang to testify publicly for first time as Nvidia scrutiny deepens",
+   "published": "2026-12-03",
+   "start": 214,
+   "end": 244,
+   "speaker": "Kate Fisher",
+   "credential": "Correspondent, CNA",
+   "practises": false,
+   "line": "Lawmakers saying that he was able to answer questions about Nvidia's customers and compliance that Mr. Huang had repeatedly said that he didn't know anything about.",
+   "gist": "Nvidia's general counsel reportedly answered congressional questions regarding client compliance that Jensen Huang previously claimed to know nothing about.",
+   "kind": "fact",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "co-nvidia",
+     "fit": "yes"
+    },
+    {
+     "id": "nvidia-after-huang",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-04"
+  },
+  {
+   "id": "mzeSOSo3MJ8-0",
+   "video": "mzeSOSo3MJ8",
+   "channel": "DW News",
+   "title": "Nvidia CEO faces Congress over China spy claims | DW News",
+   "published": "2026-12-02",
+   "start": 90,
+   "end": 125,
+   "speaker": "Ro Khanna",
+   "credential": "US Representative (Democrat)",
+   "practises": false,
+   "line": "This is about our national security. Our most advanced chips, a Blackwell, may have ended up in the hands of the Chinese government.",
+   "gist": "Lawmakers are investigating whether Nvidia's Blackwell chips were diverted to Chinese government-funded data centers via intermediaries.",
+   "kind": "explanation",
+   "horizon": "today",
+   "tracks": [
+    {
+     "id": "co-nvidia",
+     "fit": "yes"
+    },
+    {
+     "id": "nvidia-after-huang",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-04"
+  },
+  {
+   "id": "mzeSOSo3MJ8-1",
+   "video": "mzeSOSo3MJ8",
+   "channel": "DW News",
+   "title": "Nvidia CEO faces Congress over China spy claims | DW News",
+   "published": "2026-12-02",
+   "start": 304,
+   "end": 327,
+   "speaker": "Peter Mattis",
+   "credential": "President, The Jamestown Foundation",
+   "practises": false,
+   "line": "The first is in the chip diversion, and ensuring that China had access to high-quality chips to deal with their compute constraints.",
+   "gist": "Chinese intelligence targets Nvidia hardware because domestic Chinese chips remain incapable of substituting for Nvidia's advanced processors.",
+   "kind": "explanation",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "co-nvidia",
+     "fit": "yes"
+    },
+    {
+     "id": "nvidia-after-huang",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-04"
+  },
+  {
+   "id": "mzeSOSo3MJ8-2",
+   "video": "mzeSOSo3MJ8",
+   "channel": "DW News",
+   "title": "Nvidia CEO faces Congress over China spy claims | DW News",
+   "published": "2026-12-02",
+   "start": 615,
+   "end": 657,
+   "speaker": "Marco Rubio",
+   "credential": "US Secretary of State",
+   "practises": false,
+   "line": "The company you referenced made clear to our folks and to our people in government that they'll fully cooperate with any investigation.",
+   "gist": "Secretary of State Marco Rubio confirms US investigations into diverted AI chips and says Nvidia is cooperating fully.",
+   "kind": "fact",
+   "horizon": "today",
+   "tracks": [
+    {
+     "id": "co-nvidia",
+     "fit": "yes"
+    },
+    {
+     "id": "nvidia-after-huang",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-04"
+  },
+  {
+   "id": "mzeSOSo3MJ8-3",
+   "video": "mzeSOSo3MJ8",
+   "channel": "DW News",
+   "title": "Nvidia CEO faces Congress over China spy claims | DW News",
+   "published": "2026-12-02",
+   "start": 768,
+   "end": 783,
+   "speaker": "Donald Trump",
+   "credential": "US President",
+   "practises": false,
+   "line": "He'll be questioned for a few days, and then I think, assuming everything's okay, we have to let him get back to business.",
+   "gist": "Donald Trump defends Jensen Huang's statement to Congress, saying he should return to leading Nvidia once cleared.",
+   "kind": "view",
+   "horizon": "today",
+   "tracks": [
+    {
+     "id": "co-nvidia",
+     "fit": "yes"
+    },
+    {
+     "id": "nvidia-after-huang",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-04"
+  },
+  {
+   "id": "mzeSOSo3MJ8-4",
+   "video": "mzeSOSo3MJ8",
+   "channel": "DW News",
+   "title": "Nvidia CEO faces Congress over China spy claims | DW News",
+   "published": "2026-12-02",
+   "start": 807,
+   "end": 860,
+   "speaker": "Peter Mattis",
+   "credential": "President, The Jamestown Foundation",
+   "practises": false,
+   "line": "It's easy to see why we would want to have Jensen Huang at work doing what he does, because he's clearly a brilliant leader.",
+   "gist": "Peter Mattis argues that keeping Jensen Huang in place is vital because Nvidia remains the cornerstone of the entire US AI ecosystem.",
+   "kind": "view",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "co-nvidia",
+     "fit": "yes"
+    },
+    {
+     "id": "nvidia-after-huang",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-04"
+  },
+  {
+   "id": "69YQ5D60nbQ-0",
+   "video": "69YQ5D60nbQ",
+   "channel": "NDTV World",
+   "title": "US News: Why Anthropic Delayed Release By 6 Weeks | NDTV World",
+   "published": "2026-12-01",
+   "start": 50,
+   "end": 84,
+   "speaker": "Reporter",
+   "credential": "NDTV World",
+   "practises": false,
+   "line": "Anthropic says its models found a theoretical way to crack lattice cryptography, the mathematical shield protecting sensitive internet data and future quantum-resistant systems.",
+   "gist": "Anthropic revealed that its AI models discovered a theoretical method to break lattice cryptography, leading the company to alert defenders before bad actors exploit it.",
+   "kind": "fact",
+   "horizon": "years",
+   "tracks": [
+    {
+     "id": "co-anthropic",
+     "fit": "yes"
+    },
+    {
+     "id": "ai-maths",
+     "fit": "yes"
+    },
+    {
+     "id": "ai-cyber",
+     "fit": "partly"
+    }
+   ],
+   "found": "2026-12-04"
+  },
+  {
+   "id": "69YQ5D60nbQ-1",
+   "video": "69YQ5D60nbQ",
+   "channel": "NDTV World",
+   "title": "US News: Why Anthropic Delayed Release By 6 Weeks | NDTV World",
+   "published": "2026-12-01",
+   "start": 83,
+   "end": 118,
+   "speaker": "Reporter",
+   "credential": "NDTV World",
+   "practises": false,
+   "line": "He calls it a proactive step to hold Anthropic to a higher standard of safety, rather than a reaction to an immediate threat.",
+   "gist": "Shortly after its record IPO, Anthropic delayed model launches proactively to establish stronger safety guardrails rather than in response to a breach.",
+   "kind": "fact",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "co-anthropic",
+     "fit": "yes"
+    },
+    {
+     "id": "anthropic-ipo",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-04"
+  },
+  {
+   "id": "dCJoYpJRCQE-0",
+   "video": "dCJoYpJRCQE",
+   "channel": "CBS News",
+   "title": "Anthropic delays next AI model for safety reasons",
+   "published": "2026-11-30",
+   "start": 114,
+   "end": 147,
+   "speaker": "Jo Ling Kent",
+   "credential": "CBS News Senior Business & Tech Correspondent",
+   "practises": false,
+   "line": "The stock crossed over $100 a share today after a very, very rough first week and a half.",
+   "gist": "Anthropic's stock climbed back above $100 per share eleven days after its IPO as investors welcomed its safety and regulatory proposals.",
+   "kind": "data",
+   "horizon": "today",
+   "tracks": [
+    {
+     "id": "co-anthropic",
+     "fit": "yes"
+    },
+    {
+     "id": "anthropic-ipo",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-04"
+  },
+  {
+   "id": "dCJoYpJRCQE-1",
+   "video": "dCJoYpJRCQE",
+   "channel": "CBS News",
+   "title": "Anthropic delays next AI model for safety reasons",
+   "published": "2026-11-30",
+   "start": 162,
+   "end": 203,
+   "speaker": "Jo Ling Kent",
+   "credential": "CBS News Senior Business & Tech Correspondent",
+   "practises": false,
+   "line": "These decisions have led them to accept costly delays, in his words, to both commercial release and internal deployment.",
+   "gist": "Anthropic has postponed pre-training and commercial releases for its next frontier models, taking on what its CEO termed costly delays to ensure safety.",
+   "kind": "fact",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "co-anthropic",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-04"
+  },
+  {
+   "id": "vEKskY7YPBE-0",
+   "video": "vEKskY7YPBE",
+   "channel": "Arirang News",
+   "title": "[ECON&BIZ] Why S. Korea's central bank raised its key interest rate and what lies ahead",
+   "published": "2026-11-26",
+   "start": 94,
+   "end": 111,
+   "speaker": "Lee Soo-jin",
+   "credential": "Economics Correspondent, Arirang News",
+   "practises": false,
+   "line": "Growth has been robust, with exports topping 1 trillion dollars for the first time ever between January 1st and November 19th this year, driven by strong demand for semiconductors.",
+   "gist": "South Korean exports surpassed $1 trillion for the first time in history, driven primarily by strong global demand for semiconductors.",
+   "kind": "data",
+   "horizon": "today",
+   "tracks": [
+    {
+     "id": "korea-ai-mania",
+     "fit": "partly"
+    },
+    {
+     "id": "idea-demand",
+     "fit": "partly"
+    }
+   ],
+   "found": "2026-12-04"
+  },
+  {
+   "id": "vEKskY7YPBE-1",
+   "video": "vEKskY7YPBE",
+   "channel": "Arirang News",
+   "title": "[ECON&BIZ] Why S. Korea's central bank raised its key interest rate and what lies ahead",
+   "published": "2026-11-26",
+   "start": 302,
+   "end": 326,
+   "speaker": "Yang Jun-sok",
+   "credential": "Professor of Economics, The Catholic University of Korea",
+   "practises": false,
+   "line": "And right now, it does look like, unless the semiconductor export boom fails, it does look like the rising interest rate will continue for quite some time.",
+   "gist": "South Korea will likely keep hiking interest rates unless its semiconductor export boom runs out of steam.",
+   "kind": "view",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "korea-ai-mania",
+     "fit": "partly"
+    },
+    {
+     "id": "idea-demand",
+     "fit": "partly"
+    }
+   ],
+   "found": "2026-12-04"
+  },
+  {
+   "id": "RW5B3LyCWZY-0",
+   "video": "RW5B3LyCWZY",
+   "channel": "Schwab Network",
+   "title": "The Big 3: NVDA, WMT, XOM",
+   "published": "2026-11-24",
+   "start": 104,
+   "end": 165,
+   "speaker": "Tim Biggam",
+   "credential": "Options Strategist",
+   "practises": true,
+   "line": "I think that low may hold here, they did at least get something they were asking for with Jensen coming back, but they still have a multitude of problems.",
+   "gist": "High implied volatility and Jensen Huang's return suggest Nvidia's recent lows around $125 may hold even if upside remains capped.",
+   "kind": "view",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "co-nvidia",
+     "fit": "yes"
+    },
+    {
+     "id": "nvidia-after-huang",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-04"
+  },
+  {
+   "id": "RW5B3LyCWZY-1",
+   "video": "RW5B3LyCWZY",
+   "channel": "Schwab Network",
+   "title": "The Big 3: NVDA, WMT, XOM",
+   "published": "2026-11-24",
+   "start": 187,
+   "end": 278,
+   "speaker": "Rick Ducat",
+   "credential": "Lead Market Technician, Schwab Network",
+   "practises": false,
+   "line": "Nvidia's chart has been difficult to say the least, even with the 31.5% relief rally that we saw yesterday.",
+   "gist": "Nvidia broke below its sharp downward channel but faces heavy resistance at its moving averages near $172 and the volume point of control at $186.",
+   "kind": "explanation",
+   "horizon": "today",
+   "tracks": [
+    {
+     "id": "co-nvidia",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-04"
+  },
+  {
+   "id": "RW5B3LyCWZY-2",
+   "video": "RW5B3LyCWZY",
+   "channel": "Schwab Network",
+   "title": "The Big 3: NVDA, WMT, XOM",
+   "published": "2026-11-24",
+   "start": 329,
+   "end": 412,
+   "speaker": "Tim Biggam",
+   "credential": "Options Strategist",
+   "practises": true,
+   "line": "We're looking at a stock that just crossed 50 times on a PE basis on a current level, pretty much the highest we have seen in a very long time.",
+   "gist": "Walmart is overextended at 50 times earnings as investors crowd into defensive value, creating an opportunity to buy cheap put protection.",
+   "kind": "view",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "co-walmart",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-04"
+  },
+  {
+   "id": "RW5B3LyCWZY-3",
+   "video": "RW5B3LyCWZY",
+   "channel": "Schwab Network",
+   "title": "The Big 3: NVDA, WMT, XOM",
+   "published": "2026-11-24",
+   "start": 427,
+   "end": 529,
+   "speaker": "Rick Ducat",
+   "credential": "Lead Market Technician, Schwab Network",
+   "practises": false,
+   "line": "One is a cup-and-handle type shape, so we had our old highs 135, that's our top red line.",
+   "gist": "Walmart's chart shows a bullish cup-and-handle pattern breaking out toward old highs of $135, supported by its 5-day moving average near $129.",
+   "kind": "explanation",
+   "horizon": "today",
+   "tracks": [
+    {
+     "id": "co-walmart",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-04"
+  },
   {
    "id": "nUeATVmgS7k-0",
    "video": "nUeATVmgS7k",
@@ -720,6 +1194,237 @@
     }
    ],
    "found": "2026-11-24"
+  },
+  {
+   "id": "Mh9S1HnBYZ4-0",
+   "video": "Mh9S1HnBYZ4",
+   "channel": "Schwab Network",
+   "title": "Thorne: Fed Rate Hike Talk “Irresponsible,” PANW Growth Too Slow",
+   "published": "2026-11-18",
+   "start": 104,
+   "end": 126,
+   "speaker": "Jim Thorne",
+   "credential": "Chief Market Strategist, Wellington-Altus",
+   "practises": true,
+   "line": "It is a disappointment that Waller and others are saying this, and it's also a disappointment because Warsh isn't taking a leadership role.",
+   "gist": "Jim Thorne criticises Fed Chair Kevin Warsh for failing to lead and allowing Fed officials to destabilise markets with rate hike talk.",
+   "kind": "view",
+   "horizon": "today",
+   "tracks": [
+    {
+     "id": "fed-tone",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-04"
+  },
+  {
+   "id": "Mh9S1HnBYZ4-1",
+   "video": "Mh9S1HnBYZ4",
+   "channel": "Schwab Network",
+   "title": "Thorne: Fed Rate Hike Talk “Irresponsible,” PANW Growth Too Slow",
+   "published": "2026-11-18",
+   "start": 255,
+   "end": 284,
+   "speaker": "Jim Thorne",
+   "credential": "Chief Market Strategist, Wellington-Altus",
+   "practises": true,
+   "line": "Look, you look at the H100 rental rates, which are old chips, they're going through the roof.",
+   "gist": "AI compute demand remains intense and will not be constrained by humans, as evidenced by surging rental rates for older H100 chips.",
+   "kind": "data",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "idea-demand",
+     "fit": "yes"
+    },
+    {
+     "id": "co-nvidia",
+     "fit": "partly"
+    }
+   ],
+   "found": "2026-12-04"
+  },
+  {
+   "id": "Mh9S1HnBYZ4-2",
+   "video": "Mh9S1HnBYZ4",
+   "channel": "Schwab Network",
+   "title": "Thorne: Fed Rate Hike Talk “Irresponsible,” PANW Growth Too Slow",
+   "published": "2026-11-18",
+   "start": 376,
+   "end": 410,
+   "speaker": "Jim Thorne",
+   "credential": "Chief Market Strategist, Wellington-Altus",
+   "practises": true,
+   "line": "Jensen leaving, I think you're getting capital discipline into Nvidia, and I think you're getting capital discipline into the AI buildout, which is great for the cycle.",
+   "gist": "Jensen Huang's exit from Nvidia and political shifts are enforcing capital discipline, extending the longevity of the AI cycle.",
+   "kind": "view",
+   "horizon": "years",
+   "tracks": [
+    {
+     "id": "nvidia-after-huang",
+     "fit": "yes"
+    },
+    {
+     "id": "co-nvidia",
+     "fit": "yes"
+    },
+    {
+     "id": "idea-demand",
+     "fit": "partly"
+    }
+   ],
+   "found": "2026-12-04"
+  },
+  {
+   "id": "Mh9S1HnBYZ4-3",
+   "video": "Mh9S1HnBYZ4",
+   "channel": "Schwab Network",
+   "title": "Thorne: Fed Rate Hike Talk “Irresponsible,” PANW Growth Too Slow",
+   "published": "2026-11-18",
+   "start": 416,
+   "end": 451,
+   "speaker": "Jim Thorne",
+   "credential": "Chief Market Strategist, Wellington-Altus",
+   "practises": true,
+   "line": "When you have Mr. Wonderful getting into data centres, you know it's frothy.",
+   "gist": "Speculation in neo-clouds and data centres is overheating, echoing previous debt-fuelled buildout booms like the energy supercycle.",
+   "kind": "view",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "ai-debt",
+     "fit": "partly"
+    }
+   ],
+   "found": "2026-12-04"
+  },
+  {
+   "id": "A3vQNI4vrkQ-0",
+   "video": "A3vQNI4vrkQ",
+   "channel": "LexRegPulse",
+   "title": "Fed Chair Kevin Warsh speaks as the rate debate intensifies | LexRegPulse Daily, Nov 16, 2026",
+   "published": "2026-11-16",
+   "start": 45,
+   "end": 66,
+   "speaker": "Alex",
+   "credential": "Host, LexRegPulse Daily",
+   "practises": false,
+   "line": "Fed Chair Kevin Warsh speaks today, opening a week that will test how far the central bank leans toward another rate increase.",
+   "gist": "Treasury yields eased ahead of remarks by Fed Chair Kevin Warsh as investors weigh prospects for an additional interest rate increase.",
+   "kind": "fact",
+   "horizon": "today",
+   "tracks": [
+    {
+     "id": "fed-tone",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-04"
+  },
+  {
+   "id": "A3vQNI4vrkQ-1",
+   "video": "A3vQNI4vrkQ",
+   "channel": "LexRegPulse",
+   "title": "Fed Chair Kevin Warsh speaks as the rate debate intensifies | LexRegPulse Daily, Nov 16, 2026",
+   "published": "2026-11-16",
+   "start": 98,
+   "end": 136,
+   "speaker": "Alex",
+   "credential": "Host, LexRegPulse Daily",
+   "practises": false,
+   "line": "Barr said the seven largest AI firms will likely carry over $800 billion in on-balance sheet debt by year-end.",
+   "gist": "The Fed flagged elevated risks around AI leverage, noting the top seven firms could reach $800 billion in direct debt alongside $3 trillion in off-balance sheet commitments.",
+   "kind": "data",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "ai-debt",
+     "fit": "yes"
+    },
+    {
+     "id": "fed-ai-crash",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-04"
+  },
+  {
+   "id": "A3vQNI4vrkQ-2",
+   "video": "A3vQNI4vrkQ",
+   "channel": "LexRegPulse",
+   "title": "Fed Chair Kevin Warsh speaks as the rate debate intensifies | LexRegPulse Daily, Nov 16, 2026",
+   "published": "2026-11-16",
+   "start": 163,
+   "end": 176,
+   "speaker": "Alex",
+   "credential": "Host, LexRegPulse Daily",
+   "practises": false,
+   "line": "Iran's Revolutionary Guard said two oil tankers struck mines in the Strait of Hormuz, and that one, a supertanker, sank.",
+   "gist": "Two tankers reportedly hit mines in the Strait of Hormuz and one sank, though crude futures showed minimal price reaction.",
+   "kind": "fact",
+   "horizon": "today",
+   "tracks": [
+    {
+     "id": "hormuz-oil",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-04"
+  },
+  {
+   "id": "A3vQNI4vrkQ-3",
+   "video": "A3vQNI4vrkQ",
+   "channel": "LexRegPulse",
+   "title": "Fed Chair Kevin Warsh speaks as the rate debate intensifies | LexRegPulse Daily, Nov 16, 2026",
+   "published": "2026-11-16",
+   "start": 205,
+   "end": 220,
+   "speaker": "Alex",
+   "credential": "Host, LexRegPulse Daily",
+   "practises": false,
+   "line": "The Financial Times said Jensen Huang has discussed returning to the role.",
+   "gist": "Nvidia is reporting earnings while searching for a new chief executive, with reports indicating Jensen Huang has discussed coming back.",
+   "kind": "fact",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "nvidia-after-huang",
+     "fit": "yes"
+    },
+    {
+     "id": "co-nvidia",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-04"
+  },
+  {
+   "id": "A3vQNI4vrkQ-4",
+   "video": "A3vQNI4vrkQ",
+   "channel": "LexRegPulse",
+   "title": "Fed Chair Kevin Warsh speaks as the rate debate intensifies | LexRegPulse Daily, Nov 16, 2026",
+   "published": "2026-11-16",
+   "start": 218,
+   "end": 237,
+   "speaker": "Alex",
+   "credential": "Host, LexRegPulse Daily",
+   "practises": false,
+   "line": "Anthropic is offering 825 million Class A shares at $70 to $78 each, Startup Fortune reported.",
+   "gist": "Anthropic could raise up to $64.35 billion in its public offering, with shares priced Wednesday ahead of Nasdaq trading Thursday.",
+   "kind": "data",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "anthropic-ipo",
+     "fit": "yes"
+    },
+    {
+     "id": "co-anthropic",
+     "fit": "partly"
+    }
+   ],
+   "found": "2026-12-04"
   },
   {
    "id": "lhWIfEy89uQ-0",
