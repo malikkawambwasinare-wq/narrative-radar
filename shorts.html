@@ -42,6 +42,9 @@
   .pill { font-size: 11px; font-weight: 600; padding: 3px 8px; border-radius: 99px; border: 1px solid var(--edge); color: var(--muted); }
   .pill.Hawkish { color: var(--hawk); border-color: var(--hawk); } .pill.Dovish { color: var(--dove); border-color: var(--dove); }
   .pill.new { color: var(--accent); border-color: var(--accent); }
+  .pill.Answered { color: #6fd08c; border-color: #6fd08c; } .pill.Dodged { color: var(--like); border-color: var(--like); }
+  .pill[class*="Partly"], .pill[class*="Left"] { color: #e8c35f; border-color: #e8c35f; }
+  .pill[class*="Check"] { color: var(--ink); border-color: var(--ink); }
   .rail { display: flex; flex-direction: column; gap: 14px; align-items: center; }
   .rail button { display: grid; justify-items: center; gap: 2px; font-size: 11px; color: var(--muted); min-width: 52px; }
   .rail svg { width: 30px; height: 30px; }
