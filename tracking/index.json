@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T13:32:54.116066+00:00",
+ "updated": "2026-12-04T19:46:14.145561+00:00",
  "narratives": [
   {
    "id": "co-walmart",
@@ -8,14 +8,14 @@
    "name": "Walmart",
    "line": "Its results, and what moves its profit and loss: prices, membership, advertising, tariffs, fuel and the shopper.",
    "cat": "money",
-   "count": 133,
-   "new_today": 14,
-   "latest": "2026-12-03",
+   "count": 143,
+   "new_today": 10,
+   "latest": "2026-12-04",
    "faces": [
-    "US Equity Analysis Lab",
-    "Business Blueprint ",
-    "The Delivery Dad",
-    "Deficit Files"
+    "Paydirt",
+    "Torn Tag",
+    "AI Stock Forecast",
+    "The Profit Ledger"
    ]
   },
   {
@@ -25,14 +25,14 @@
    "name": "Anthropic",
    "line": "The company behind Claude, after its IPO.",
    "cat": "money",
-   "count": 67,
+   "count": 73,
    "new_today": 6,
-   "latest": "2026-12-03",
+   "latest": "2026-12-04",
    "faces": [
-    "NDTV",
-    "Market Traders",
-    "Politics_Shmolitics",
-    "The PrimeTime"
+    "Sworn",
+    "Paul J Lipsky",
+    "AI Made Clear",
+    "NewsX World"
    ]
   },
   {
@@ -42,14 +42,14 @@
    "name": "Nvidia",
    "line": "The chipmaker at the centre of the AI trade.",
    "cat": "money",
-   "count": 105,
-   "new_today": 8,
-   "latest": "2026-12-03",
+   "count": 116,
+   "new_today": 11,
+   "latest": "2026-12-04",
    "faces": [
-    "TRADING  NEWS",
-    "NSE NEWS TODAY",
-    "Sketched Trillions",
-    "NDTV Profit"
+    "MacroMint",
+    "THE DAILY USA",
+    "SEBI Experts",
+    "Fox Business Clips"
    ]
   },
   {
@@ -76,14 +76,14 @@
    "name": "Dangote's refinery deal in Kenya",
    "line": "Who owns it, who pays, and what Lamu gets.",
    "cat": "money",
-   "count": 26,
-   "new_today": 3,
-   "latest": "2026-12-03",
+   "count": 27,
+   "new_today": 1,
+   "latest": "2026-12-04",
    "faces": [
+    "Suvankar Shyamal",
     "THE SHIFT REPORT",
     "NewsBoulevard",
-    "ELISAMO TV",
-    "SpiceFM"
+    "ELISAMO TV"
    ]
   },
   {
@@ -110,14 +110,14 @@
    "name": "The yen: what the people who move it are saying",
    "line": "The Bank of Japan, Japan's finance ministry, the US Treasury and the strategists who trade it, on dollar-yen.",
    "cat": "money",
-   "count": 30,
-   "new_today": 6,
-   "latest": "2026-12-03",
+   "count": 40,
+   "new_today": 10,
+   "latest": "2026-12-04",
    "faces": [
-    "Oricon News",
-    "Daedalus",
-    "Joe Blogs",
-    "One Minute Finance"
+    "Scott L Byrd — Roost Strategies",
+    "Frugal Forward",
+    " Investment Tomb",
+    "Muse's Web3 Notes"
    ]
   },
   {
@@ -127,14 +127,14 @@
    "name": "Reading the Fed chair's tone",
    "line": "Kevin Warsh at each Fed meeting: the firm moments, and how markets reacted before and after.",
    "cat": "money",
-   "count": 42,
-   "new_today": 1,
-   "latest": "2026-12-02",
+   "count": 50,
+   "new_today": 8,
+   "latest": "2026-12-04",
    "faces": [
-    "Paper Money Explainer",
-    "Milo’s Polatility",
-    "Golden Years Watch",
-    "The Nervous Dollar"
+    "Bucks Finance",
+    "METALSTORM",
+    "Verdict USA",
+    "The Fed Files"
    ]
   },
   {
@@ -144,14 +144,14 @@
    "name": "AI is doing new maths: what's real, who did it, what it changes",
    "line": "AI-assisted proofs (Riemann, Navier-Stokes, Erdős), the teams behind them, the mathematicians judging them, and what they change for encryption, software, chips and science.",
    "cat": "world",
-   "count": 157,
-   "new_today": 57,
-   "latest": "2026-12-03",
+   "count": 204,
+   "new_today": 47,
+   "latest": "2026-12-04",
    "faces": [
-    "China Topics Boy",
-    "HexaValuation",
-    "Everyday Science",
-    "Binary Verse AI"
+    "flai-lab",
+    "Fortune Laws",
+    "AI Open Field",
+    "LaGua AI· China Inside"
    ]
   },
   {
@@ -161,14 +161,14 @@
    "name": "Expanding consciousness: intelligence and strength as products",
    "line": "Musk's mission and the shift from selling people to selling intelligence (AI) and strength (humanoid robots).",
    "cat": "world",
-   "count": 32,
-   "new_today": 32,
-   "latest": "2026-12-03",
+   "count": 45,
+   "new_today": 13,
+   "latest": "2026-12-04",
    "faces": [
-    "NeuralNova",
-    "Brendan Ecker",
-    "Auto Aspect",
-    "Colossal America"
+    "Farzad",
+    "AI & CAR",
+    "YEAR2066",
+    "NeuralNova"
    ]
   },
   {
@@ -178,13 +178,13 @@
    "name": "The new world order: politics and economics",
    "line": "The shift to a multipolar world: leaders, realists, the dollar, BRICS and the Global South.",
    "cat": "world",
-   "count": 52,
-   "new_today": 52,
-   "latest": "2026-12-03",
+   "count": 59,
+   "new_today": 7,
+   "latest": "2026-12-04",
    "faces": [
-    "CRUX",
-    "Gold Silver Investing",
-    "Mohamed Elouardi",
+    "The Deeper Map hosted by Dasha Kalashnikoff",
+    "APT",
+    "Live with Khawar yousaf. TV USA",
     "Dollar Wars"
    ]
   },
@@ -195,14 +195,14 @@
    "name": "Has AI already armed the hackers?",
    "line": "The fear that AI would give anyone, or AI itself, the power to hack, and the evidence as it arrives.",
    "cat": "world",
-   "count": 227,
-   "new_today": 12,
-   "latest": "2026-12-03",
+   "count": 248,
+   "new_today": 21,
+   "latest": "2026-12-04",
    "faces": [
-    "The Morning Diff",
-    "Hacked By AI",
-    "ByteCrime",
-    "Canada Today"
+    "Cyber Tech News Today",
+    "Mainframe Files",
+    "AI&Other-Tech",
+    "The Mentor Talk Radio"
    ]
   },
   {
@@ -212,14 +212,14 @@
    "name": "Nvidia after Jensen Huang",
    "line": "His exit, the China story, and what it means for the AI trade.",
    "cat": "money",
-   "count": 243,
-   "new_today": 23,
-   "latest": "2026-12-03",
+   "count": 261,
+   "new_today": 18,
+   "latest": "2026-12-04",
    "faces": [
-    "Unfold Stories ",
-    "ARC INSIGHT",
-    "Drew Diligent",
-    "Adda247 English"
+    "moneycontrol",
+    "MS NOW",
+    "ThinkBook LM",
+    "Money Drama"
    ]
   },
   {
@@ -229,14 +229,14 @@
    "name": "Anthropic goes public",
    "line": "The IPO, the valuation, and whether AI listings mark the top.",
    "cat": "money",
-   "count": 76,
-   "new_today": 6,
-   "latest": "2026-12-03",
+   "count": 85,
+   "new_today": 9,
+   "latest": "2026-12-04",
    "faces": [
-    "Ross Mandell",
-    "AI_WORLDTOUR",
-    "Techie Guy 💻",
-    "FactBlink"
+    "Cartoon Capitalism",
+    "The Wealth Ledger",
+    "GottaGoFast",
+    "Finance Unfolded"
    ]
   },
   {
@@ -246,14 +246,14 @@
    "name": "The AI debt scare",
    "line": "Data centres built on borrowed money, and the circular deals.",
    "cat": "money",
-   "count": 174,
-   "new_today": 17,
-   "latest": "2026-12-03",
+   "count": 190,
+   "new_today": 16,
+   "latest": "2026-12-04",
    "faces": [
-    "The Money Autopsy",
-    "USA STOCK MARKET BRIEF",
-    "ClearCents Term",
-    "Dollar Decode"
+    "anmolonpoint",
+    "The Reprice",
+    "CapioVant",
+    "Smart Money"
    ]
   },
   {
@@ -297,14 +297,14 @@
    "name": "A US debt crisis?",
    "line": "Dated warnings about US debt, bonds and the dollar.",
    "cat": "money",
-   "count": 61,
-   "new_today": 8,
-   "latest": "2026-12-03",
+   "count": 67,
+   "new_today": 6,
+   "latest": "2026-12-04",
    "faces": [
-    "Wealth Signal",
-    "Turning Claw",
+    "Measured Grace Lime",
+    "Mr Money Stickman",
     " Smartly Spent ",
-    "Shift & State"
+    "Turning Claw"
    ]
   },
   {
@@ -314,14 +314,14 @@
    "name": "Oil and the Strait of Hormuz",
    "line": "Attacks on shipping and what they do to oil.",
    "cat": "world",
-   "count": 55,
-   "new_today": 3,
-   "latest": "2026-12-03",
+   "count": 61,
+   "new_today": 6,
+   "latest": "2026-12-04",
    "faces": [
-    "Geoff Clips",
-    "Commodity Today English",
-    "Firstpost",
-    "Daily Headlines"
+    "CBS News",
+    "Meridian Nine ",
+    "Frontline Verdict",
+    "MIRROR NOW"
    ]
   },
   {
@@ -331,14 +331,48 @@
    "name": "Bitcoin's broken cycle",
    "line": "It topped early. Is the four-year rhythm over?",
    "cat": "money",
-   "count": 37,
-   "new_today": 1,
-   "latest": "2026-12-03",
+   "count": 46,
+   "new_today": 9,
+   "latest": "2026-12-04",
    "faces": [
-    "THE BITCOIN FAMILY Didi Taihuttu",
-    "MacroAnarchist",
-    "CONRAD CRYPTO C",
-    "CoinMania"
+    "Bitcoin Lock and Key",
+    "I AM THE GOAT",
+    "The RR Ratio",
+    "Den of Whales"
+   ]
+  },
+  {
+   "id": "france-budget",
+   "kind": "story",
+   "region": "world",
+   "name": "France: the budget, the bond market and the euro",
+   "line": "France's budget fights, governments falling, the OAT-Bund spread, rating agencies, and what it does to the euro.",
+   "cat": "money",
+   "count": 38,
+   "new_today": 38,
+   "latest": "2026-12-04",
+   "faces": [
+    "EU Explainer",
+    "Wealth by Geography",
+    "Trillion tales",
+    "Hotel Hours"
+   ]
+  },
+  {
+   "id": "us-payrolls",
+   "kind": "story",
+   "region": "world",
+   "name": "The US jobs report",
+   "line": "Nonfarm payrolls, the unemployment rate, revisions, ADP/JOLTS/jobless claims, and what the Fed and markets make of them.",
+   "cat": "money",
+   "count": 56,
+   "new_today": 56,
+   "latest": "2026-12-04",
+   "faces": [
+    "Paradise Trading Tips",
+    "Bloomberg Podcasts",
+    "CNBC Television",
+    "Dave Neal"
    ]
   }
  ],
@@ -347,66 +381,69 @@
    "id": "theme-nature",
    "name": "Nature",
    "thumbs": [
-    "zYt8rKhqVOs",
-    "0kC5ObKxgYg",
-    "4C5QSohchzQ",
-    "fF75furaZho",
-    "4_pWKJ8unrY",
-    "491rRxYTxPc",
-    "QL42mgWLePo",
-    "fg6DA-3M-gE",
-    "ijaUEOEyT2Y",
-    "BSDSCtsuY7w",
-    "_mq6LX0BdBw",
-    "_4d8KOYKklY",
-    "Vxksn0_gyvA",
-    "eN2JCIIBgbQ",
-    "a00SzB9T0eI",
-    "k9BuPyhGeGM",
-    "jCeGbslrc-c",
-    "SD3dva-2Ta4",
-    "pFDiIq_7Nw8",
-    "Y5sibtyMl0w",
-    "NHNVHmKEOaw",
-    "B_0QiDap8lo",
-    "SG7cYSgd81A",
-    "BAQDFm_UPm0"
+    "m0XDm4qH8HU",
+    "mlLIOsdC9oo",
+    "I9dVS3ArI_M",
+    "xMBgoNUNubw",
+    "PjZ5bDVJXhE",
+    "fuypi931RTM",
+    "TB4_G71C_bw",
+    "kcgU5eG-UDw",
+    "CLGiQ1Wv4fQ",
+    "_A6Lu07lRqI",
+    "voJBLmg7Yco",
+    "kepPiSwoOxo",
+    "X7lA6CYM1S8",
+    "b8DW0gNqnoQ",
+    "cPId25v1Ywo",
+    "mcub-9yItIc",
+    "Msb4XL94FGA",
+    "jnGquPhAN9o",
+    "g6dr85fCZ7k",
+    "d8HfPymbTes",
+    "VZvJZlL2VxQ",
+    "FvzRNYdVyyY",
+    "G9-sL6aY0v8",
+    "cRd3dAIJnws"
    ]
   },
   {
    "id": "theme-ai",
    "name": "AI",
    "thumbs": [
+    "U0XLmrQP9a0",
+    "lDl08ZXCurI",
+    "Y6U7j-6QIlU",
+    "TkNQgwah7HA",
+    "HG7zJDbfeo0",
+    "aTrEGcCtn68",
+    "wtyKOkwb9VY",
+    "gnkZTrpHfjk",
+    "PXUbMeYpaTk",
+    "Lx3eVcHhyPw",
+    "nBAhBY_rmHU",
+    "bFACpne-yY0",
+    "Q06nn3brhT8",
+    "jWxen5caQlw",
+    "OPSiXKqsfk4",
+    "TpDa9tuhTpk",
+    "p1Oe9PozTpM",
+    "pNzcjLJu9JU",
+    "WfKPTaH9hRY",
+    "mEFVz8A2iko",
+    "kK7sqtogjKA",
     "gKGfQlLL_Jg",
     "WtEiearkPic",
-    "2RXfle_OciA",
-    "ZhvgvpwOJSo",
-    "PHek2tjWsGY",
-    "c20U6hXM0H4",
-    "bjJBxslgpd4",
-    "8D-ZxICdnlQ",
-    "eMnXGglPUOU",
-    "CT0wgd8UZ2Q",
-    "P2bQKM_7Fe8",
-    "_dvOUqDkqJY",
-    "wbBQCm7aF3k",
-    "e4QuIvJWeq0",
-    "gpnMZDnmJgw",
-    "BvwZbNDPxjQ",
-    "zIGQAoFgLf0",
-    "4Mhorb8uKsM",
-    "D_mf6A0vyBc",
-    "3iEboKUh2FE",
-    "40bT2rn6vi0",
-    "fd-wD398nE4",
-    "qDBTP5VFO9o",
-    "VtFBmONp4uQ"
+    "2RXfle_OciA"
    ]
   },
   {
    "id": "theme-geopolitics",
    "name": "Geopolitics",
    "thumbs": [
+    "DIQGK3ZfjBI",
+    "jx05UWqpgBI",
+    "6qXtSKn4HAQ",
     "_HBe0E1cDCU",
     "XM1ml3XGtNA",
     "W5ACHVsjKec",
@@ -427,46 +464,45 @@
     "jK53zFQ0uKs",
     "3OuMbzXlivo",
     "d9DbY9QN3J8",
-    "po8aaUWeMpQ",
-    "jGznBZjUamg",
-    "ZD8hMgm3i5k",
-    "Ju55gIuM7LM"
+    "po8aaUWeMpQ"
    ]
   },
   {
    "id": "theme-us-politics",
    "name": "US politics",
    "thumbs": [
-    "NW8gVFkNShc",
-    "Pf-49NMBNIg",
-    "HNtq0jqyPO8",
-    "PCDECpUcZ1g",
-    "KDMz8KVio40",
-    "hz0VXgKR4TA",
-    "55Oc_xsg1kQ",
-    "1H6-64NpaIk",
-    "sRQJ4K1XbwU",
-    "xK3VXxS8vPg",
-    "a9VyO9gvcZA",
-    "zY1eAuR2gjE",
-    "0oZ42SxMXPE",
-    "Lm4KN2aUZdM",
-    "fX8dPmsB34I",
-    "cHkVk4y0kR8",
-    "tOZebQ2APlU",
-    "f1RpJaboJEY",
-    "peV01JHQhJM",
-    "m7NrzARgntU",
-    "Ks1S540hviM",
-    "6H1Ue1CdA0A",
-    "vXd67-hiVa8",
-    "eNrlVNn3peY"
+    "0gODF6LIdAU",
+    "sEM9X6k32_s",
+    "W68MRB0ZUnY",
+    "rbHgPN6mlRM",
+    "4EQoyunEOPI",
+    "X1ksSfJc91w",
+    "NZkWQp4qcgw",
+    "UG8kN6cEl-I",
+    "TG5xKPFkZ6I",
+    "mU6NW-CL1Fw",
+    "6tzqUunpSt4",
+    "keFJYh8ZyeM",
+    "7Va9VEbMMLE",
+    "bPvjPbIg9J4",
+    "n_-M6-SBx8M",
+    "Jk3aZFpFBxk",
+    "5ifFWT2ZdUg",
+    "Rs3xzvMmps0",
+    "kg0QA4INngE",
+    "Q1Ur4jWcq3w",
+    "01FZITwc-wE",
+    "RhsyUS2Futc",
+    "iVjWs7VfhVY",
+    "rQ78HftrGy0"
    ]
   },
   {
    "id": "theme-uk-politics",
    "name": "UK politics",
    "thumbs": [
+    "B41sAQwfN3c",
+    "7ej5Q-wqknE",
     "GPpfZqCmo-4",
     "u1bjK1DtiHM",
     "p9yTrxvFmSw",
@@ -488,9 +524,7 @@
     "kSsEdHmNDoY",
     "oESFNwIocAs",
     "PvhjTcq0nJ0",
-    "0MZWJ_OyoXE",
-    "sZTtHVkIwzo",
-    "g11kXbSU-mI"
+    "0MZWJ_OyoXE"
    ]
   }
  ]
