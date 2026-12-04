@@ -97,6 +97,11 @@
   .ladder span.on { color: var(--ink); border-color: var(--accent); } .ladder span i { display: block; font-style: normal; color: var(--muted); }
   .lean { display: flex; gap: 10px; font-size: 12px; margin-top: 8px; color: var(--muted); } .lean b { color: var(--ink); }
   .ev { margin: 8px 0 0; padding: 0; list-style: none; font-size: 12px; color: var(--muted); } .ev li { margin: 4px 0; }
+  .call { display: flex; gap: 6px; align-items: center; margin-top: 10px; font-size: 12px; color: var(--muted); }
+  .call span[data-call] { padding: 5px 12px; border-radius: 99px; border: 1px solid var(--edge); color: var(--ink); font-weight: 600; }
+  .call span[data-call].on { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+  .call .res { margin-left: auto; font-weight: 700; } .call .res.hit { color: #6fd08c; } .call .res.miss { color: var(--like); }
+  .record { font-size: 13px; color: var(--muted); margin: -4px 0 10px; } .record b { color: var(--ink); }
   .sc .pw { display: block; font-size: 12px; color: var(--hawk); margin-top: 6px; }
   .homebtn { flex: none; width: 34px; height: 34px; display: grid; place-items: center; border-radius: 99px; background: var(--panel); }
   .homebtn svg { width: 18px; height: 18px; }
@@ -299,7 +304,19 @@ function updateCard(u, r) {
   return `<button class="up ${u.date > r ? "unread" : ""}" data-home="${u.si}"><span class="d">${esc(u.date)}</span><b>${esc(u.story)}</b>
     <p>${esc(u.headline || "")}</p>${items.length ? `<ul>${items.slice(0, 5).map(t => `<li>${esc(t)}</li>`).join("")}</ul>` : ""}</button>`;
 }
+// Your calls (Malik, 2026-12-04): "have a prediction in your mind... start thinking analytically".
+// Commit yes/no before the news decides it; kept on this device and scored when the outcome is set.
+const calls = () => store.get("calls", {});
+function record() {
+  const c = calls(); let hit = 0, n = 0;
+  STORIES.forEach(s => (s.predictions || []).forEach(x => { if (x.outcome && c[x.id]) { n++; if (c[x.id] === x.outcome) hit++; } }));
+  return { hit, n, open: Object.keys(c).length - n };
+}
 function predCard(x, si) {
+  const mine = calls()[x.id], out = x.outcome;
+  const callRow = `<div class="call">My call: <span data-call="${esc(x.id)}" data-v="yes" class="${mine === "yes" ? "on" : ""}">Yes</span>
+    <span data-call="${esc(x.id)}" data-v="no" class="${mine === "no" ? "on" : ""}">No</span>
+    ${out ? `<span class="res ${mine ? (mine === out ? "hit" : "miss") : ""}">${out === "yes" ? "Happened" : "Didn't happen"}${mine ? (mine === out ? " · you called it" : " · you missed") : ""}</span>` : ""}</div>`;
   const fr = (x.evidence || []).filter(e => e.leans === "for").length, ag = (x.evidence || []).filter(e => e.leans === "against").length;
   const today = Object.entries(x.travel || {}).slice(-1)[0];
   return `<button class="pr" data-home="${si}"><div class="st">${esc(x.statement)}</div>
@@ -307,7 +324,7 @@ function predCard(x, si) {
     <div class="ladder">${RUNGS.map((n, k) => { const g = (x.reached || {})[k + 1]; return `<span class="${g ? "on" : ""}">${n}<i>${g ? esc(g.date) : "not yet"}</i></span>`; }).join("")}</div>
     <div class="lean"><span>For <b>${fr}</b></span><span>Against <b>${ag}</b></span>${today ? `<span>Mentions today: <b>${today[1].reduce((a, b) => a + b, 0)}</b></span>` : ""}</div>
     ${(x.evidence || []).length ? `<ul class="ev">${x.evidence.slice(0, 2).map(e => `<li>${esc(e.published)} · ${esc(e.channel)}: ${esc(e.note)}</li>`).join("")}</ul>`
-      : `<div class="meta">Watching for: ${esc((x.watch_for || []).join("; "))}</div>`}</button>`;
+      : `<div class="meta">Watching for: ${esc((x.watch_for || []).join("; "))}</div>`}${callRow}</button>`;
 }
 function openUpdates() {
   const r = lastRead(), ups = allUpdates();
@@ -325,7 +342,7 @@ function renderHome(shared) {
     ${shared ? `<button class="fy" data-home="shared"><b>Open the short you were sent</b><span>${esc(shared.name || shared.title)}</span></button><h2>Or pick</h2>` : ""}
     <button class="fy" data-home="foryou"><b>For you</b><span>A mix across your stories, newest and most-liked first${total ? ` · ${total} new` : ""}</span></button>
     ${fresh.length ? `<h2>New since you last looked</h2>${fresh.map(u => updateCard(u, r)).join("")}` : ""}
-    ${preds.length ? `<h2>Predictions we are following</h2>${preds.map(([x, i]) => predCard(x, i)).join("")}` : ""}
+    ${preds.length ? `<h2>Predictions we are following</h2>${(() => { const rc = record(); return rc.n || rc.open ? `<p class="record">Your calls: <b>${rc.hit} of ${rc.n}</b> right so far · ${rc.open} still open</p>` : `<p class="record">Make your call on each one before the news decides it.</p>`; })()}${preds.map(([x, i]) => predCard(x, i)).join("")}` : ""}
     <h2>Stories</h2>
     <div class="cards">${STORIES.map((s, i) => { const n = newCount(s), f = s.pieces.find(p => !sig.seen[keyOf(p)]) || s.pieces[0];
       return `<button class="sc" data-home="${i}"><img src="${thumb(f.id)}" alt="" loading="lazy"><span><b>${esc(s.name)}</b>
@@ -395,6 +412,8 @@ document.addEventListener("keydown", e => {
 document.addEventListener("click", async e => {
   const b = e.target.closest("button, [data-act]"); if (!b) return;
   const p = S.cur;
+  const cv = e.target.closest("[data-call]");
+  if (cv) { const c = calls(); c[cv.dataset.call] = c[cv.dataset.call] === cv.dataset.v ? undefined : cv.dataset.v; store.set("calls", c); toast(c[cv.dataset.call] ? `Your call: ${cv.dataset.v}` : "Call cleared"); return renderHome(); }
   if (b.dataset.home) return leaveHome(b.dataset.home);
   if (b.id === "homeBtn") return showHome();
   if (b.dataset.mode) { S.mode = b.dataset.mode; setModeButtons(); if (S.mode === "foryou") { S.queue = buildForYou(); S.qi = 0; } return render(1); }
