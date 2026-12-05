@@ -1,6 +1,633 @@
 {
- "updated": "2026-12-04T14:06:04.756143+00:00",
+ "updated": "2026-12-05T19:02:41.806885+00:00",
  "moments": [
+  {
+   "id": "ZPEatG3LNOA-0",
+   "video": "ZPEatG3LNOA",
+   "channel": "Fox Business Clips",
+   "title": "Nvidia stock got stronger throughout the Jensen Huang hearing: Michael Lee",
+   "published": "2026-12-04",
+   "start": 50,
+   "end": 66,
+   "speaker": "Michael Lee",
+   "credential": "founder, Michael Lee Strategy",
+   "practises": true,
+   "line": "What you saw yesterday was a war on open-source models with Jensen Huang as the football in the middle of it.",
+   "gist": "Lawmakers attacked Nvidia's Jensen Huang because committee members backed closed AI models funded by Anthropic.",
+   "kind": "view",
+   "horizon": "today",
+   "tracks": [
+    {
+     "id": "co-nvidia",
+     "fit": "yes"
+    },
+    {
+     "id": "co-anthropic",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-05"
+  },
+  {
+   "id": "ZPEatG3LNOA-1",
+   "video": "ZPEatG3LNOA",
+   "channel": "Fox Business Clips",
+   "title": "Nvidia stock got stronger throughout the Jensen Huang hearing: Michael Lee",
+   "published": "2026-12-04",
+   "start": 169,
+   "end": 199,
+   "speaker": "Michael Lee",
+   "credential": "founder, Michael Lee Strategy",
+   "practises": true,
+   "line": "Their A-series and H-series from Nvidia, those GPUs, are currently being renewed at 30 to 50% higher rates than their last leases.",
+   "gist": "Lease renewals for Nvidia compute at CoreWeave are surging 30% to 50%, signaling enduring underlying AI demand.",
+   "kind": "data",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "idea-demand",
+     "fit": "yes"
+    },
+    {
+     "id": "co-nvidia",
+     "fit": "yes"
+    },
+    {
+     "id": "ai-debt",
+     "fit": "partly"
+    }
+   ],
+   "found": "2026-12-05"
+  },
+  {
+   "id": "ZPEatG3LNOA-2",
+   "video": "ZPEatG3LNOA",
+   "channel": "Fox Business Clips",
+   "title": "Nvidia stock got stronger throughout the Jensen Huang hearing: Michael Lee",
+   "published": "2026-12-04",
+   "start": 211,
+   "end": 236,
+   "speaker": "Michael Lee",
+   "credential": "founder, Michael Lee Strategy",
+   "practises": true,
+   "line": "Anthropic is definitely taking share, being more successful in the interim, but, you know, a new model from OpenAI could turn that whole thing on its head.",
+   "gist": "Anthropic is gaining market share with rapid revenue growth, though a breakthrough OpenAI model could disrupt its momentum.",
+   "kind": "view",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "co-anthropic",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-05"
+  },
+  {
+   "id": "ZPEatG3LNOA-3",
+   "video": "ZPEatG3LNOA",
+   "channel": "Fox Business Clips",
+   "title": "Nvidia stock got stronger throughout the Jensen Huang hearing: Michael Lee",
+   "published": "2026-12-04",
+   "start": 275,
+   "end": 307,
+   "speaker": "Michael Lee",
+   "credential": "founder, Michael Lee Strategy",
+   "practises": true,
+   "line": "The view of selling into China is that as long as they have proportionally less than the US, they have no chance of catching us.",
+   "gist": "Blocking Nvidia chip sales in China could push Chinese developers onto Huawei's competing ecosystem instead.",
+   "kind": "explanation",
+   "horizon": "years",
+   "tracks": [
+    {
+     "id": "co-nvidia",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-05"
+  },
+  {
+   "id": "ZPEatG3LNOA-4",
+   "video": "ZPEatG3LNOA",
+   "channel": "Fox Business Clips",
+   "title": "Nvidia stock got stronger throughout the Jensen Huang hearing: Michael Lee",
+   "published": "2026-12-04",
+   "start": 320,
+   "end": 362,
+   "speaker": "Michael Lee",
+   "credential": "founder, Michael Lee Strategy",
+   "practises": true,
+   "line": "I think you kind of want an ugly jobs number today if you're a stock bull.",
+   "gist": "A weak employment report would relieve rate pressure from the Federal Reserve and create a tailwind for equities.",
+   "kind": "view",
+   "horizon": "today",
+   "tracks": [
+    {
+     "id": "us-payrolls",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-05"
+  },
+  {
+   "id": "ZQU21vIVRms-2",
+   "video": "ZQU21vIVRms",
+   "channel": "The Fed Files",
+   "title": "US Lost 6,000 Jobs: Will the Fed Still Hike Rates?",
+   "published": "2026-12-04",
+   "start": 239,
+   "end": 262,
+   "speaker": "Kevin Warsh",
+   "credential": "Chair, Federal Reserve",
+   "practises": true,
+   "line": "The jobless rate is lower than a year ago, and payroll growth is noticeably above last year's pace.",
+   "gist": "Fed Chair Kevin Warsh assessed the labor market as strong, pointing to historically low unemployment claims.",
+   "kind": "view",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "fed-tone",
+     "fit": "yes"
+    },
+    {
+     "id": "us-payrolls",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-05"
+  },
+  {
+   "id": "ZQU21vIVRms-3",
+   "video": "ZQU21vIVRms",
+   "channel": "The Fed Files",
+   "title": "US Lost 6,000 Jobs: Will the Fed Still Hike Rates?",
+   "published": "2026-12-04",
+   "start": 481,
+   "end": 510,
+   "speaker": "Kevin Warsh",
+   "credential": "Chair, Federal Reserve",
+   "practises": true,
+   "line": "The goal, in my view, and you've heard me say this before, isn't to throw sand in the gears of the economy and throw people out of work.",
+   "gist": "Kevin Warsh stated that the Fed aims to tighten financial conditions without deliberately creating unemployment.",
+   "kind": "explanation",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "fed-tone",
+     "fit": "yes"
+    },
+    {
+     "id": "us-payrolls",
+     "fit": "partly"
+    }
+   ],
+   "found": "2026-12-05"
+  },
+  {
+   "id": "ZQU21vIVRms-4",
+   "video": "ZQU21vIVRms",
+   "channel": "The Fed Files",
+   "title": "US Lost 6,000 Jobs: Will the Fed Still Hike Rates?",
+   "published": "2026-12-04",
+   "start": 573,
+   "end": 592,
+   "speaker": "Kevin Warsh",
+   "credential": "Chair, Federal Reserve",
+   "practises": true,
+   "line": "I also don't believe in prejudging meetings. A lot of things can happen.",
+   "gist": "Kevin Warsh stressed that he will not forecast or prejudge interest rate decisions ahead of FOMC meetings.",
+   "kind": "view",
+   "horizon": "today",
+   "tracks": [
+    {
+     "id": "fed-tone",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-05"
+  },
+  {
+   "id": "RPHiGyIedfI-0",
+   "video": "RPHiGyIedfI",
+   "channel": "CNBC Television",
+   "title": "Market Open: Stocks Mixed, U.S. Loses Jobs in November, Nvidia Shares Lower",
+   "published": "2026-12-04",
+   "start": 53,
+   "end": 77,
+   "speaker": "Steve Liesman",
+   "credential": "Senior Economics Reporter, CNBC",
+   "practises": false,
+   "line": "Minus 6,000 versus a consensus of 90? October revised down to 144,000 from 165... September... 3,000 versus the previous of 60,000. So massive downward revisions here.",
+   "gist": "U.S. nonfarm payrolls contracted by 6,000 in November alongside massive downward revisions to the previous two months.",
+   "kind": "data",
+   "horizon": "today",
+   "tracks": [
+    {
+     "id": "us-payrolls",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-05"
+  },
+  {
+   "id": "RPHiGyIedfI-1",
+   "video": "RPHiGyIedfI",
+   "channel": "CNBC Television",
+   "title": "Market Open: Stocks Mixed, U.S. Loses Jobs in November, Nvidia Shares Lower",
+   "published": "2026-12-04",
+   "start": 83,
+   "end": 110,
+   "speaker": "Ian Shepherdson",
+   "credential": "Chairman, Pantheon Macroeconomics",
+   "practises": true,
+   "line": "I had a 150 forecast for today, so I'm out by 144,000, which is kind of tragic. But, you know, just take a deep breath; one month doesn't prove anything.",
+   "gist": "Forecasters were caught off-guard by the sudden jobs contraction, though one month alone does not confirm a trend.",
+   "kind": "view",
+   "horizon": "today",
+   "tracks": [
+    {
+     "id": "us-payrolls",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-05"
+  },
+  {
+   "id": "RPHiGyIedfI-2",
+   "video": "RPHiGyIedfI",
+   "channel": "CNBC Television",
+   "title": "Market Open: Stocks Mixed, U.S. Loses Jobs in November, Nvidia Shares Lower",
+   "published": "2026-12-04",
+   "start": 126,
+   "end": 142,
+   "speaker": "Sarah Malik",
+   "credential": "Nuveen",
+   "practises": true,
+   "line": "If this type of weakness was to continue, then we have to wonder how many rate hikes would we get in 2027?",
+   "gist": "Persistent labour market weakness could curb interest rate hikes, providing relief to tech and broader equities.",
+   "kind": "view",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "us-payrolls",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-05"
+  },
+  {
+   "id": "RPHiGyIedfI-3",
+   "video": "RPHiGyIedfI",
+   "channel": "CNBC Television",
+   "title": "Market Open: Stocks Mixed, U.S. Loses Jobs in November, Nvidia Shares Lower",
+   "published": "2026-12-04",
+   "start": 143,
+   "end": 158,
+   "speaker": "Jessica Ettinger",
+   "credential": "Anchor, CNBC",
+   "practises": false,
+   "line": "President Trump today saying he saw nothing criminal in Nvidia CEO Jensen Huang's testimony on Capitol Hill this week, he wants Congress to wrap up the hearings.",
+   "gist": "Donald Trump defended Jensen Huang following his Capitol Hill appearance as Nvidia shares dropped 7%.",
+   "kind": "fact",
+   "horizon": "today",
+   "tracks": [
+    {
+     "id": "co-nvidia",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-05"
+  },
+  {
+   "id": "RPHiGyIedfI-4",
+   "video": "RPHiGyIedfI",
+   "channel": "CNBC Television",
+   "title": "Market Open: Stocks Mixed, U.S. Loses Jobs in November, Nvidia Shares Lower",
+   "published": "2026-12-04",
+   "start": 168,
+   "end": 197,
+   "speaker": "Carl Quintanilla",
+   "credential": "Anchor, CNBC",
+   "practises": false,
+   "line": "OpenAI is falling behind its internal sales targets set for Q4, ending November with about 50 billion in annualized revenue, that's roughly flat from two months ago.",
+   "gist": "OpenAI missed internal revenue targets with sales flattening around $50 billion annualized following a rocky model release.",
+   "kind": "data",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "idea-demand",
+     "fit": "partly"
+    }
+   ],
+   "found": "2026-12-05"
+  },
+  {
+   "id": "m63B8DNFeL8-0",
+   "video": "m63B8DNFeL8",
+   "channel": "Schwab Network",
+   "title": "November Jobs See Surprise Loss, Complicate Fed's Rate Hiking Path",
+   "published": "2026-12-04",
+   "start": 26,
+   "end": 65,
+   "speaker": "Kevin Hincks",
+   "credential": "Sr. Manager, Trading Services, Charles Schwab & Co.",
+   "practises": true,
+   "line": "Negative 6,000 in terms of nonfarm payrolls, but, but hold on, unemployment drops to 4%.",
+   "gist": "November nonfarm payrolls contracted unexpectedly by 6,000 while unemployment fell to 4%, limiting negative equity market reactions.",
+   "kind": "data",
+   "horizon": "today",
+   "tracks": [
+    {
+     "id": "us-payrolls",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-05"
+  },
+  {
+   "id": "m63B8DNFeL8-1",
+   "video": "m63B8DNFeL8",
+   "channel": "Schwab Network",
+   "title": "November Jobs See Surprise Loss, Complicate Fed's Rate Hiking Path",
+   "published": "2026-12-04",
+   "start": 134,
+   "end": 185,
+   "speaker": "Kevin Hincks",
+   "credential": "Sr. Manager, Trading Services, Charles Schwab & Co.",
+   "practises": true,
+   "line": "Average hourly wages month-over-month only up two-tenths of a percent, Diane, that's much lower than expected.",
+   "gist": "Private payrolls added just 6,000 jobs as monthly wage growth cooled to 0.2%, well beneath expectations.",
+   "kind": "data",
+   "horizon": "today",
+   "tracks": [
+    {
+     "id": "us-payrolls",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-05"
+  },
+  {
+   "id": "m63B8DNFeL8-2",
+   "video": "m63B8DNFeL8",
+   "channel": "Schwab Network",
+   "title": "November Jobs See Surprise Loss, Complicate Fed's Rate Hiking Path",
+   "published": "2026-12-04",
+   "start": 193,
+   "end": 233,
+   "speaker": "Kevin Hincks",
+   "credential": "Sr. Manager, Trading Services, Charles Schwab & Co.",
+   "practises": true,
+   "line": "Stocks don't always move on nonfarm payroll day, but bonds always do, and the bonds have moved slightly higher on the 10-year note and lower on the 10-year yield.",
+   "gist": "Treasury yields dropped as softer wage and hiring numbers signaled that inflation may have peaked.",
+   "kind": "view",
+   "horizon": "today",
+   "tracks": [
+    {
+     "id": "us-payrolls",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-05"
+  },
+  {
+   "id": "m63B8DNFeL8-3",
+   "video": "m63B8DNFeL8",
+   "channel": "Schwab Network",
+   "title": "November Jobs See Surprise Loss, Complicate Fed's Rate Hiking Path",
+   "published": "2026-12-04",
+   "start": 269,
+   "end": 339,
+   "speaker": "Ben Emons",
+   "credential": "CIO and Founder, FedWatch Advisors",
+   "practises": true,
+   "line": "If the unemployment rate goes to 4%, you know that does suggest that we're really in balance in the labor market; like that is the biggest indicator.",
+   "gist": "Large negative revisions distorted the headline number, but a 4% unemployment rate shows the labor market is balanced and supports another Fed rate hike.",
+   "kind": "explanation",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "us-payrolls",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-05"
+  },
+  {
+   "id": "m63B8DNFeL8-4",
+   "video": "m63B8DNFeL8",
+   "channel": "Schwab Network",
+   "title": "November Jobs See Surprise Loss, Complicate Fed's Rate Hiking Path",
+   "published": "2026-12-04",
+   "start": 412,
+   "end": 448,
+   "speaker": "Ben Emons",
+   "credential": "CIO and Founder, FedWatch Advisors",
+   "practises": true,
+   "line": "What is the break-even of payrolls to keep the job market stable? And that's still really low, right? It's like around 25,000.",
+   "gist": "The monthly payroll growth needed to keep the labor market stable is exceptionally low at around 25,000, sustaining the low-hiring, low-firing trend.",
+   "kind": "explanation",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "us-payrolls",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-05"
+  },
+  {
+   "id": "42bRY37w56M-0",
+   "video": "42bRY37w56M",
+   "channel": "CNA",
+   "title": "US senators grill Nvidia CEO over chip smuggling, affair with Alice Huang",
+   "published": "2026-12-04",
+   "start": 39,
+   "end": 54,
+   "speaker": "Jensen Huang",
+   "credential": "CEO, Nvidia",
+   "practises": true,
+   "line": "Regretfully, I do believe that computers are being smuggled with our chips in it.",
+   "gist": "Nvidia CEO Jensen Huang conceded before US senators that systems containing Nvidia chips are being smuggled into China.",
+   "kind": "fact",
+   "horizon": "today",
+   "tracks": [
+    {
+     "id": "co-nvidia",
+     "fit": "yes"
+    },
+    {
+     "id": "nvidia-after-huang",
+     "fit": "partly"
+    }
+   ],
+   "found": "2026-12-05"
+  },
+  {
+   "id": "42bRY37w56M-1",
+   "video": "42bRY37w56M",
+   "channel": "CNA",
+   "title": "US senators grill Nvidia CEO over chip smuggling, affair with Alice Huang",
+   "published": "2026-12-04",
+   "start": 589,
+   "end": 616,
+   "speaker": "Paul Triolo",
+   "credential": "Partner, Head of Technology, Asia & Americas, Albright Stonebridge Group",
+   "practises": true,
+   "line": "The goal of these export controls in the US... is to prevent Chinese companies from training the most advanced models.",
+   "gist": "US chip export restrictions focus on preventing China from amassing the thousands of GPUs required to train frontier AI models.",
+   "kind": "explanation",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "co-nvidia",
+     "fit": "yes"
+    },
+    {
+     "id": "idea-demand",
+     "fit": "partly"
+    }
+   ],
+   "found": "2026-12-05"
+  },
+  {
+   "id": "42bRY37w56M-2",
+   "video": "42bRY37w56M",
+   "channel": "CNA",
+   "title": "US senators grill Nvidia CEO over chip smuggling, affair with Alice Huang",
+   "published": "2026-12-04",
+   "start": 636,
+   "end": 678,
+   "speaker": "Paul Triolo",
+   "credential": "Partner, Head of Technology, Asia & Americas, Albright Stonebridge Group",
+   "practises": true,
+   "line": "Right now, for example, the US has a roughly 16 to 1 advantage over China in compute.",
+   "gist": "The US maintains a 16-to-1 compute capacity lead over China, meaning alleged diverted GPU volumes represent less than one percent of US compute investments.",
+   "kind": "data",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "co-nvidia",
+     "fit": "yes"
+    },
+    {
+     "id": "co-anthropic",
+     "fit": "partly"
+    }
+   ],
+   "found": "2026-12-05"
+  },
+  {
+   "id": "42bRY37w56M-3",
+   "video": "42bRY37w56M",
+   "channel": "CNA",
+   "title": "US senators grill Nvidia CEO over chip smuggling, affair with Alice Huang",
+   "published": "2026-12-04",
+   "start": 814,
+   "end": 855,
+   "speaker": "Paul Triolo",
+   "credential": "Partner, Head of Technology, Asia & Americas, Albright Stonebridge Group",
+   "practises": true,
+   "line": "AI is getting so capable that some of our encryption systems which protect our financial infrastructure and other critical infrastructure may be compromised here.",
+   "gist": "Advancing AI capabilities increasingly threaten critical encryption mechanisms protecting government and financial systems from malicious actors.",
+   "kind": "view",
+   "horizon": "years",
+   "tracks": [
+    {
+     "id": "ai-cyber",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-05"
+  },
+  {
+   "id": "mtRDxZOAyYs-0",
+   "video": "mtRDxZOAyYs",
+   "channel": "NDTV",
+   "title": "Anthropic AI News | US Agencies Raise Urgent Alarm On Critical Systems Amid Encryption Security",
+   "published": "2026-12-03",
+   "start": 39,
+   "end": 55,
+   "speaker": "Uncredited narrator",
+   "credential": "",
+   "practises": false,
+   "line": "The NSA says frontier AI companies have privately disclosed discoveries affecting the security of some cryptographic systems currently in use.",
+   "gist": "The US NSA warned that frontier AI companies have found vulnerabilities that affect current cryptographic security.",
+   "kind": "fact",
+   "horizon": "today",
+   "tracks": [
+    {
+     "id": "ai-maths",
+     "fit": "partly"
+    },
+    {
+     "id": "ai-cyber",
+     "fit": "partly"
+    }
+   ],
+   "found": "2026-12-05"
+  },
+  {
+   "id": "mtRDxZOAyYs-1",
+   "video": "mtRDxZOAyYs",
+   "channel": "NDTV",
+   "title": "Anthropic AI News | US Agencies Raise Urgent Alarm On Critical Systems Amid Encryption Security",
+   "published": "2026-12-03",
+   "start": 74,
+   "end": 95,
+   "speaker": "Uncredited narrator",
+   "credential": "",
+   "practises": false,
+   "line": "Anthropic revealed that unreleased versions of Claude had helped discover a new mathematical algorithm that raises questions about the long-term security of two post-quantum encryption standards.",
+   "gist": "Unreleased versions of Claude discovered a mathematical algorithm that challenges the durability of two post-quantum encryption standards.",
+   "kind": "fact",
+   "horizon": "years",
+   "tracks": [
+    {
+     "id": "ai-maths",
+     "fit": "yes"
+    },
+    {
+     "id": "co-anthropic",
+     "fit": "partly"
+    },
+    {
+     "id": "ai-cyber",
+     "fit": "partly"
+    }
+   ],
+   "found": "2026-12-05"
+  },
+  {
+   "id": "mtRDxZOAyYs-2",
+   "video": "mtRDxZOAyYs",
+   "channel": "NDTV",
+   "title": "Anthropic AI News | US Agencies Raise Urgent Alarm On Critical Systems Amid Encryption Security",
+   "published": "2026-12-03",
+   "start": 112,
+   "end": 143,
+   "speaker": "Uncredited narrator",
+   "credential": "",
+   "practises": false,
+   "line": "The results do not have practical, real-world consequences for today's security systems, Anthropic said.",
+   "gist": "Both Anthropic and independent cryptographers assess the AI discovery as theoretically significant but not an immediate real-world exploit against existing banking encryption.",
+   "kind": "explanation",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "ai-maths",
+     "fit": "yes"
+    },
+    {
+     "id": "co-anthropic",
+     "fit": "partly"
+    },
+    {
+     "id": "ai-cyber",
+     "fit": "partly"
+    }
+   ],
+   "found": "2026-12-05"
+  },
   {
    "id": "vklcXG84vro-0",
    "video": "vklcXG84vro",
@@ -274,6 +901,60 @@
     }
    ],
    "found": "2026-12-04"
+  },
+  {
+   "id": "X9fyDcVLbOY-0",
+   "video": "X9fyDcVLbOY",
+   "channel": "ABC News (Australia)",
+   "title": "Anthropic-backed data centre paused by Queensland government | ABC NEWS",
+   "published": "2026-11-30",
+   "start": 10,
+   "end": 28,
+   "speaker": "Daniel Ziffer",
+   "credential": "Business reporter, ABC News",
+   "practises": false,
+   "line": "This is an AI data centre that is backed by Anthropic, a huge facility in Dalby, which is a couple of hours inland from Brisbane.",
+   "gist": "Queensland has paused a 32 billion dollar Anthropic-backed data centre project as AI infrastructure encounters severe local friction in Australia.",
+   "kind": "fact",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "co-anthropic",
+     "fit": "partly"
+    },
+    {
+     "id": "idea-demand",
+     "fit": "partly"
+    }
+   ],
+   "found": "2026-12-05"
+  },
+  {
+   "id": "X9fyDcVLbOY-1",
+   "video": "X9fyDcVLbOY",
+   "channel": "ABC News (Australia)",
+   "title": "Anthropic-backed data centre paused by Queensland government | ABC NEWS",
+   "published": "2026-11-30",
+   "start": 102,
+   "end": 117,
+   "speaker": "Daniel Ziffer",
+   "credential": "Business reporter, ABC News",
+   "practises": false,
+   "line": "The one in Queensland pretty much stopped for that reason, the use of power, it would suck in vastly more than the state produces at the moment.",
+   "gist": "The Queensland data centre was halted because its energy demands would exceed the entire electricity generation of the state.",
+   "kind": "explanation",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "co-anthropic",
+     "fit": "partly"
+    },
+    {
+     "id": "idea-demand",
+     "fit": "partly"
+    }
+   ],
+   "found": "2026-12-05"
   },
   {
    "id": "dCJoYpJRCQE-0",
@@ -1587,6 +2268,87 @@
     }
    ],
    "found": "2026-11-24"
+  },
+  {
+   "id": "p2B3IMWzRKk-0",
+   "video": "p2B3IMWzRKk",
+   "channel": "Quest Means Business",
+   "title": "FX strategist Elsa Lignos on the financial reaction to European protests",
+   "published": "2026-10-20",
+   "start": 62,
+   "end": 100,
+   "speaker": "Elsa Lignos",
+   "credential": "Global Head of FX Strategy, RBC Capital Markets",
+   "practises": true,
+   "line": "The fiscal consolidation that's required to get the budget deficit from where it is at the moment, well over 5% of GDP, down below 3%... is going to be incredibly painful.",
+   "gist": "Lowering France's budget deficit to the EU limit will be politically painful and difficult to pass through the National Assembly.",
+   "kind": "explanation",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "france-budget",
+     "fit": "yes"
+    },
+    {
+     "id": "voice-elsa-lignos",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-05"
+  },
+  {
+   "id": "p2B3IMWzRKk-1",
+   "video": "p2B3IMWzRKk",
+   "channel": "Quest Means Business",
+   "title": "FX strategist Elsa Lignos on the financial reaction to European protests",
+   "published": "2026-10-20",
+   "start": 161,
+   "end": 181,
+   "speaker": "Elsa Lignos",
+   "credential": "Global Head of FX Strategy, RBC Capital Markets",
+   "practises": true,
+   "line": "You're looking at the euro at the moment trading around 1.12... but positioning is still not that short and the risk premium being carried by markets still has room to grow.",
+   "gist": "The euro has retreated to 1.12 from 1.16, but traders have yet to fully price in French fiscal and political risks.",
+   "kind": "view",
+   "horizon": "today",
+   "tracks": [
+    {
+     "id": "france-budget",
+     "fit": "yes"
+    },
+    {
+     "id": "voice-elsa-lignos",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-05"
+  },
+  {
+   "id": "p2B3IMWzRKk-2",
+   "video": "p2B3IMWzRKk",
+   "channel": "Quest Means Business",
+   "title": "FX strategist Elsa Lignos on the financial reaction to European protests",
+   "published": "2026-10-20",
+   "start": 294,
+   "end": 363,
+   "speaker": "Elsa Lignos",
+   "credential": "Global Head of FX Strategy, RBC Capital Markets",
+   "practises": true,
+   "line": "Bond vigilantes are doing the job in showing to politicians what is fiscally unsustainable in the long term, and because ultimately all governments need to find a market for their debt.",
+   "gist": "Bond markets are rationally forcing fiscal discipline on European politicians rather than triggering unwarranted panics.",
+   "kind": "view",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "france-budget",
+     "fit": "yes"
+    },
+    {
+     "id": "voice-elsa-lignos",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-05"
   },
   {
    "id": "oS7JVF6Vuco-0",
