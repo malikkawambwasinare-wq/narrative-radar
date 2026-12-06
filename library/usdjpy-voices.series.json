@@ -562,7 +562,7 @@
   ]
  },
  "pieces": 31,
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "considered": [
   "AM1g3BJNw1c"
  ],
@@ -585,8 +585,17 @@
    "added": "2026-12-03"
   }
  ],
- "quiet": 0,
+ "quiet": 2,
  "changes": [
+  {
+   "date": "2026-12-06",
+   "watched": 0,
+   "added": [],
+   "echoed": [],
+   "dropped": [],
+   "headline": "Nothing new was said today.",
+   "predictions": []
+  },
   {
    "date": "2026-12-05",
    "watched": 0,
