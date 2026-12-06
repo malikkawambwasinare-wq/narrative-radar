@@ -575,21 +575,6 @@
      "end": 330,
      "sells": "",
      "note": ""
-    },
-    {
-     "id": "P1a6LmkraPE",
-     "title": "The 100% Certain Hike — And the Question Warsh Won't Answer",
-     "channel": "Paper Money Explainer",
-     "length": "10:39",
-     "published": "2026-12-02",
-     "name": "Market prices a 93% chance of a December hike",
-     "role": "Paper Money Explainer · Narrator",
-     "why": "Establishes the overwhelming market expectation ahead of the December 9 meeting.",
-     "start": 314,
-     "end": 448,
-     "sells": "",
-     "note": "",
-     "added": "2026-12-03"
     }
    ]
   }
@@ -669,8 +654,8 @@
    "Behind the curve"
   ]
  },
- "pieces": 36,
- "updated": "2026-12-03",
+ "pieces": 35,
+ "updated": "2026-12-05",
  "considered": [
   "A3vQNI4vrkQ",
   "P1a6LmkraPE"
@@ -678,15 +663,18 @@
  "quiet": 0,
  "changes": [
   {
+   "date": "2026-12-05",
+   "watched": 0,
+   "added": [],
+   "echoed": [],
+   "dropped": [],
+   "headline": "41 new videos waiting; not watched today (free watch limit). They come first tomorrow.",
+   "predictions": []
+  },
+  {
    "date": "2026-12-03",
    "watched": 2,
-   "added": [
-    {
-     "name": "Market prices a 93% chance of a December hike",
-     "role": "Paper Money Explainer · Narrator",
-     "episode": "28 October · hold at 3.75-4.00%, two wanted a hike"
-    }
-   ],
+   "added": [],
    "echoed": [
     {
      "name": "\"Unwilling and unable to call them tight\"",
@@ -696,5 +684,6 @@
    "dropped": [],
    "headline": "Markets price a 93 percent chance of a rate hike as the December 9 meeting approaches."
   }
- ]
+ ],
+ "predictions": []
 }
