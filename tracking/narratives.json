@@ -801,6 +801,57 @@
      "beat"
     ]
    ]
+  },
+  {
+   "id": "china-power",
+   "kind": "story",
+   "name": "China's power: rising, or peaking?",
+   "line": "China's rise or peak: economy, Taiwan, chips, the yuan, the axis with Russia/Iran/North Korea, summits, and documented influence operations.",
+   "cat": "world",
+   "queries": [
+    "China economy",
+    "Xi Jinping",
+    "Taiwan China",
+    "China chip export controls",
+    "yuan dollar",
+    "China Russia Iran",
+    "Chinese espionage"
+   ],
+   "match": [
+    [
+     "china",
+     "chinese",
+     "beijing",
+     "xi",
+     "yuan",
+     "taiwan",
+     "huawei",
+     "prc"
+    ],
+    [
+     "economy",
+     "power",
+     "rise",
+     "peak",
+     "war",
+     "invasion",
+     "blockade",
+     "chips",
+     "export",
+     "dollar",
+     "summit",
+     "spy",
+     "espionage",
+     "influence",
+     "trump",
+     "putin",
+     "growth",
+     "property",
+     "debt",
+     "demographic",
+     "military"
+    ]
+   ]
   }
  ]
 }
