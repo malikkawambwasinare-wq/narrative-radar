@@ -298,12 +298,40 @@
      "start": 1020,
      "end": 1054,
      "sells": "",
-     "note": ""
+     "note": "",
+     "echo": [
+      {
+       "date": "2026-12-06",
+       "how": "Reinforces that political attacks on Huang reflect broader Washington maneuvering against Nvidia's market dominance and technology distribution."
+      }
+     ]
+    },
+    {
+     "id": "ZPEatG3LNOA",
+     "title": "Nvidia stock got stronger throughout the Jensen Huang hearing: Michael Lee",
+     "channel": "Fox Business Clips",
+     "length": "6:13",
+     "published": "2026-12-04",
+     "name": "Hearing acted as proxy war against open source AI",
+     "role": "Michael Lee · Founder, Michael Lee Strategy",
+     "why": "Frames the aggressive congressional inquiry as a coordinated policy proxy war over open-source AI development rather than isolated executive misconduct.",
+     "start": 3,
+     "end": 68,
+     "sells": "",
+     "note": "",
+     "added": "2026-12-06"
     }
    ]
   }
  ],
- "terms": [],
+ "terms": [
+  {
+   "term": "open weight companies",
+   "meaning": "Firms developing AI models whose neural network weights are released publicly, requiring heavy compute clusters to train.",
+   "who": "Michael Lee",
+   "added": "2026-12-06"
+  }
+ ],
  "predictions": [
   {
    "id": "jensen-hearing-1",
@@ -325,6 +353,11 @@
    "reached": {},
    "travel": {
     "2026-12-05": [
+     0,
+     0,
+     0
+    ],
+    "2026-12-06": [
      0,
      0,
      0
@@ -352,6 +385,11 @@
    "reached": {},
    "travel": {
     "2026-12-05": [
+     0,
+     0,
+     0
+    ],
+    "2026-12-06": [
      0,
      0,
      0
@@ -414,10 +452,33 @@
    "The counter reading"
   ]
  },
- "pieces": 16,
- "updated": "2026-12-05",
- "considered": [],
+ "pieces": 17,
+ "updated": "2026-12-06",
+ "considered": [
+  "ZPEatG3LNOA"
+ ],
  "changes": [
+  {
+   "date": "2026-12-06",
+   "watched": 1,
+   "added": [
+    {
+     "name": "Hearing acted as proxy war against open source AI",
+     "role": "Michael Lee · Founder, Michael Lee Strategy",
+     "episode": "Where it ended, and what to follow"
+    }
+   ],
+   "echoed": [
+    {
+     "name": "Push to apply antitrust laws to break up dominant Nvidia",
+     "how": "Reinforces that political attacks on Huang reflect broader Washington maneuvering against Nvidia's market dominance and technology distribution."
+    }
+   ],
+   "dropped": [],
+   "headline": "No new news published since 6 December 2026; added commentary from 4 December interprets the hearing as an ideological proxy fight over open-source AI.",
+   "predictions": [],
+   "labour": "No change to who produces what."
+  },
   {
    "date": "2026-12-05",
    "watched": 0,
@@ -427,5 +488,6 @@
    "headline": "117 new videos waiting; not watched today (free watch limit). They come first tomorrow.",
    "predictions": []
   }
- ]
+ ],
+ "quiet": 0
 }
