@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T19:02:41.806885+00:00",
+ "updated": "2026-12-06T22:40:27.428637+00:00",
  "moments": [
   {
    "id": "ZPEatG3LNOA-0",
@@ -901,6 +901,33 @@
     }
    ],
    "found": "2026-12-04"
+  },
+  {
+   "id": "ARkC1AOUc_o-0",
+   "video": "ARkC1AOUc_o",
+   "channel": "No News Is News with Alex R. Wagner",
+   "title": "\"It Was Just a Coincidence!\" | Watch Ro Khanna Pressed on Nvidia Stock Trades While Investigating",
+   "published": "2026-11-30",
+   "start": 94,
+   "end": 128,
+   "speaker": "Ro Khanna",
+   "credential": "US Representative",
+   "practises": false,
+   "line": "The issue here in my view is the export control laws, whether they were broken by Nvidia, and how our most advanced chips ended up in the hands of the Chinese.",
+   "gist": "Representative Ro Khanna argues that the core issue under scrutiny is whether Nvidia breached US export controls regarding advanced chips reaching China.",
+   "kind": "view",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "co-nvidia",
+     "fit": "yes"
+    },
+    {
+     "id": "nvidia-after-huang",
+     "fit": "partly"
+    }
+   ],
+   "found": "2026-12-06"
   },
   {
    "id": "X9fyDcVLbOY-0",
