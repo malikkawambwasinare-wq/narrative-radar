@@ -7,7 +7,7 @@
  "shelf": true,
  "name": "AI is doing new maths: what's real, who did it, what it changes",
  "stance": "Tracked",
- "status": "The Clay Mathematics Institute's president, Martin Bridson, has now addressed the AI claims, describing math as the 'canary in the coal mine' for AI's power. While the Riemann and Navier-Stokes claims are Lean-verified, top theorists like James Maynard warn that it may take years of human effort to understand the 17 million lines of code produced by models like Claude. The two-year publication review period for the Millennium Prizes remains the formal timeline for validation.",
+ "status": "The Clay Mathematics Institute's two-year review remains the formal validation timeline, even as technical reports from Google and Anthropic clarify the limits of recent results. While Claude and Cogentic have produced novel research in factoring and complexity classes (VP vs VNP), they have not yet achieved the rumored breakthroughs in RSA decryption or P vs NP, maintaining the gap between machine-verified steps and transformative mathematical solutions.",
  "claim": "AI is now producing real mathematics, but who understands it, who gets credit, and what it unlocks are still open.",
  "born": 2024,
  "watched": 30,
@@ -611,7 +611,13 @@
      "start": 94,
      "end": 217,
      "sells": "",
-     "note": ""
+     "note": "",
+     "echo": [
+      {
+       "date": "2026-12-06",
+       "how": "The identification of lattice-based attacks justifies the caution expressed by central banks regarding encryption longevity."
+      }
+     ]
     },
     {
      "id": "elXsQ9xP6g4",
@@ -625,21 +631,13 @@
      "start": 215,
      "end": 328,
      "sells": "",
-     "note": ""
-    },
-    {
-     "id": "nOrep8CAynk",
-     "title": "Did AI Just Break RSA Encryption? Here’s What We Know",
-     "channel": "Ryan McBeth",
-     "length": "8:42",
-     "published": "2026-11-30",
-     "name": "Scott Aaronson's clarification",
-     "role": "Ryan McBeth · security analyst",
-     "why": "Now: what the leading complexity theorist actually wrote, against what social media said.",
-     "start": 287,
-     "end": 347,
-     "sells": "",
-     "note": ""
+     "note": "",
+     "echo": [
+      {
+       "date": "2026-12-06",
+       "how": "The Google Cogentic results confirm that rumors of broken RSA encryption remain premature."
+      }
+     ]
     },
     {
      "id": "bgONnPA8QU8",
@@ -837,10 +835,11 @@
    5
   ]
  },
- "pieces": 47,
- "updated": "2026-12-05",
+ "pieces": 46,
+ "updated": "2026-12-06",
  "considered": [
   "8cWMZTZz0S4",
+  "SJN-5BxWnfc",
   "rDvs8sgwJJ0"
  ],
  "terms": [
@@ -855,10 +854,52 @@
    "meaning": "A mathematical problem with a clear, unambiguous goal, where AI now displays a superior edge over human solvers.",
    "who": "Daniel Litt",
    "added": "2026-12-03"
+  },
+  {
+   "term": "VP vs VNP",
+   "meaning": "A distinction in algebraic complexity theory often confused with the more famous P vs NP problem in viral reports.",
+   "who": "Narrator",
+   "added": "2026-12-06"
+  },
+  {
+   "term": "Lattice-based attack",
+   "meaning": "A method of attacking cryptographic systems that AI models have recently been used to refine theoretically.",
+   "who": "Narrator",
+   "added": "2026-12-06"
+  },
+  {
+   "term": "Factoring paper",
+   "meaning": "Research documenting an AI system's attempt to decompose large numbers into prime factors to test security limits.",
+   "who": "Narrator",
+   "added": "2026-12-06"
   }
  ],
  "quiet": 0,
  "changes": [
+  {
+   "date": "2026-12-06",
+   "watched": 1,
+   "added": [],
+   "echoed": [
+    {
+     "name": "The RSA rumour, and what is actually known",
+     "how": "The Google Cogentic results confirm that rumors of broken RSA encryption remain premature."
+    },
+    {
+     "name": "The Bank of England raises encryption",
+     "how": "The identification of lattice-based attacks justifies the caution expressed by central banks regarding encryption longevity."
+    }
+   ],
+   "dropped": [
+    {
+     "name": "Scott Aaronson's clarification",
+     "why": "The new piece provides more technical detail on the complexity classes involved than the previous social media clarification."
+    }
+   ],
+   "headline": "No new news since the December 6 update, though technical details clarifying the recent P vs NP and encryption rumors have been added from December 3.",
+   "predictions": [],
+   "labour": "No change to who produces what."
+  },
   {
    "date": "2026-12-05",
    "watched": 0,
@@ -902,5 +943,16 @@
    "headline": "The President of the Clay Mathematics Institute weighs in on the Riemann claim, as experts warn that translating the AI's logic into human understanding could take years."
   }
  ],
- "predictions": []
+ "predictions": [],
+ "dropped": [
+  {
+   "id": "nOrep8CAynk",
+   "start": 287,
+   "name": "Scott Aaronson's clarification",
+   "role": "Ryan McBeth · security analyst",
+   "channel": "Ryan McBeth",
+   "dropped": "2026-12-06",
+   "why": "The new piece provides more technical detail on the complexity classes involved than the previous social media clarification."
+  }
+ ]
 }
