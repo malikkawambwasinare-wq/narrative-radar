@@ -89,6 +89,7 @@
   .up.unread { box-shadow: inset 3px 0 0 var(--accent); }
   .up .d { font-size: 11px; color: var(--muted); letter-spacing: .04em; text-transform: uppercase; }
   .up b { display: block; font-size: 14px; margin: 2px 0 4px; overflow-wrap: anywhere; } .up p { margin: 0; font-size: 13px; color: var(--ink); }
+  .up .lab { margin-top: 6px; font-size: 12px; color: var(--muted); } .up .lab b { color: var(--accent); font-weight: 600; }
   .up ul { margin: 6px 0 0; padding-left: 16px; font-size: 12px; color: var(--muted); } .up li { margin: 2px 0; }
   .pr { width: 100%; text-align: left; display: block; padding: 14px; border-radius: 14px; background: var(--panel); margin-bottom: 10px; }
   .pr .st { font-size: 15px; font-weight: 600; line-height: 1.35; overflow-wrap: anywhere; } .pr .meta { font-size: 12px; color: var(--muted); margin-top: 4px; }
@@ -302,7 +303,7 @@ function updateCard(u, r) {
     ...(u.echoed || []).slice(0, 2).map(a => `Repeated: ${a.name}`),
     ...(u.dropped || []).map(a => `Dropped: ${a.name}`)];
   return `<button class="up ${u.date > r ? "unread" : ""}" data-home="${u.si}"><span class="d">${esc(u.date)}</span><b>${esc(u.story)}</b>
-    <p>${esc(u.headline || "")}</p>${items.length ? `<ul>${items.slice(0, 5).map(t => `<li>${esc(t)}</li>`).join("")}</ul>` : ""}</button>`;
+    <p>${esc(u.headline || "")}</p>${u.labour ? `<p class="lab"><b>Labour first:</b> ${esc(u.labour)}</p>` : ""}${items.length ? `<ul>${items.slice(0, 5).map(t => `<li>${esc(t)}</li>`).join("")}</ul>` : ""}</button>`;
 }
 // Your calls (Malik, 2026-12-04): "have a prediction in your mind... start thinking analytically".
 // Commit yes/no before the news decides it; kept on this device and scored when the outcome is set.
