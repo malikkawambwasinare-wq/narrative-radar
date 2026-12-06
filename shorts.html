@@ -339,7 +339,7 @@ function renderHome(shared) {
   const r = lastRead(), fresh = allUpdates().filter(u => u.date > r).slice(0, 3);
   $("#home").innerHTML = `<div class="home-in">
     <div class="home-top"><h1>Story Shorts</h1><button class="homebtn bell" data-act="updates" aria-label="Updates"></button></div>
-    <p class="lede">Short clips from the people who matter, in story order. Swipe up for the next, sideways for another story, or just let it play. <a href="pipeline.html" style="color:var(--accent)">What's coming →</a></p>
+    <p class="lede">Short clips from the people who matter, in story order. Swipe up for the next, sideways for another story, or just let it play. <a href="pipeline.html" style="color:var(--accent)">Open the guide →</a></p>
     ${shared ? `<button class="fy" data-home="shared"><b>Open the short you were sent</b><span>${esc(shared.name || shared.title)}</span></button><h2>Or pick</h2>` : ""}
     <button class="fy" data-home="foryou"><b>For you</b><span>A mix across your stories, newest and most-liked first${total ? ` · ${total} new` : ""}</span></button>
     ${fresh.length ? `<h2>New since you last looked</h2>${fresh.map(u => updateCard(u, r)).join("")}` : ""}
