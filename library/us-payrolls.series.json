@@ -1,0 +1,430 @@
+{
+ "id": "us-payrolls",
+ "cat": "money",
+ "region": "world",
+ "g": "g4",
+ "glow": "rgba(220,170,80,.4)",
+ "shelf": true,
+ "name": "The US jobs report",
+ "stance": "Tracked",
+ "status": "November: payrolls fell 6,000 against an expected gain of 90,000, five days before a Fed meeting where markets priced a hike. First learn what the report is and the system around it; then each day adds the news that bears on the next one (8 January) and the Fed's reading of it.",
+ "claim": "The jobs report is the Fed's main monthly reading of the labour market, so the surprise against the estimate moves rates, the dollar and stocks, and now trust in the number is part of the story.",
+ "born": 2026,
+ "watched": 23,
+ "eps": [
+  {
+   "n": "Episode 1",
+   "title": "What the jobs report is, and how it is made",
+   "why": "The Bureau of Labor Statistics publishes it on the first Friday of the month at 8:30 New York time. Two surveys: employers (how many jobs: 'nonfarm payrolls', plus wages and hours) and households (who is working or looking: the unemployment rate and participation). Then it is revised, twice a month later and once a year.",
+   "videos": [
+    {
+     "id": "C9onjpQGpSg",
+     "title": "Unemployment rate primer | Current Economics | Finance & Capital Markets | Khan Academy",
+     "channel": "Khan Academy",
+     "length": "9:47",
+     "published": "2013-09-29",
+     "name": "The formula for the headline unemployment rate",
+     "role": "Sal Khan · Educator and Founder of Khan Academy",
+     "why": "unemployment calculation",
+     "start": 206,
+     "end": 373,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "C9onjpQGpSg",
+     "title": "Unemployment rate primer | Current Economics | Finance & Capital Markets | Khan Academy",
+     "channel": "Khan Academy",
+     "length": "9:47",
+     "published": "2013-09-29",
+     "name": "Why the unemployment rate can be misleading",
+     "role": "Sal Khan · Educator and Founder of Khan Academy",
+     "why": "limitations of the rate",
+     "start": 371,
+     "end": 587,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "yZaXnlp0bxU",
+     "title": "Current Employment Statistics monthly revisions and annual benchmarking explained, February 2025",
+     "channel": "BLS Videos",
+     "length": "31:39",
+     "published": "2025-02-07",
+     "name": "How the CES Sample Compares to the QCEW Universe",
+     "role": "John Stewart · Economist, CES Benchmark Branch, Bureau of Labor Statistics",
+     "why": "CES sample size versus full universe administrative records",
+     "start": 6,
+     "end": 230,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "yZaXnlp0bxU",
+     "title": "Current Employment Statistics monthly revisions and annual benchmarking explained, February 2025",
+     "channel": "BLS Videos",
+     "length": "31:39",
+     "published": "2025-02-07",
+     "name": "Annual Benchmarking and the Net Birth-Death Model",
+     "role": "John Stewart · Economist, CES Benchmark Branch, Bureau of Labor Statistics",
+     "why": "Annual benchmark process and birth-death modeling methodology",
+     "start": 514,
+     "end": 738,
+     "sells": "",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "n": "Episode 2",
+   "title": "The ecosystem: why it exists, what it moves, what moves it",
+   "why": "The Fed has two jobs, stable prices and maximum employment, and this report is its main reading of the second. Economists publish a consensus estimate; the surprise against it moves Treasury yields, the dollar, stocks and gold within seconds. ADP, JOLTS and weekly jobless claims are the previews. AI, immigration, strikes, weather and shutdowns move the number. And since a BLS commissioner was fired in 2025, whether people trust the number is part of the story.",
+   "videos": [
+    {
+     "id": "NsRMUXTAavc",
+     "title": "This is a Week of Jobs Data, JOLTS, ADP and Unemployment Claims; Ira's Financial Video 7 31 2023",
+     "channel": "Ira Epstein",
+     "length": "6:31",
+     "published": "2023-08-01",
+     "name": "Labor Reports and the Vulnerable S&P 500",
+     "role": "Ira Epstein · Market commentator at Linn & Associates",
+     "why": "Upcoming jobs data impact on stocks",
+     "start": 36,
+     "end": 95,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "KTk-ETyrR-E",
+     "title": "Firing of labor statistics head undermines trust in key data, ex-Trump official warns",
+     "channel": "PBS NewsHour",
+     "length": "9:12",
+     "published": "2025-08-04",
+     "name": "Why jobs data cannot be rigged",
+     "role": "William Beach · Former Commissioner, Bureau of Labor Statistics",
+     "why": "Procedural safeguards at the BLS",
+     "start": 60,
+     "end": 167,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "kncVLVUXYbs",
+     "title": "The BLS, Jobs Data, And Trust: Justin Wolfers On What Really Happened",
+     "channel": "Platypus Economics with Justin Wolfers",
+     "length": "13:42",
+     "published": "2026-02-09",
+     "name": "Why jobs reports are constantly revised",
+     "role": "Justin Wolfers · Professor of Economics, University of Michigan",
+     "why": "The technical methodology of survey collection and revisions",
+     "start": 313,
+     "end": 460,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "2m1y4xDmkkg",
+     "title": "Frozen Labor Market? - IBKR Podcast Ep. 355",
+     "channel": "Interactive Brokers",
+     "length": "18:11",
+     "published": "2026-02-25",
+     "name": "The Fed's Dual Mandate and Rate Decisions",
+     "role": "Michael Normyle · Nasdaq US Economist",
+     "why": "The mission of the Federal Reserve",
+     "start": 55,
+     "end": 173,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "63Lv5ir6ptA",
+     "title": "Trust in Federal Economic Statistics - a discussion with Erika McEntarfer and Mike Horrigan",
+     "channel": "Upjohn Institute",
+     "length": "20:48",
+     "published": "2026-04-17",
+     "name": "Data Revisions and Accusations of Manipulation",
+     "role": "Mike Horrigan · President, Upjohn Institute",
+     "why": "Discussion on recent revisions and political reactions to labor statistics",
+     "start": 5,
+     "end": 188,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "LauCp_eEfYQ",
+     "title": "US jobs report takes center stage after Treasury yield surge | Morning Bid",
+     "channel": "Reuters",
+     "length": "7:27",
+     "published": "2026-10-02",
+     "name": "NFP Preview: Estimates, Yields, and Fed Policy",
+     "role": "Elena Casas · Business News Reporter",
+     "why": "The relationship between labor data and central bank policy.",
+     "start": 28,
+     "end": 218,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "5qbxmTZsB60",
+     "title": "Does the Jobs Report Really Move Markets?",
+     "channel": "Charles Schwab",
+     "length": "6:37",
+     "published": "2026-12-02",
+     "name": "Inside the Employment Situation Summary",
+     "role": "Kyli Lawrence-Scheller · Schwab Trade Desk",
+     "why": "The various metrics contained in the monthly BLS report.",
+     "start": 0,
+     "end": 102,
+     "sells": "",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "n": "Episode 3",
+   "title": "2026 so far, report by report",
+   "why": "How the year's reports landed against expectations and what each meant for the Fed under Warsh.",
+   "videos": [
+    {
+     "id": "8z6GcU1Z2Sw",
+     "title": "[On-point] What January's U.S. jobs report says about the labor market",
+     "channel": "Arirang News",
+     "length": "5:56",
+     "published": "2026-02-12",
+     "name": "January 2026 payrolls: 130k added but structural weaknesses remain",
+     "role": "Greg Buchak · Professor of Finance, Stanford Graduate School of Business",
+     "why": "Latest jobs report data and revisions",
+     "start": 26,
+     "end": 97,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "fiolHVp-ZJY",
+     "title": "JOBS REPORT HITS: Analyst explains the market's BIG move",
+     "channel": "Fox Business Clips",
+     "length": "3:07",
+     "published": "2026-08-07",
+     "name": "July 2026 Jobs Report: Why 23,000 lost jobs fueled a rally",
+     "role": "Brian Belski · Humilis Investment Strategies CEO & CIO",
+     "why": "Market reaction to jobs report",
+     "start": 0,
+     "end": 63,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "ECCMJ4d93Vg",
+     "title": "'THE NUMBERS DO NOT LOOK GOOD': Where are the jobs? | Market Recap",
+     "channel": "Fox Business",
+     "length": "18:03",
+     "published": "2026-10-04",
+     "name": "Lauren Simonetti details revisions, wage slowdown, and falling Fed hike odds",
+     "role": "Lauren Simonetti · Fox Business Reporter",
+     "why": "Detailed metrics of September jobs report and impact on Fed policy odds",
+     "start": 328,
+     "end": 409,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "ajifNFCm83I",
+     "title": "October Jobs Report Not Enough to Quell Fed's Inflation Fears; Recapping NDX, SPX Sell-Off",
+     "channel": "Schwab Network",
+     "length": "7:59",
+     "published": "2026-11-06",
+     "name": "Kevin Gordon on October Jobs Report",
+     "role": "Kevin Gordon · Head of Macro Research and Strategy, Schwab Center for Financial Research",
+     "why": "Analysis of October 2026 nonfarm payrolls and employment data",
+     "start": 27,
+     "end": 86,
+     "sells": "",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "n": "Episode 4",
+   "title": "November 2026: payrolls fall 6,000, 90,000 expected",
+   "why": "Released 4 December, five days before the Fed's 9 December meeting, with markets pricing a hike. Every daily update lands here and is checked against the predictions.",
+   "videos": [
+    {
+     "id": "pEYjCJDTt3w",
+     "title": "This Payroll Report Has Lots of Noise, Rosenberg Says",
+     "channel": "Bloomberg Television",
+     "length": "3:34",
+     "published": "2026-12-04",
+     "name": "Initial Market Reaction and Payroll Volatility",
+     "role": "Jeffrey Rosenberg · BlackRock Portfolio Manager of the Systematic Multi-Strategy Fund",
+     "why": "Bond yield drops and payroll report surprises",
+     "start": 0,
+     "end": 61,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "wEKHmHESQBs",
+     "title": "Hiring stalled in November, new jobs report says. Here's what that means for you | The Price of It A",
+     "channel": "WUSA9",
+     "length": "5:35",
+     "published": "2026-12-04",
+     "name": "November 2026 Jobs Report Reaction",
+     "role": "Shevin Yaltakin · Dean of George Washington University's School of Business",
+     "why": "Analysis of the disappointing November jobs report numbers",
+     "start": 0,
+     "end": 81,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "m63B8DNFeL8",
+     "title": "November Jobs See Surprise Loss, Complicate Fed's Rate Hiking Path",
+     "channel": "Schwab Network",
+     "length": "9:17",
+     "published": "2026-12-04",
+     "name": "Initial Breakdown of November Jobs Report",
+     "role": "Kevin Hincks · Senior Manager Trading Services, Charles Schwab & Co., Inc. / Senior Equities Contributor",
+     "why": "November 2026 payroll decline, unemployment rate, and wage growth",
+     "start": 6,
+     "end": 246,
+     "sells": "",
+     "note": ""
+    }
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Nonfarm payrolls (NFP)",
+   "meaning": "The number of jobs added or lost in a month, from the survey of employers. Farm workers, the self-employed and household staff are left out.",
+   "who": "BLS",
+   "added": "2026-12-04"
+  },
+  {
+   "term": "Establishment vs household survey",
+   "meaning": "Employers report jobs (payrolls); households report whether people work or look for work (unemployment rate). They can disagree.",
+   "who": "BLS",
+   "added": "2026-12-04"
+  },
+  {
+   "term": "Consensus / the estimate",
+   "meaning": "The median forecast of economists surveyed before the release. Markets move on the gap between it and the actual number.",
+   "who": "Bloomberg, Reuters surveys",
+   "added": "2026-12-04"
+  },
+  {
+   "term": "Revisions",
+   "meaning": "Each month's number is revised in the next two reports, and once a year against tax records (the benchmark).",
+   "who": "BLS",
+   "added": "2026-12-04"
+  },
+  {
+   "term": "Birth-death model",
+   "meaning": "The BLS's estimate of jobs at firms that opened or closed and are not yet in the sample. A common source of big revisions.",
+   "who": "BLS",
+   "added": "2026-12-04"
+  },
+  {
+   "term": "Participation rate",
+   "meaning": "The share of adults working or looking for work. Unemployment can fall because people stop looking.",
+   "who": "Economists",
+   "added": "2026-12-04"
+  },
+  {
+   "term": "Dual mandate",
+   "meaning": "The Fed's two goals set by Congress: stable prices and maximum employment.",
+   "who": "Federal Reserve",
+   "added": "2026-12-04"
+  },
+  {
+   "term": "ADP, JOLTS, jobless claims",
+   "meaning": "The previews: a private payroll count, job openings and quits, and weekly new unemployment claims.",
+   "who": "ADP, BLS, Labor Department",
+   "added": "2026-12-04"
+  }
+ ],
+ "predictions": [
+  {
+   "series": "us-payrolls",
+   "made": "2026-12-04",
+   "by": "draft for Malik",
+   "id": "jobs-fed-dec",
+   "statement": "The Fed still raises rates on 9 December, despite November's payroll drop.",
+   "decide_by": "2026-12-09",
+   "watch_for": [
+    "hike odds after the report (93% before it)",
+    "Fed speakers on 'one noisy month'",
+    "wage growth and the unemployment rate (4.0%)"
+   ],
+   "keywords": [
+    "hike",
+    "rate decision",
+    "warsh",
+    "fed odds",
+    "rate hike"
+   ],
+   "evidence": [],
+   "reached": {},
+   "travel": {},
+   "stage": 0
+  },
+  {
+   "series": "us-payrolls",
+   "made": "2026-12-04",
+   "by": "draft for Malik",
+   "id": "jobs-dec-miss",
+   "statement": "December payrolls (out about 8 January) come in below the economists' estimate again.",
+   "decide_by": "2027-01-08",
+   "watch_for": [
+    "weekly jobless claims rising",
+    "ADP and JOLTS in early January",
+    "revisions to November",
+    "layoff announcements (Challenger)"
+   ],
+   "keywords": [
+    "jobs report",
+    "payrolls",
+    "nonfarm",
+    "jobless claims",
+    "adp",
+    "jolts",
+    "layoffs"
+   ],
+   "evidence": [],
+   "reached": {},
+   "travel": {},
+   "stage": 0
+  },
+  {
+   "series": "us-payrolls",
+   "made": "2026-12-04",
+   "by": "draft for Malik",
+   "id": "jobs-unemp-up",
+   "statement": "The unemployment rate in the December report is above November's 4.0%.",
+   "decide_by": "2027-01-08",
+   "watch_for": [
+    "continuing jobless claims",
+    "participation falling (which can hide a rise)",
+    "AI-linked layoffs"
+   ],
+   "keywords": [
+    "unemployment rate",
+    "jobless rate",
+    "unemployment"
+   ],
+   "evidence": [],
+   "reached": {},
+   "travel": {},
+   "stage": 0
+  }
+ ],
+ "debate": {
+  "statement": "Is the labour market cracking, or is this one noisy month?",
+  "camps": [
+   "Cracking",
+   "Noise"
+  ]
+ },
+ "pieces": 18,
+ "updated": "2026-12-04"
+}
