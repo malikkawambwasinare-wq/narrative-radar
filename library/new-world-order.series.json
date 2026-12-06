@@ -128,6 +128,21 @@
      "end": 1601,
      "sells": "",
      "note": ""
+    },
+    {
+     "id": "aaXJzzBVzAI",
+     "title": "Mearsheimer's China Projection, and Jeffrey Sachs's Answer",
+     "channel": "Blowback: Exposing Imperial Decline",
+     "length": "5:15",
+     "published": "2026-12-05",
+     "name": "China is not building a global military empire",
+     "role": "Jeffrey Sachs · Columbia University Professor and economist",
+     "why": "He provides a necessary counter-perspective to the realist view of Chinese expansion by highlighting their lack of global military footprint.",
+     "start": 179,
+     "end": 307,
+     "sells": "",
+     "note": "",
+     "added": "2026-12-06"
     }
    ]
   },
@@ -321,7 +336,13 @@
      "start": 67,
      "end": 207,
      "sells": "",
-     "note": ""
+     "note": "",
+     "echo": [
+      {
+       "date": "2026-12-06",
+       "how": "Mearsheimer reiterates his structural realist claim that China is compelled to seek regional hegemony."
+      }
+     ]
     },
     {
      "id": "xkX-8zoHQEI",
@@ -337,6 +358,21 @@
      "sells": "",
      "note": "",
      "added": "2026-12-03"
+    },
+    {
+     "id": "aaXJzzBVzAI",
+     "title": "Mearsheimer's China Projection, and Jeffrey Sachs's Answer",
+     "channel": "Blowback: Exposing Imperial Decline",
+     "length": "5:15",
+     "published": "2026-12-05",
+     "name": "China's regional security vs global empire",
+     "role": "Jeffrey Sachs · Columbia University Professor and economist",
+     "why": "It contrasts the Monroe Doctrine framing with an argument based on actual military investment and intent.",
+     "start": 179,
+     "end": 307,
+     "sells": "",
+     "note": "",
+     "added": "2026-12-06"
     }
    ]
   },
@@ -620,6 +656,18 @@
    "meaning": "Processed oil supplies whose increased production BRICS members plan to target.",
    "who": "Pepe Escobar",
    "added": "2026-12-03"
+  },
+  {
+   "term": "Global empire",
+   "meaning": "A state that seeks to project military power and political control across all continents rather than just its own neighborhood.",
+   "who": "Jeffrey Sachs",
+   "added": "2026-12-06"
+  },
+  {
+   "term": "Regional dominance",
+   "meaning": "A strategy focused on being the sole major power in a specific geographic area to ensure security.",
+   "who": "John Mearsheimer",
+   "added": "2026-12-06"
   }
  ],
  "deeper": [
@@ -647,14 +695,41 @@
    "The US is still strongest"
   ]
  },
- "pieces": 36,
- "updated": "2026-12-05",
+ "pieces": 38,
+ "updated": "2026-12-06",
  "considered": [
+  "aaXJzzBVzAI",
   "wSn65FYqRS4",
   "xkX-8zoHQEI"
  ],
  "quiet": 0,
  "changes": [
+  {
+   "date": "2026-12-06",
+   "watched": 1,
+   "added": [
+    {
+     "name": "China is not building a global military empire",
+     "role": "Jeffrey Sachs · Columbia University Professor and economist",
+     "episode": "Meet the voices"
+    },
+    {
+     "name": "China's regional security vs global empire",
+     "role": "Jeffrey Sachs · Columbia University Professor and economist",
+     "episode": "The political lens: 2026, in date order"
+    }
+   ],
+   "echoed": [
+    {
+     "name": "November: Xi's Monroe Doctrine",
+     "how": "Mearsheimer reiterates his structural realist claim that China is compelled to seek regional hegemony."
+    }
+   ],
+   "dropped": [],
+   "headline": "No new news was published today; updated with Jeffrey Sachs’ perspective on China’s limited military ambitions.",
+   "predictions": [],
+   "labour": "No change to who produces what."
+  },
   {
    "date": "2026-12-05",
    "watched": 0,
