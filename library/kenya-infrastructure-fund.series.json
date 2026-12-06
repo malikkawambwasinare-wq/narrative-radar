@@ -57,7 +57,13 @@
      "sells": "",
      "note": "",
      "end": 433,
-     "name": "Why sell Safaricom: \"unlocking value\" from a mature investment"
+     "name": "Why sell Safaricom: \"unlocking value\" from a mature investment",
+     "echo": [
+      {
+       "date": "2026-12-06",
+       "how": "Reiterates the asset-recycling model of turning mature state assets into capital for new projects."
+      }
+     ]
     },
     {
      "id": "Z3FiN0H8xTM",
@@ -85,7 +91,13 @@
      "sells": "",
      "note": "",
      "end": 192,
-     "name": "The rules: five trillion shillings, an independent board, no borrowing"
+     "name": "The rules: five trillion shillings, an independent board, no borrowing",
+     "echo": [
+      {
+       "date": "2026-12-06",
+       "how": "Confirms the central rule that the fund is strictly prohibited from taking on more public debt."
+      }
+     ]
     },
     {
      "id": "5dzKAgLg4CE",
@@ -543,13 +555,33 @@
   ]
  },
  "pieces": 30,
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "considered": [
   "c2kQkUj3TTk",
+  "cMTfw9o99d0",
   "jExcjDm-axM"
  ],
- "quiet": 1,
+ "quiet": 3,
  "changes": [
+  {
+   "date": "2026-12-06",
+   "watched": 1,
+   "added": [],
+   "echoed": [
+    {
+     "name": "The rules: five trillion shillings, an independent board, no borrowing",
+     "how": "Confirms the central rule that the fund is strictly prohibited from taking on more public debt."
+    },
+    {
+     "name": "Why sell Safaricom: \"unlocking value\" from a mature investment",
+     "how": "Reiterates the asset-recycling model of turning mature state assets into capital for new projects."
+    }
+   ],
+   "dropped": [],
+   "headline": "No new developments have been reported since December 6, 2026; supplemental analysis of the fund's legal framework has been added.",
+   "predictions": [],
+   "labour": "No change to who produces what."
+  },
   {
    "date": "2026-12-05",
    "watched": 0,
@@ -577,5 +609,19 @@
    "headline": "No new developments published today; the story remains centered on government investor pitches and ongoing legal challenges."
   }
  ],
- "predictions": []
+ "predictions": [],
+ "terms": [
+  {
+   "term": "Asset Recycling",
+   "meaning": "Selling or leasing mature state-owned assets to generate capital for constructing new infrastructure projects.",
+   "who": "Kariuki Wa Njuguna",
+   "added": "2026-12-06"
+  },
+  {
+   "term": "Bankability",
+   "meaning": "The assessment of whether a project's financial structure can attract private investment based on its risk-return profile.",
+   "who": "Kariuki Wa Njuguna",
+   "added": "2026-12-06"
+  }
+ ]
 }
