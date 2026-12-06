@@ -113,8 +113,10 @@ def yt(endpoint, quota, cost, **params):
                 return json.loads(r.read())
         except urllib.error.HTTPError as e:
             body = e.read().decode("utf-8", "ignore")[:300]
-            if e.code == 403:
-                sys.exit(f"YouTube refused ({body}). Usually the daily quota.")
+            if e.code == 403 or "per day" in body:
+                # 2026-12-05: a 429 can be the daily cap on the NUMBER of searches ("Search Queries per day"),
+                # separate from the 10,000 units. Retrying cannot help; it resets at midnight Pacific.
+                sys.exit(f"YouTube daily limit reached ({body[:200]}). Resets at midnight Pacific.")
             if attempt == 5:
                 raise
             wait = min(300, 45 * 2 ** attempt) if e.code == 429 else 2 * (attempt + 1)
