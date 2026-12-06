@@ -573,13 +573,22 @@
   ]
  },
  "pieces": 33,
- "updated": "2026-12-03",
+ "updated": "2026-12-05",
  "considered": [
   "CK-YV8qi7ME",
   "fw19bc7o8bY"
  ],
  "quiet": 1,
  "changes": [
+  {
+   "date": "2026-12-05",
+   "watched": 0,
+   "added": [],
+   "echoed": [],
+   "dropped": [],
+   "headline": "148 new videos waiting; not watched today (free watch limit). They come first tomorrow.",
+   "predictions": []
+  },
   {
    "date": "2026-12-03",
    "watched": 2,
@@ -588,5 +597,6 @@
    "dropped": [],
    "headline": "No new developments today; the story remains as tracked on November 29."
   }
- ]
+ ],
+ "predictions": []
 }
