@@ -593,13 +593,24 @@
   ]
  },
  "pieces": 31,
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "considered": [
   "dXLQ-xlHd48",
-  "eY2BTlBHp8A"
+  "eY2BTlBHp8A",
+  "tL57en_VGO4"
  ],
- "quiet": 1,
+ "quiet": 3,
  "changes": [
+  {
+   "date": "2026-12-06",
+   "watched": 1,
+   "added": [],
+   "echoed": [],
+   "dropped": [],
+   "headline": "Nothing new was said: commentary summarizing Tesla's humanoid robotics plans introduces no new primary voices or data.",
+   "predictions": [],
+   "labour": "No change to who produces what."
+  },
   {
    "date": "2026-12-05",
    "watched": 0,
