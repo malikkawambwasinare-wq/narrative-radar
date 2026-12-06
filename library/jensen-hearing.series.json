@@ -323,7 +323,13 @@
    ],
    "evidence": [],
    "reached": {},
-   "travel": {},
+   "travel": {
+    "2026-12-05": [
+     0,
+     0,
+     0
+    ]
+   },
    "stage": 0
   },
   {
@@ -344,7 +350,13 @@
    ],
    "evidence": [],
    "reached": {},
-   "travel": {},
+   "travel": {
+    "2026-12-05": [
+     0,
+     0,
+     0
+    ]
+   },
    "stage": 0
   }
  ],
@@ -403,5 +415,17 @@
   ]
  },
  "pieces": 16,
- "updated": "2026-12-01"
+ "updated": "2026-12-05",
+ "considered": [],
+ "changes": [
+  {
+   "date": "2026-12-05",
+   "watched": 0,
+   "added": [],
+   "echoed": [],
+   "dropped": [],
+   "headline": "117 new videos waiting; not watched today (free watch limit). They come first tomorrow.",
+   "predictions": []
+  }
+ ]
 }
