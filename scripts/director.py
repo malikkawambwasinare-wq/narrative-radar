@@ -107,7 +107,7 @@ def yt(endpoint, quota, cost, **params):
             if attempt == 4:
                 raise
             wait = 30 * 2 ** attempt if e.code == 429 else 2 * (attempt + 1)
-            say(f"YouTube said {e.code}; waiting {wait} s and trying again")
+            say(f"YouTube said {e.code} ({body[:240]}); waiting {wait} s and trying again")
             time.sleep(wait)
             continue
         except (urllib.error.URLError, TimeoutError):
