@@ -655,13 +655,24 @@
   ]
  },
  "pieces": 35,
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "considered": [
   "A3vQNI4vrkQ",
-  "P1a6LmkraPE"
+  "P1a6LmkraPE",
+  "zWlrvZTFSKg"
  ],
- "quiet": 0,
+ "quiet": 2,
  "changes": [
+  {
+   "date": "2026-12-06",
+   "watched": 1,
+   "added": [],
+   "echoed": [],
+   "dropped": [],
+   "headline": "Nothing changed today: no new commentary from named analysts or Fed officials was reported.",
+   "predictions": [],
+   "labour": "No change to who produces what."
+  },
   {
    "date": "2026-12-05",
    "watched": 0,
