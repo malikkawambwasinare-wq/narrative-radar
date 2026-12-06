@@ -92,19 +92,26 @@ def yt(endpoint, quota, cost, **params):
         sys.exit("No YouTube key. Set YT_API_KEY or put it in .secrets/youtube-api-key.")
     params["key"] = key
     url = f"https://www.googleapis.com/youtube/v3/{endpoint}?{urllib.parse.urlencode(params)}"
-    for attempt in range(3):
+    # 429 is YouTube's short-term rate limit (too many calls in a row), not the daily quota (403):
+    # back off for real, 30 s, 60 s, 120 s, 240 s, instead of giving up after a few seconds (2026-12-05).
+    for attempt in range(5):
         try:
             with urllib.request.urlopen(url, timeout=30) as r:
                 quota.units += cost
+                time.sleep(1.5)  # pace calls so a 12-search gather does not trip the rate limit
                 return json.loads(r.read())
         except urllib.error.HTTPError as e:
             body = e.read().decode("utf-8", "ignore")[:300]
             if e.code == 403:
                 sys.exit(f"YouTube refused ({body}). Usually the daily quota.")
-            if attempt == 2:
+            if attempt == 4:
                 raise
+            wait = 30 * 2 ** attempt if e.code == 429 else 2 * (attempt + 1)
+            say(f"YouTube said {e.code}; waiting {wait} s and trying again")
+            time.sleep(wait)
+            continue
         except (urllib.error.URLError, TimeoutError):
-            if attempt == 2:
+            if attempt == 4:
                 raise
         time.sleep(2 * (attempt + 1))
 
