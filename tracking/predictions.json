@@ -161,6 +161,88 @@
     "jobless rate",
     "unemployment"
    ]
+  },
+  {
+   "series": "china-power",
+   "made": "2026-12-05",
+   "by": "draft for Malik",
+   "id": "cn-growth-target",
+   "statement": "China sets its 2027 growth target at 4.5% or lower (a peaking signal).",
+   "decide_by": "2027-03-15",
+   "watch_for": [
+    "the Central Economic Work Conference in December",
+    "the National People's Congress in March",
+    "stimulus size"
+   ],
+   "keywords": [
+    "growth target",
+    "china gdp",
+    "stimulus",
+    "npc",
+    "economic work conference"
+   ]
+  },
+  {
+   "series": "china-power",
+   "made": "2026-12-05",
+   "by": "draft for Malik",
+   "id": "cn-chips-tighter",
+   "statement": "The US tightens chip export rules to China further (a new rule or law) by the end of June 2027.",
+   "decide_by": "2027-06-30",
+   "watch_for": [
+    "Warren's three bills",
+    "Commerce Department rules",
+    "the Megaspeed probe",
+    "Huawei and Chinese chip progress"
+   ],
+   "keywords": [
+    "export control",
+    "chip ban",
+    "chip export",
+    "entity list",
+    "megaspeed"
+   ]
+  },
+  {
+   "series": "china-power",
+   "made": "2026-12-05",
+   "by": "draft for Malik",
+   "id": "cn-taiwan-2027",
+   "statement": "No Chinese blockade or invasion of Taiwan in 2027.",
+   "decide_by": "2027-12-31",
+   "watch_for": [
+    "large drills around Taiwan",
+    "coast guard 'inspections'",
+    "US arms sales",
+    "Taiwan's politics"
+   ],
+   "keywords": [
+    "taiwan",
+    "blockade",
+    "invasion",
+    "strait",
+    "pla drills"
+   ]
+  },
+  {
+   "series": "china-power",
+   "made": "2026-12-05",
+   "by": "draft for Malik",
+   "id": "cn-yuan-share",
+   "statement": "The yuan's share of world payments on SWIFT is higher in December 2027 than in December 2026.",
+   "decide_by": "2027-12-31",
+   "watch_for": [
+    "SWIFT RMB tracker monthly",
+    "yuan oil and commodity deals",
+    "Russia's use of the yuan"
+   ],
+   "keywords": [
+    "yuan",
+    "renminbi",
+    "swift",
+    "de-dollarization",
+    "dedollarization"
+   ]
   }
  ]
 }
