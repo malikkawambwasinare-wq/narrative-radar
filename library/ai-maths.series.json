@@ -407,7 +407,13 @@
      "start": 71,
      "end": 199,
      "sells": "",
-     "note": ""
+     "note": "",
+     "echo": [
+      {
+       "date": "2026-12-07",
+       "how": "Tao confirms how scaling AI models enables automated systems to scoop human mathematicians on complex proofs."
+      }
+     ]
     },
     {
      "id": "Ya23XsjcjFc",
@@ -437,6 +443,21 @@
      "sells": "",
      "note": "",
      "added": "2026-12-03"
+    },
+    {
+     "id": "sVEcpLAVykg",
+     "title": "How A.I. Is Transforming Mathematics | Interview With Terence Tao",
+     "channel": "Hard Fork",
+     "length": "41:45",
+     "published": "2026-11-27",
+     "name": "The 800-pound gorilla handing over proofs",
+     "role": "Terence Tao · UCLA, Fields Medal 2006",
+     "why": "Tao describes the sudden shift when compute-heavy AI models scoop human research by directly delivering complete proofs.",
+     "start": 817,
+     "end": 1008,
+     "sells": "",
+     "note": "",
+     "added": "2026-12-07"
     }
    ]
   },
@@ -749,7 +770,28 @@
      "start": 380,
      "end": 498,
      "sells": "",
-     "note": ""
+     "note": "",
+     "echo": [
+      {
+       "date": "2026-12-07",
+       "how": "Tao echoes Litt's forecast of future research by framing mathematical labor around curating autonomous output."
+      }
+     ]
+    },
+    {
+     "id": "sVEcpLAVykg",
+     "title": "How A.I. Is Transforming Mathematics | Interview With Terence Tao",
+     "channel": "Hard Fork",
+     "length": "41:45",
+     "published": "2026-11-27",
+     "name": "Mathematicians as chefs rather than raw hunters",
+     "role": "Terence Tao · UCLA, Fields Medal 2006",
+     "why": "Tao outlines the institutional shift toward 'Big Math', where human mathematicians act as chefs curating machine output rather than manual hunters.",
+     "start": 1424,
+     "end": 1644,
+     "sells": "",
+     "note": "",
+     "added": "2026-12-07"
     }
    ]
   }
@@ -835,12 +877,13 @@
    5
   ]
  },
- "pieces": 46,
- "updated": "2026-12-06",
+ "pieces": 48,
+ "updated": "2026-12-07",
  "considered": [
   "8cWMZTZz0S4",
   "SJN-5BxWnfc",
-  "rDvs8sgwJJ0"
+  "rDvs8sgwJJ0",
+  "sVEcpLAVykg"
  ],
  "terms": [
   {
@@ -872,10 +915,52 @@
    "meaning": "Research documenting an AI system's attempt to decompose large numbers into prime factors to test security limits.",
    "who": "Narrator",
    "added": "2026-12-06"
+  },
+  {
+   "term": "Big Math",
+   "meaning": "The transition of mathematical research from individual effort to industrial-scale, compute-heavy automated discovery.",
+   "who": "Terence Tao",
+   "added": "2026-12-07"
+  },
+  {
+   "term": "Chef vs hunter",
+   "meaning": "The metaphor for how AI shifts the mathematician's role from raw proof generation to curating AI outputs.",
+   "who": "Terence Tao",
+   "added": "2026-12-07"
   }
  ],
  "quiet": 0,
  "changes": [
+  {
+   "date": "2026-12-07",
+   "watched": 1,
+   "added": [
+    {
+     "name": "The 800-pound gorilla handing over proofs",
+     "role": "Terence Tao · UCLA, Fields Medal 2006",
+     "episode": "Who did it: AI teams and human-only teams"
+    },
+    {
+     "name": "Mathematicians as chefs rather than raw hunters",
+     "role": "Terence Tao · UCLA, Fields Medal 2006",
+     "episode": "What it changes, now and later"
+    }
+   ],
+   "echoed": [
+    {
+     "name": "Jumping machines: higher than us, often the wrong way",
+     "how": "Tao confirms how scaling AI models enables automated systems to scoop human mathematicians on complex proofs."
+    },
+    {
+     "name": "What maths looks like in 2030",
+     "how": "Tao echoes Litt's forecast of future research by framing mathematical labor around curating autonomous output."
+    }
+   ],
+   "dropped": [],
+   "headline": "No new breaking events today; added an earlier November 2026 interview with Terence Tao on 'Big Math' and the evolving role of human research.",
+   "predictions": [],
+   "labour": "Terence Tao highlights how AI redefines mathematical labor from raw hunting and manual proof generation to high-level curation, shifting human effort toward directing automated searches."
+  },
   {
    "date": "2026-12-06",
    "watched": 1,
