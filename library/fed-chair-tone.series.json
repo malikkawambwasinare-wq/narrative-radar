@@ -7,7 +7,7 @@
  "shelf": true,
  "name": "Reading the Fed chair's tone",
  "stance": "Tracked",
- "status": "Each meeting: Kevin Warsh's moments tagged hawkish, dovish or balanced, then the market reaction. Warsh has chaired since June 2026: hold in June and July, a hawkish Jackson Hole speech in August, the first hike in three years on 16 September, a hold on 28 October with two officials wanting a hike. Next: 9 December, with markets pricing a 93% chance of another hike. Tracked daily.",
+ "status": "Each meeting: Kevin Warsh's moments tagged hawkish, dovish or balanced, then the market reaction. Warsh has chaired since June 2026: hold in June and July, a hawkish Jackson Hole speech in August, the first hike in three years on 16 September, a hold on 28 October with two officials wanting a hike. Next: 9 December, with markets pricing another hike and internal debate between Waller and Williams. Tracked daily.",
  "claim": "Warsh signals in plain, unhedged sentences; the market answers through yields, the dollar, stocks and commodities.",
  "born": 2026,
  "watched": 24,
@@ -329,7 +329,13 @@
      "start": 58,
      "end": 186,
      "sells": "",
-     "note": ""
+     "note": "",
+     "echo": [
+      {
+       "date": "2026-12-07",
+       "how": "The debate over a half-point hike confirms that expectations for further tightening remain elevated."
+      }
+     ]
     }
    ]
   },
@@ -575,6 +581,36 @@
      "end": 330,
      "sells": "",
      "note": ""
+    },
+    {
+     "id": "bjPIHvmvHx8",
+     "title": "Fed Meeting 9 December: Hike Expected, What to Watch in the Dot Plot, and Why CPI Comes a Day Later",
+     "channel": "Edge Logic News US",
+     "length": "3:57",
+     "published": "2026-12-05",
+     "name": "Waller proposes half point, Williams demurs ahead of December meeting",
+     "role": "Olly · Edge Logic News US",
+     "why": "It shows internal Fed division over the pace of tightening just days before the 9 December meeting.",
+     "start": 73,
+     "end": 127,
+     "sells": "",
+     "note": "",
+     "added": "2026-12-07"
+    },
+    {
+     "id": "bjPIHvmvHx8",
+     "title": "Fed Meeting 9 December: Hike Expected, What to Watch in the Dot Plot, and Why CPI Comes a Day Later",
+     "channel": "Edge Logic News US",
+     "length": "3:57",
+     "published": "2026-12-05",
+     "name": "Futures price second hike for January after December meeting",
+     "role": "Olly · Edge Logic News US",
+     "why": "It outlines the market's trajectory beyond the immediate rate decision.",
+     "start": 124,
+     "end": 171,
+     "sells": "",
+     "note": "",
+     "added": "2026-12-07"
     }
    ]
   }
@@ -627,6 +663,12 @@
    "meaning": "Yields after inflation. When they lead the move, markets believe the Fed will stay tight.",
    "who": "Bloomberg",
    "added": "2026-12-01"
+  },
+  {
+   "term": "Dot plot",
+   "meaning": "A chart published by the Fed showing each official's projection for the future path of interest rates.",
+   "who": "Olly",
+   "added": "2026-12-07"
   }
  ],
  "deeper": [
@@ -654,15 +696,42 @@
    "Behind the curve"
   ]
  },
- "pieces": 35,
- "updated": "2026-12-06",
+ "pieces": 37,
+ "updated": "2026-12-07",
  "considered": [
   "A3vQNI4vrkQ",
   "P1a6LmkraPE",
+  "bjPIHvmvHx8",
   "zWlrvZTFSKg"
  ],
- "quiet": 2,
+ "quiet": 0,
  "changes": [
+  {
+   "date": "2026-12-07",
+   "watched": 1,
+   "added": [
+    {
+     "name": "Waller proposes half point, Williams demurs ahead of December meeting",
+     "role": "Olly · Edge Logic News US",
+     "episode": "28 October · hold at 3.75-4.00%, two wanted a hike"
+    },
+    {
+     "name": "Futures price second hike for January after December meeting",
+     "role": "Olly · Edge Logic News US",
+     "episode": "28 October · hold at 3.75-4.00%, two wanted a hike"
+    }
+   ],
+   "echoed": [
+    {
+     "name": "Reaction: \"more hawkish than expected\", and the odds of a September hike",
+     "how": "The debate over a half-point hike confirms that expectations for further tightening remain elevated."
+    }
+   ],
+   "dropped": [],
+   "headline": "Ahead of the 9 December meeting, Waller floats a half-point hike while futures price further tightening in January.",
+   "predictions": [],
+   "labour": "No change to who produces what."
+  },
   {
    "date": "2026-12-06",
    "watched": 1,
