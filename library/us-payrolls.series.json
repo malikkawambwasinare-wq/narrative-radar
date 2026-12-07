@@ -288,7 +288,28 @@
      "start": 6,
      "end": 246,
      "sells": "",
-     "note": ""
+     "note": "",
+     "echo": [
+      {
+       "date": "2026-12-07",
+       "how": "Confirms the unexpected decline in November jobs by highlighting weakness in seasonal holiday recruitment."
+      }
+     ]
+    },
+    {
+     "id": "AMeSGz7kxdI",
+     "title": "What the latest jobs report says about the economy",
+     "channel": "ABC News",
+     "length": "3:38",
+     "published": "2026-12-05",
+     "name": "Holiday hiring weakness amid strong consumer spending",
+     "role": "Daniel Zhao · Lead Economist, Glassdoor",
+     "why": "Provides context on how sluggish seasonal hiring contributed to November's payroll drop despite solid consumer demand.",
+     "start": 0,
+     "end": 80,
+     "sells": "",
+     "note": "",
+     "added": "2026-12-07"
     }
    ]
   }
@@ -341,6 +362,12 @@
    "meaning": "The previews: a private payroll count, job openings and quits, and weekly new unemployment claims.",
    "who": "ADP, BLS, Labor Department",
    "added": "2026-12-04"
+  },
+  {
+   "term": "Holiday hiring",
+   "meaning": "Seasonal employment added by retailers and logistics firms late in the year to handle elevated holiday demand.",
+   "who": "Daniel Zhao",
+   "added": "2026-12-07"
   }
  ],
  "predictions": [
@@ -364,9 +391,22 @@
     "rate hike"
    ],
    "evidence": [],
-   "reached": {},
-   "travel": {},
-   "stage": 0
+   "reached": {
+    "1": {
+     "date": "2026-12-05",
+     "channel": "Future Macro",
+     "title": "Payrolls Fell. Traders Still Expect a Fed Hike Next Week.",
+     "id": "q_gOnkfk56c"
+    }
+   },
+   "travel": {
+    "2026-12-07": [
+     5,
+     0,
+     0
+    ]
+   },
+   "stage": 1
   },
   {
    "series": "us-payrolls",
@@ -390,10 +430,46 @@
     "jolts",
     "layoffs"
    ],
-   "evidence": [],
-   "reached": {},
-   "travel": {},
-   "stage": 0
+   "evidence": [
+    {
+     "date": "2026-12-07",
+     "published": "2026-12-05",
+     "id": "AMeSGz7kxdI",
+     "start": 0,
+     "channel": "ABC News",
+     "rung": 3,
+     "leans": "for",
+     "note": "Daniel Zhao highlighted soft holiday hiring, pointing to continued softness in late-year labor demand."
+    }
+   ],
+   "reached": {
+    "3": {
+     "date": "2026-12-05",
+     "channel": "ABC News",
+     "title": "What the latest jobs report says about the economy",
+     "id": "AMeSGz7kxdI"
+    },
+    "1": {
+     "date": "2026-12-05",
+     "channel": "Signal Desk US",
+     "title": "November Jobs Report: US Lost 6,000 Jobs, Yet Unemployment Fell to 4.0%. What the Data Says",
+     "id": "kbhzcmN6cXU"
+    },
+    "2": {
+     "date": "2026-12-04",
+     "channel": "Bloomberg Podcasts",
+     "title": "Jeffrey Cleveland: Nov. Jobs Report 'Takes Pressure Out of the Fed'",
+     "id": "IeoSHoRAZRw"
+    }
+   },
+   "travel": {
+    "2026-12-07": [
+     41,
+     4,
+     2
+    ]
+   },
+   "stage": 3
   },
   {
    "series": "us-payrolls",
@@ -413,9 +489,22 @@
     "unemployment"
    ],
    "evidence": [],
-   "reached": {},
-   "travel": {},
-   "stage": 0
+   "reached": {
+    "1": {
+     "date": "2026-12-05",
+     "channel": "Signal Desk US",
+     "title": "November Jobs Report: US Lost 6,000 Jobs, Yet Unemployment Fell to 4.0%. What the Data Says",
+     "id": "kbhzcmN6cXU"
+    }
+   },
+   "travel": {
+    "2026-12-07": [
+     11,
+     0,
+     0
+    ]
+   },
+   "stage": 1
   }
  ],
  "debate": {
@@ -425,6 +514,42 @@
    "Noise"
   ]
  },
- "pieces": 18,
- "updated": "2026-12-04"
+ "pieces": 19,
+ "updated": "2026-12-07",
+ "considered": [
+  "AMeSGz7kxdI"
+ ],
+ "quiet": 0,
+ "changes": [
+  {
+   "date": "2026-12-07",
+   "watched": 1,
+   "added": [
+    {
+     "name": "Holiday hiring weakness amid strong consumer spending",
+     "role": "Daniel Zhao · Lead Economist, Glassdoor",
+     "episode": "November 2026: payrolls fall 6,000, 90,000 expected"
+    }
+   ],
+   "echoed": [
+    {
+     "name": "Initial Breakdown of November Jobs Report",
+     "how": "Confirms the unexpected decline in November jobs by highlighting weakness in seasonal holiday recruitment."
+    }
+   ],
+   "dropped": [],
+   "headline": "Daniel Zhao highlights weak holiday hiring as a key driver behind November's unexpected payroll contraction.",
+   "predictions": [
+    {
+     "id": "jobs-dec-miss",
+     "statement": "December payrolls (out about 8 January) come in below the economists' estimate again.",
+     "rung": "Mainstream news",
+     "first": false,
+     "leans": "for",
+     "note": "Daniel Zhao highlighted soft holiday hiring, pointing to continued softness in late-year labor demand."
+    }
+   ],
+   "labour": "Seasonal holiday recruitment in retail and services lagged expectations despite solid consumer demand."
+  }
+ ]
 }
