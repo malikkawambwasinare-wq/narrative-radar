@@ -270,7 +270,13 @@
      "start": 301,
      "end": 446,
      "sells": "",
-     "note": ""
+     "note": "",
+     "echo": [
+      {
+       "date": "2026-12-07",
+       "how": "Market sell-offs and intense pressure reinforce predictions that his position at Nvidia is becoming untenable."
+      }
+     ]
     },
     {
      "id": "sa7uzWoZWyA",
@@ -320,6 +326,21 @@
      "sells": "",
      "note": "",
      "added": "2026-12-06"
+    },
+    {
+     "id": "RPHiGyIedfI",
+     "title": "Market Open: Stocks Mixed, U.S. Loses Jobs in November, Nvidia Shares Lower",
+     "channel": "CNBC Television",
+     "length": "3:26",
+     "published": "2026-12-04",
+     "name": "Nvidia shares fall 7 percent following the grueling Capitol Hill testimony",
+     "role": "Saira Malik · Chief Investment Officer, Nuveen",
+     "why": "It shows the immediate market fallout and financial damage resulting from the congressional hearings.",
+     "start": 141,
+     "end": 160,
+     "sells": "",
+     "note": "",
+     "added": "2026-12-07"
     }
    ]
   }
@@ -349,8 +370,26 @@
     "revoked",
     "clearance"
    ],
-   "evidence": [],
-   "reached": {},
+   "evidence": [
+    {
+     "date": "2026-12-07",
+     "published": "2026-12-04",
+     "id": "RPHiGyIedfI",
+     "start": 141,
+     "channel": "CNBC Television",
+     "rung": 3,
+     "leans": "for",
+     "note": "Saira Malik noted on CNBC that falling share prices increase pressure on Nvidia leadership following the hearings."
+    }
+   ],
+   "reached": {
+    "3": {
+     "date": "2026-12-04",
+     "channel": "CNBC Television",
+     "title": "Market Open: Stocks Mixed, U.S. Loses Jobs in November, Nvidia Shares Lower",
+     "id": "RPHiGyIedfI"
+    }
+   },
    "travel": {
     "2026-12-05": [
      0,
@@ -361,9 +400,14 @@
      0,
      0,
      0
+    ],
+    "2026-12-07": [
+     0,
+     0,
+     0
     ]
    },
-   "stage": 0
+   "stage": 3
   },
   {
    "id": "jensen-hearing-2",
@@ -390,6 +434,11 @@
      0
     ],
     "2026-12-06": [
+     0,
+     0,
+     0
+    ],
+    "2026-12-07": [
      0,
      0,
      0
@@ -452,12 +501,43 @@
    "The counter reading"
   ]
  },
- "pieces": 17,
- "updated": "2026-12-06",
+ "pieces": 18,
+ "updated": "2026-12-07",
  "considered": [
+  "RPHiGyIedfI",
   "ZPEatG3LNOA"
  ],
  "changes": [
+  {
+   "date": "2026-12-07",
+   "watched": 1,
+   "added": [
+    {
+     "name": "Nvidia shares fall 7 percent following the grueling Capitol Hill testimony",
+     "role": "Saira Malik · Chief Investment Officer, Nuveen",
+     "episode": "Where it ended, and what to follow"
+    }
+   ],
+   "echoed": [
+    {
+     "name": "Former DHS Chief predicts Huang will eventually be forced to resign",
+     "how": "Market sell-offs and intense pressure reinforce predictions that his position at Nvidia is becoming untenable."
+    }
+   ],
+   "dropped": [],
+   "headline": "Nvidia shares dropped 7 percent out of the gate following Jensen Huang's damaging congressional testimony.",
+   "predictions": [
+    {
+     "id": "jensen-hearing-1",
+     "statement": "Jensen Huang will be forced to resign from Nvidia due to security clearance revocation.",
+     "rung": "Mainstream news",
+     "first": true,
+     "leans": "for",
+     "note": "Saira Malik noted on CNBC that falling share prices increase pressure on Nvidia leadership following the hearings."
+    }
+   ],
+   "labour": "No change to who produces what."
+  },
   {
    "date": "2026-12-06",
    "watched": 1,
