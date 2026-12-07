@@ -341,6 +341,10 @@
       {
        "date": "2026-12-06",
        "how": "Mearsheimer reiterates his structural realist claim that China is compelled to seek regional hegemony."
+      },
+      {
+       "date": "2026-12-07",
+       "how": "Reaffirms that China's push for regional dominance follows the structural logic of offensive realism."
       }
      ]
     },
@@ -373,6 +377,21 @@
      "sells": "",
      "note": "",
      "added": "2026-12-06"
+    },
+    {
+     "id": "x_nx4B7wANw",
+     "title": "Mearsheimer's China Projection, and Jeffrey Sachs's Answer",
+     "channel": "Billy Bob",
+     "length": "5:15",
+     "published": "2026-12-05",
+     "name": "Mearsheimer on offensive realism and regional power",
+     "role": "John Mearsheimer · University of Chicago, realist scholar",
+     "why": "It defines offensive realism to explain why rising powers seek regional dominance to guarantee security.",
+     "start": 0,
+     "end": 178,
+     "sells": "",
+     "note": "",
+     "added": "2026-12-07"
     }
    ]
   },
@@ -668,6 +687,12 @@
    "meaning": "A strategy focused on being the sole major power in a specific geographic area to ensure security.",
    "who": "John Mearsheimer",
    "added": "2026-12-06"
+  },
+  {
+   "term": "Offensive realism",
+   "meaning": "The geopolitical theory that great powers must maximize relative power and seek regional hegemony to ensure survival.",
+   "who": "John Mearsheimer",
+   "added": "2026-12-07"
   }
  ],
  "deeper": [
@@ -695,15 +720,37 @@
    "The US is still strongest"
   ]
  },
- "pieces": 38,
- "updated": "2026-12-06",
+ "pieces": 39,
+ "updated": "2026-12-07",
  "considered": [
   "aaXJzzBVzAI",
   "wSn65FYqRS4",
+  "x_nx4B7wANw",
   "xkX-8zoHQEI"
  ],
  "quiet": 0,
  "changes": [
+  {
+   "date": "2026-12-07",
+   "watched": 1,
+   "added": [
+    {
+     "name": "Mearsheimer on offensive realism and regional power",
+     "role": "John Mearsheimer · University of Chicago, realist scholar",
+     "episode": "The political lens: 2026, in date order"
+    }
+   ],
+   "echoed": [
+    {
+     "name": "November: Xi's Monroe Doctrine",
+     "how": "Reaffirms that China's push for regional dominance follows the structural logic of offensive realism."
+    }
+   ],
+   "dropped": [],
+   "headline": "No new events reported today; added earlier analysis detailing Mearsheimer's offensive realism framework.",
+   "predictions": [],
+   "labour": "No change to who produces what."
+  },
   {
    "date": "2026-12-06",
    "watched": 1,
