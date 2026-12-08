@@ -43,7 +43,13 @@
      "start": 371,
      "end": 587,
      "sells": "",
-     "note": ""
+     "note": "",
+     "echo": [
+      {
+       "date": "2026-12-08",
+       "how": "Confirms how falling labor force participation can obscure underlying employment weakness in the headline unemployment rate."
+      }
+     ]
     },
     {
      "id": "yZaXnlp0bxU",
@@ -310,6 +316,36 @@
      "sells": "",
      "note": "",
      "added": "2026-12-07"
+    },
+    {
+     "id": "zOB7NB38yy8",
+     "title": "Jobs Day: Breaking Down the Latest Data",
+     "channel": "Bloomberg Opinion",
+     "length": "33:48",
+     "published": "2026-12-05",
+     "name": "How falling participation rate kept the unemployment rate low",
+     "role": "Kathryn Anne Edwards · Columnist, Bloomberg Opinion",
+     "why": "Explains how a drop in labor force participation prevented the headline unemployment rate from rising despite negative payroll growth.",
+     "start": 346,
+     "end": 409,
+     "sells": "",
+     "note": "",
+     "added": "2026-12-08"
+    },
+    {
+     "id": "zOB7NB38yy8",
+     "title": "Jobs Day: Breaking Down the Latest Data",
+     "channel": "Bloomberg Opinion",
+     "length": "33:48",
+     "published": "2026-12-05",
+     "name": "Transportation and logistics lead November payroll drop",
+     "role": "Jonathan Levin · Columnist, Bloomberg Opinion",
+     "why": "Identifies transportation and logistics as the primary sectors dragging down November nonfarm payrolls.",
+     "start": 675,
+     "end": 768,
+     "sells": "",
+     "note": "",
+     "added": "2026-12-08"
     }
    ]
   }
@@ -368,6 +404,12 @@
    "meaning": "Seasonal employment added by retailers and logistics firms late in the year to handle elevated holiday demand.",
    "who": "Daniel Zhao",
    "added": "2026-12-07"
+  },
+  {
+   "term": "Participation rate drop",
+   "meaning": "A decrease in the percentage of the working-age population employed or actively looking for work, which can mechanically lower the headline unemployment rate.",
+   "who": "Kathryn Anne Edwards",
+   "added": "2026-12-08"
   }
  ],
  "predictions": [
@@ -390,13 +432,30 @@
     "fed odds",
     "rate hike"
    ],
-   "evidence": [],
+   "evidence": [
+    {
+     "date": "2026-12-08",
+     "published": "2026-12-05",
+     "id": "zOB7NB38yy8",
+     "start": 522,
+     "channel": "Bloomberg Opinion",
+     "rung": 2,
+     "leans": "against",
+     "note": "Jonathan Levin details market reactions and shifting Fed interest rate expectations after the sudden 6,000 payroll drop."
+    }
+   ],
    "reached": {
     "1": {
      "date": "2026-12-05",
      "channel": "Future Macro",
      "title": "Payrolls Fell. Traders Still Expect a Fed Hike Next Week.",
      "id": "q_gOnkfk56c"
+    },
+    "2": {
+     "date": "2026-12-05",
+     "channel": "Bloomberg Opinion",
+     "title": "Jobs Day: Breaking Down the Latest Data",
+     "id": "zOB7NB38yy8"
     }
    },
    "travel": {
@@ -404,9 +463,14 @@
      5,
      0,
      0
+    ],
+    "2026-12-08": [
+     0,
+     0,
+     0
     ]
    },
-   "stage": 1
+   "stage": 2
   },
   {
    "series": "us-payrolls",
@@ -467,6 +531,11 @@
      41,
      4,
      2
+    ],
+    "2026-12-08": [
+     0,
+     0,
+     0
     ]
    },
    "stage": 3
@@ -488,13 +557,30 @@
     "jobless rate",
     "unemployment"
    ],
-   "evidence": [],
+   "evidence": [
+    {
+     "date": "2026-12-08",
+     "published": "2026-12-05",
+     "id": "zOB7NB38yy8",
+     "start": 346,
+     "channel": "Bloomberg Opinion",
+     "rung": 2,
+     "leans": "for",
+     "note": "Kathryn Anne Edwards notes that labor force participation fell slightly, keeping the unemployment rate low for now despite job losses."
+    }
+   ],
    "reached": {
     "1": {
      "date": "2026-12-05",
      "channel": "Signal Desk US",
      "title": "November Jobs Report: US Lost 6,000 Jobs, Yet Unemployment Fell to 4.0%. What the Data Says",
      "id": "kbhzcmN6cXU"
+    },
+    "2": {
+     "date": "2026-12-05",
+     "channel": "Bloomberg Opinion",
+     "title": "Jobs Day: Breaking Down the Latest Data",
+     "id": "zOB7NB38yy8"
     }
    },
    "travel": {
@@ -502,9 +588,14 @@
      11,
      0,
      0
+    ],
+    "2026-12-08": [
+     0,
+     0,
+     0
     ]
    },
-   "stage": 1
+   "stage": 2
   }
  ],
  "debate": {
@@ -514,13 +605,57 @@
    "Noise"
   ]
  },
- "pieces": 19,
- "updated": "2026-12-07",
+ "pieces": 21,
+ "updated": "2026-12-08",
  "considered": [
-  "AMeSGz7kxdI"
+  "AMeSGz7kxdI",
+  "zOB7NB38yy8"
  ],
  "quiet": 0,
  "changes": [
+  {
+   "date": "2026-12-08",
+   "watched": 1,
+   "added": [
+    {
+     "name": "How falling participation rate kept the unemployment rate low",
+     "role": "Kathryn Anne Edwards · Columnist, Bloomberg Opinion",
+     "episode": "November 2026: payrolls fall 6,000, 90,000 expected"
+    },
+    {
+     "name": "Transportation and logistics lead November payroll drop",
+     "role": "Jonathan Levin · Columnist, Bloomberg Opinion",
+     "episode": "November 2026: payrolls fall 6,000, 90,000 expected"
+    }
+   ],
+   "echoed": [
+    {
+     "name": "Why the unemployment rate can be misleading",
+     "how": "Confirms how falling labor force participation can obscure underlying employment weakness in the headline unemployment rate."
+    }
+   ],
+   "dropped": [],
+   "headline": "Added 5 December Bloomberg analysis examining sector weakness in transportation and how falling participation masked unemployment pressure.",
+   "predictions": [
+    {
+     "id": "jobs-unemp-up",
+     "statement": "The unemployment rate in the December report is above November's 4.0%.",
+     "rung": "Financial press",
+     "first": true,
+     "leans": "for",
+     "note": "Kathryn Anne Edwards notes that labor force participation fell slightly, keeping the unemployment rate low for now despite job losses."
+    },
+    {
+     "id": "jobs-fed-dec",
+     "statement": "The Fed still raises rates on 9 December, despite November's payroll drop.",
+     "rung": "Financial press",
+     "first": true,
+     "leans": "against",
+     "note": "Jonathan Levin details market reactions and shifting Fed interest rate expectations after the sudden 6,000 payroll drop."
+    }
+   ],
+   "labour": "Transportation and logistics payrolls contracted while professional services grew, altering sector-level employment distribution."
+  },
   {
    "date": "2026-12-07",
    "watched": 1,
