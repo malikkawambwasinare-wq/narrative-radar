@@ -852,6 +852,46 @@
      "military"
     ]
    ]
+  },
+  {
+   "id": "quantum-priority",
+   "kind": "story",
+   "name": "Quantum computing: from lab curiosity to national priority",
+   "line": "Quantum computing headlines: breakthroughs and doubts, DOE and the executive orders, Q-Day and post-quantum encryption, the US-China race.",
+   "cat": "tech",
+   "queries": [
+    "quantum computing",
+    "quantum computer breakthrough",
+    "post-quantum cryptography",
+    "quantum executive order",
+    "quantum China race"
+   ],
+   "match": [
+    [
+     "quantum",
+     "qubit",
+     "qubits"
+    ],
+    [
+     "computer",
+     "computing",
+     "chip",
+     "encryption",
+     "cryptography",
+     "q-day",
+     "doe",
+     "race",
+     "china",
+     "breakthrough",
+     "error",
+     "ibm",
+     "google",
+     "microsoft",
+     "ionq",
+     "nsa",
+     "executive order"
+    ]
+   ]
   }
  ]
 }
