@@ -7,7 +7,7 @@
  "shelf": true,
  "name": "Expanding consciousness: when intelligence and strength become products",
  "stance": "Tracked",
- "status": "Musk frames SpaceX, xAI, Neuralink and Optimus as one mission: expand the scope and scale of consciousness. The arc: from technology that sold people (attention, data) to technology that sells intelligence (AI by the token) and strength (humanoid robots). Builders say abundance and optional work within 10-15 years; critics (Acemoglu, Harari, Zuboff) ask who owns it and point out productivity hasn't moved yet. Tracked daily.",
+ "status": "Musk frames SpaceX, xAI, Neuralink and Optimus as one mission: expand the scope and scale of consciousness. The arc: from technology that sold people (attention, data) to technology that sells intelligence (AI by the token) and strength (humanoid robots). Humanoid deployment has now reached the factory floor at BMW via labor-rental models. Builders say abundance and optional work within 10-15 years; critics point out productivity hasn't moved yet. Tracked daily.",
  "claim": "Technology is moving from selling people to manufacturing what people were: their intelligence and their strength.",
  "born": 2019,
  "watched": 20,
@@ -43,7 +43,13 @@
      "start": 2,
      "end": 18,
      "sells": "",
-     "note": ""
+     "note": "",
+     "echo": [
+      {
+       "date": "2026-12-08",
+       "how": "Shows that physical labor is now being sold as a metered utility exactly as Altman predicted for intelligence."
+      }
+     ]
     },
     {
      "id": "mP-TyDeVoUU",
@@ -337,21 +343,13 @@
      "start": 180,
      "end": 394,
      "sells": "",
-     "note": ""
-    },
-    {
-     "id": "Eu5mYMavctM",
-     "title": "Introducing Figure 03",
-     "channel": "Figure",
-     "length": "6:20",
-     "published": "2025-10-09",
-     "name": "Figure 03: the product, demonstrated",
-     "role": "Figure · company demonstration",
-     "why": "What the product looks like.",
-     "start": 25,
-     "end": 153,
-     "sells": "",
-     "note": ""
+     "note": "",
+     "echo": [
+      {
+       "date": "2026-12-08",
+       "how": "Confirms Figure has moved from the prototype scaling phase into active industrial deployment."
+      }
+     ]
     }
    ]
   },
@@ -557,6 +555,18 @@
    "meaning": "AI that decides and changes by itself, not a tool someone uses.",
    "who": "Yuval Noah Harari",
    "added": "2026-12-02"
+  },
+  {
+   "term": "Robot as a Service (RaaS)",
+   "meaning": "A business model where companies rent robotic labor by the hour or shift rather than buying the hardware.",
+   "who": "Narrator",
+   "added": "2026-12-08"
+  },
+  {
+   "term": "Market bridge",
+   "meaning": "The use of the humanoid form to ensure robots are compatible with infrastructure already built for humans.",
+   "who": "Narrator",
+   "added": "2026-12-08"
   }
  ],
  "deeper": [
@@ -592,16 +602,41 @@
    "Power and control"
   ]
  },
- "pieces": 31,
- "updated": "2026-12-07",
+ "pieces": 30,
+ "updated": "2026-12-08",
  "considered": [
   "4ZX-SIze-zg",
+  "BJYq9AXxzLA",
   "dXLQ-xlHd48",
   "eY2BTlBHp8A",
   "tL57en_VGO4"
  ],
- "quiet": 4,
+ "quiet": 0,
  "changes": [
+  {
+   "date": "2026-12-08",
+   "watched": 1,
+   "added": [],
+   "echoed": [
+    {
+     "name": "Scaling humanoid production",
+     "how": "Confirms Figure has moved from the prototype scaling phase into active industrial deployment."
+    },
+    {
+     "name": "\"Intelligence as a utility... people buy it from us on a meter\"",
+     "how": "Shows that physical labor is now being sold as a metered utility exactly as Altman predicted for intelligence."
+    }
+   ],
+   "dropped": [
+    {
+     "name": "Figure 03: the product, demonstrated",
+     "why": "The actual commercial deployment of Figure robots at BMW is a more significant milestone than a company product demonstration."
+    }
+   ],
+   "headline": "No new news published since December 7; adding earlier evidence from December 5 regarding Figure's deployment at BMW and the emergence of robot-as-a-service models.",
+   "predictions": [],
+   "labour": "The deployment of Figure robots at BMW and the rise of rental models shift production from human workers to metered robotic strength in existing industrial environments."
+  },
   {
    "date": "2026-12-07",
    "watched": 1,
@@ -640,5 +675,16 @@
    "headline": "No new videos published since the last update; the story remains focused on the 10-million-robot target and Tesla's $30,000 manufacturing benchmark."
   }
  ],
- "predictions": []
+ "predictions": [],
+ "dropped": [
+  {
+   "id": "Eu5mYMavctM",
+   "start": 25,
+   "name": "Figure 03: the product, demonstrated",
+   "role": "Figure · company demonstration",
+   "channel": "Figure",
+   "dropped": "2026-12-08",
+   "why": "The actual commercial deployment of Figure robots at BMW is a more significant milestone than a company product demonstration."
+  }
+ ]
 }
