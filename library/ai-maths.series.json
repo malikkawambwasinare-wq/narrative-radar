@@ -611,7 +611,13 @@
      "end": 85,
      "sells": "",
      "note": "",
-     "added": "2026-12-03"
+     "added": "2026-12-03",
+     "echo": [
+      {
+       "date": "2026-12-08",
+       "how": "The organization of a global effort to translate Lean code back to traditional proofs confirms Maynard's assessment of the significant gap between machine verification and human understanding."
+      }
+     ]
     }
    ]
   },
@@ -637,6 +643,10 @@
       {
        "date": "2026-12-06",
        "how": "The identification of lattice-based attacks justifies the caution expressed by central banks regarding encryption longevity."
+      },
+      {
+       "date": "2026-12-08",
+       "how": "The report of an NSA crypto alert reinforces the Bank of England's earlier warnings regarding AI's potential to compromise current encryption standards."
       }
      ]
     },
@@ -878,9 +888,10 @@
   ]
  },
  "pieces": 48,
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "considered": [
   "8cWMZTZz0S4",
+  "Aw1xntbjQlw",
   "SJN-5BxWnfc",
   "rDvs8sgwJJ0",
   "sVEcpLAVykg"
@@ -929,8 +940,27 @@
    "added": "2026-12-07"
   }
  ],
- "quiet": 0,
+ "quiet": 1,
  "changes": [
+  {
+   "date": "2026-12-08",
+   "watched": 1,
+   "added": [],
+   "echoed": [
+    {
+     "name": "The Bank of England raises encryption",
+     "how": "The report of an NSA crypto alert reinforces the Bank of England's earlier warnings regarding AI's potential to compromise current encryption standards."
+    },
+    {
+     "name": "Years to understand how Claude solved it",
+     "how": "The organization of a global effort to translate Lean code back to traditional proofs confirms Maynard's assessment of the significant gap between machine verification and human understanding."
+    }
+   ],
+   "dropped": [],
+   "headline": "No new expert testimony was added today; the evening's focus remains on the formal validation of the Riemann Hypothesis and the resulting cryptographic concerns.",
+   "predictions": [],
+   "labour": "No change to who produces what."
+  },
   {
    "date": "2026-12-07",
    "watched": 1,
