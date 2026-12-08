@@ -1,6 +1,137 @@
 {
- "updated": "2026-12-07T13:43:40.445025+00:00",
+ "updated": "2026-12-08T13:46:48.563623+00:00",
  "moments": [
+  {
+   "id": "TGFUb6w1hCo-0",
+   "video": "TGFUb6w1hCo",
+   "channel": "CNBC",
+   "title": "Anthropic And SpaceX IPOs Created Huge Fortunes. Who Benefits Most?",
+   "published": "2026-12-05",
+   "start": 44,
+   "end": 70,
+   "speaker": "Alex Harring",
+   "credential": "Economics Reporter, CNBC",
+   "practises": false,
+   "line": "Anthropic's November IPO was one of the largest in history. Its company priced its shares at $83, with the public offering ultimately generating approximately $93.5 billion in gross proceeds.",
+   "gist": "Anthropic priced its public offering at $83 per share, raising over $93 billion in gross public proceeds.",
+   "kind": "data",
+   "horizon": "today",
+   "tracks": [
+    {
+     "id": "anthropic-ipo",
+     "fit": "yes"
+    },
+    {
+     "id": "co-anthropic",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-08"
+  },
+  {
+   "id": "TGFUb6w1hCo-1",
+   "video": "TGFUb6w1hCo",
+   "channel": "CNBC",
+   "title": "Anthropic And SpaceX IPOs Created Huge Fortunes. Who Benefits Most?",
+   "published": "2026-12-05",
+   "start": 74,
+   "end": 98,
+   "speaker": "Alex Harring",
+   "credential": "Economics Reporter, CNBC",
+   "practises": false,
+   "line": "The seven co-founders' remaining shares and certain equity awards had a combined gross value of roughly $138.9 billion at the $83 IPO price.",
+   "gist": "Anthropic's co-founders retained nearly $139 billion in equity at the IPO price, while the average employee held over $40 million.",
+   "kind": "data",
+   "horizon": "today",
+   "tracks": [
+    {
+     "id": "anthropic-ipo",
+     "fit": "yes"
+    },
+    {
+     "id": "co-anthropic",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-08"
+  },
+  {
+   "id": "TGFUb6w1hCo-2",
+   "video": "TGFUb6w1hCo",
+   "channel": "CNBC",
+   "title": "Anthropic And SpaceX IPOs Created Huge Fortunes. Who Benefits Most?",
+   "published": "2026-12-05",
+   "start": 151,
+   "end": 170,
+   "speaker": "Alex Harring",
+   "credential": "Economics Reporter, CNBC",
+   "practises": false,
+   "line": "Existing shareholders paid a weighted average of $11.49 per share. That's compared with the $83 IPO price.",
+   "gist": "Pre-IPO investors in Anthropic acquired shares at a weighted average price of $11.49 compared to the $83 offering price.",
+   "kind": "data",
+   "horizon": "today",
+   "tracks": [
+    {
+     "id": "anthropic-ipo",
+     "fit": "yes"
+    },
+    {
+     "id": "co-anthropic",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-08"
+  },
+  {
+   "id": "TGFUb6w1hCo-3",
+   "video": "TGFUb6w1hCo",
+   "channel": "CNBC",
+   "title": "Anthropic And SpaceX IPOs Created Huge Fortunes. Who Benefits Most?",
+   "published": "2026-12-05",
+   "start": 175,
+   "end": 211,
+   "speaker": "Alex Harring",
+   "credential": "Economics Reporter, CNBC",
+   "practises": false,
+   "line": "At least 18 public pension funds had investments tied to Anthropic before its IPO, largely through private investment funds.",
+   "gist": "Multiple public pension funds held pre-IPO stakes in Anthropic and will gain more exposure as it joins broad equity indexes.",
+   "kind": "fact",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "anthropic-ipo",
+     "fit": "yes"
+    },
+    {
+     "id": "co-anthropic",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-08"
+  },
+  {
+   "id": "TGFUb6w1hCo-4",
+   "video": "TGFUb6w1hCo",
+   "channel": "CNBC",
+   "title": "Anthropic And SpaceX IPOs Created Huge Fortunes. Who Benefits Most?",
+   "published": "2026-12-05",
+   "start": 283,
+   "end": 299,
+   "speaker": "Alex Harring",
+   "credential": "Economics Reporter, CNBC",
+   "practises": false,
+   "line": "A judge approved a $1.5 billion settlement in July. As a result, Anthropic will pay thousands of authors who claimed that the AI company illegally accessed their books.",
+   "gist": "Anthropic agreed to a $1.5 billion copyright settlement with authors alleging the company trained Claude on pirated books.",
+   "kind": "fact",
+   "horizon": "today",
+   "tracks": [
+    {
+     "id": "co-anthropic",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-08"
+  },
   {
    "id": "ZPEatG3LNOA-0",
    "video": "ZPEatG3LNOA",
