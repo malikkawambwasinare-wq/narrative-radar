@@ -7,7 +7,7 @@
  "shelf": true,
  "name": "The new world order: politics and economics",
  "stance": "Tracked",
- "status": "Leaders and analysts continue to map out the economic and political shifts of the emerging multipolar order, with new focus on reserve asset diversification and BRICS policy implementation.",
+ "status": "Leaders and analysts continue to map out the economic and political shifts of the emerging multipolar order, with new expert focus on the structural resilience of dollar plumbing, digital stablecoin rails, and the reality of reserve asset diversification.",
  "claim": "The US-led order is giving way to a contested, multipolar one; who wins depends on power, money and who the Global South sides with.",
  "born": 2017,
  "watched": 20,
@@ -510,7 +510,13 @@
      "start": 89,
      "end": 204,
      "sells": "",
-     "note": ""
+     "note": "",
+     "echo": [
+      {
+       "date": "2026-12-08",
+       "how": "The new discussion on dollar plumbing and network lock reinforces why reserve currency status allows cheap US borrowing."
+      }
+     ]
     },
     {
      "id": "wjRp5pJjjPg",
@@ -574,6 +580,51 @@
      "sells": "",
      "note": "",
      "added": "2026-12-03"
+    },
+    {
+     "id": "VF-b7vDFr-4",
+     "title": "Why Dollar Dominance Survived Every De-Dollarization Push",
+     "channel": "Foresight On Record",
+     "length": "18:32",
+     "published": "2026-12-05",
+     "name": "Niall Ferguson on the enduring market share of the US dollar",
+     "role": "Niall Ferguson · Historian and Senior Fellow, Hoover Institution",
+     "why": "It brings concrete market share figures to contrast with regular announcements of the dollar's immediate demise.",
+     "start": 0,
+     "end": 198,
+     "sells": "",
+     "note": "",
+     "added": "2026-12-08"
+    },
+    {
+     "id": "VF-b7vDFr-4",
+     "title": "Why Dollar Dominance Survived Every De-Dollarization Push",
+     "channel": "Foresight On Record",
+     "length": "18:32",
+     "published": "2026-12-05",
+     "name": "Brad Setser on China's recycling of its trade surplus",
+     "role": "Brad Setser · Senior Fellow, Council on Foreign Relations",
+     "why": "It explains the hidden mechanics of how China actually handles its massive dollar inflows despite official divestment claims.",
+     "start": 582,
+     "end": 854,
+     "sells": "",
+     "note": "",
+     "added": "2026-12-08"
+    },
+    {
+     "id": "VF-b7vDFr-4",
+     "title": "Why Dollar Dominance Survived Every De-Dollarization Push",
+     "channel": "Foresight On Record",
+     "length": "18:32",
+     "published": "2026-12-05",
+     "name": "Niall Ferguson on stablecoins as a new layer of dollar reach",
+     "role": "Niall Ferguson · Historian and Senior Fellow, Hoover Institution",
+     "why": "It highlights how digital tokens inadvertently expand dollar dominance rather than displace it.",
+     "start": 851,
+     "end": 930,
+     "sells": "",
+     "note": "",
+     "added": "2026-12-08"
     }
    ]
   },
@@ -693,6 +744,24 @@
    "meaning": "The geopolitical theory that great powers must maximize relative power and seek regional hegemony to ensure survival.",
    "who": "John Mearsheimer",
    "added": "2026-12-07"
+  },
+  {
+   "term": "Dollar plumbing",
+   "meaning": "The complex global network of invoicing, clearing, and settlement mechanisms that lock the US dollar into daily international trade.",
+   "who": "Kenneth Rogoff",
+   "added": "2026-12-08"
+  },
+  {
+   "term": "Shadow dollar circuit",
+   "meaning": "The alternative pathways through which surplus nations like China continue to hold and recycle dollar assets without traditional Treasury purchases.",
+   "who": "Brad Setser",
+   "added": "2026-12-08"
+  },
+  {
+   "term": "Stablecoins",
+   "meaning": "Digital tokens pegged to fiat currencies that extend the global reach and distribution of the US dollar on new digital rails.",
+   "who": "Niall Ferguson",
+   "added": "2026-12-08"
   }
  ],
  "deeper": [
@@ -720,9 +789,10 @@
    "The US is still strongest"
   ]
  },
- "pieces": 39,
- "updated": "2026-12-07",
+ "pieces": 42,
+ "updated": "2026-12-08",
  "considered": [
+  "VF-b7vDFr-4",
   "aaXJzzBVzAI",
   "wSn65FYqRS4",
   "x_nx4B7wANw",
@@ -730,6 +800,37 @@
  ],
  "quiet": 0,
  "changes": [
+  {
+   "date": "2026-12-08",
+   "watched": 1,
+   "added": [
+    {
+     "name": "Niall Ferguson on the enduring market share of the US dollar",
+     "role": "Niall Ferguson · Historian and Senior Fellow, Hoover Institution",
+     "episode": "The economic lens: debt, the dollar and BRICS money"
+    },
+    {
+     "name": "Brad Setser on China's recycling of its trade surplus",
+     "role": "Brad Setser · Senior Fellow, Council on Foreign Relations",
+     "episode": "The economic lens: debt, the dollar and BRICS money"
+    },
+    {
+     "name": "Niall Ferguson on stablecoins as a new layer of dollar reach",
+     "role": "Niall Ferguson · Historian and Senior Fellow, Hoover Institution",
+     "episode": "The economic lens: debt, the dollar and BRICS money"
+    }
+   ],
+   "echoed": [
+    {
+     "name": "Reserve currency status allows the US to borrow more at lower rates",
+     "how": "The new discussion on dollar plumbing and network lock reinforces why reserve currency status allows cheap US borrowing."
+    }
+   ],
+   "dropped": [],
+   "headline": "Today's newly published analysis explores the deep structural plumbing and digital token rails that keep the US dollar dominant despite geopolitical attempts to escape it.",
+   "predictions": [],
+   "labour": "No change to who produces what."
+  },
   {
    "date": "2026-12-07",
    "watched": 1,
