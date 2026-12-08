@@ -243,6 +243,63 @@
     "de-dollarization",
     "dedollarization"
    ]
+  },
+  {
+   "series": "quantum-priority",
+   "made": "2026-12-08",
+   "by": "draft for Malik",
+   "id": "q-doe-builder",
+   "statement": "The Department of Energy names who will build its large-scale quantum computer by 30 June 2027.",
+   "decide_by": "2027-06-30",
+   "watch_for": [
+    "DOE contract awards",
+    "Genesis Mission announcements",
+    "IBM, Google, IonQ, Quantinuum bids"
+   ],
+   "keywords": [
+    "doe quantum",
+    "genesis mission",
+    "fault-tolerant",
+    "quantum computer contract"
+   ]
+  },
+  {
+   "series": "quantum-priority",
+   "made": "2026-12-08",
+   "by": "draft for Malik",
+   "id": "q-useful-2027",
+   "statement": "By the end of 2027 a quantum computer solves a useful problem faster than any classical computer, and leading skeptics accept it.",
+   "decide_by": "2027-12-31",
+   "watch_for": [
+    "claims of 'quantum advantage' on real problems",
+    "Scott Aaronson and Sabine Hossenfelder's reactions",
+    "classical rebuttals"
+   ],
+   "keywords": [
+    "quantum advantage",
+    "quantum supremacy",
+    "breakthrough",
+    "logical qubits"
+   ]
+  },
+  {
+   "series": "quantum-priority",
+   "made": "2026-12-08",
+   "by": "draft for Malik",
+   "id": "q-no-break-2028",
+   "statement": "No public demonstration of a quantum computer breaking real-world encryption before 2029.",
+   "decide_by": "2028-12-31",
+   "watch_for": [
+    "Q-Day estimates moving",
+    "NSA and NIST deadlines",
+    "bitcoin and bank encryption warnings"
+   ],
+   "keywords": [
+    "q-day",
+    "break encryption",
+    "rsa",
+    "post-quantum"
+   ]
   }
  ]
 }
