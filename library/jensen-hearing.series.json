@@ -142,6 +142,21 @@
      "sells": "",
      "note": "",
      "verdict": "Dodged"
+    },
+    {
+     "id": "kha0A5qXsCo",
+     "title": "I didn't give sensitive information to Alice Huang: Nvidia CEO",
+     "channel": "CNN",
+     "length": "9:56",
+     "published": "2026-12-01",
+     "name": "Huang's legal wording crafted for national security",
+     "role": "Alyssa Farah Griffin · Political Analyst and Former White House Director of Strategic Communications",
+     "why": "It analyzes the precise legal framing Huang used in his testimony regarding his national security duties.",
+     "start": 142,
+     "end": 328,
+     "sells": "",
+     "note": "",
+     "added": "2026-12-08"
     }
    ]
   },
@@ -177,7 +192,28 @@
      "end": 183,
      "sells": "",
      "note": "",
-     "verdict": "Answered"
+     "verdict": "Answered",
+     "echo": [
+      {
+       "date": "2026-12-08",
+       "how": "President Trump's public acceptance of Huang's statement confirms the political dynamics surrounding executive intervention."
+      }
+     ]
+    },
+    {
+     "id": "kha0A5qXsCo",
+     "title": "I didn't give sensitive information to Alice Huang: Nvidia CEO",
+     "channel": "CNN",
+     "length": "9:56",
+     "published": "2026-12-01",
+     "name": "Trump accepts Huang's explanation on chip diversion",
+     "role": "Donald Trump · President of the United States",
+     "why": "It brings the President's direct reaction to Huang's prepared congressional statement into the record.",
+     "start": 117,
+     "end": 144,
+     "sells": "",
+     "note": "",
+     "added": "2026-12-08"
     }
    ]
   },
@@ -214,6 +250,21 @@
      "sells": "",
      "note": "",
      "verdict": "Dodged"
+    },
+    {
+     "id": "kha0A5qXsCo",
+     "title": "I didn't give sensitive information to Alice Huang: Nvidia CEO",
+     "channel": "CNN",
+     "length": "9:56",
+     "published": "2026-12-01",
+     "name": "Corporate compliance under fire for evasive answers",
+     "role": "Cari Champion · Media Host and Political Commentator",
+     "why": "It highlights critics' demands for complete transparency over standard congressional deflections.",
+     "start": 326,
+     "end": 390,
+     "sells": "",
+     "note": "",
+     "added": "2026-12-08"
     }
    ]
   },
@@ -351,6 +402,12 @@
    "meaning": "Firms developing AI models whose neural network weights are released publicly, requiring heavy compute clusters to train.",
    "who": "Michael Lee",
    "added": "2026-12-06"
+  },
+  {
+   "term": "defensive briefing",
+   "meaning": "A security briefing given by intelligence agencies to warn an individual about potential targeting or compromise by foreign intelligence.",
+   "who": "Sen. Jack Reed",
+   "added": "2026-12-08"
   }
  ],
  "predictions": [
@@ -371,6 +428,16 @@
     "clearance"
    ],
    "evidence": [
+    {
+     "date": "2026-12-08",
+     "published": "2026-12-01",
+     "id": "kha0A5qXsCo",
+     "start": 142,
+     "channel": "CNN",
+     "rung": 3,
+     "leans": "unclear",
+     "note": "Alyssa Farah Griffin noted that Huang's carefully crafted wording addresses national security duties, keeping the focus on his clearance."
+    },
     {
      "date": "2026-12-07",
      "published": "2026-12-04",
@@ -405,6 +472,11 @@
      0,
      0,
      0
+    ],
+    "2026-12-08": [
+     0,
+     0,
+     0
     ]
    },
    "stage": 3
@@ -425,8 +497,26 @@
     "testify",
     "subpoena"
    ],
-   "evidence": [],
-   "reached": {},
+   "evidence": [
+    {
+     "date": "2026-12-08",
+     "published": "2026-12-01",
+     "id": "kha0A5qXsCo",
+     "start": 326,
+     "channel": "CNN",
+     "rung": 3,
+     "leans": "for",
+     "note": "Cari Champion emphasized that Nvidia's board and compliance structure must face direct scrutiny over CEO oversight."
+    }
+   ],
+   "reached": {
+    "3": {
+     "date": "2026-12-01",
+     "channel": "CNN",
+     "title": "I didn't give sensitive information to Alice Huang: Nvidia CEO",
+     "id": "kha0A5qXsCo"
+    }
+   },
    "travel": {
     "2026-12-05": [
      0,
@@ -442,9 +532,14 @@
      0,
      0,
      0
+    ],
+    "2026-12-08": [
+     0,
+     0,
+     0
     ]
    },
-   "stage": 0
+   "stage": 3
   }
  ],
  "concerns": [
@@ -501,13 +596,62 @@
    "The counter reading"
   ]
  },
- "pieces": 18,
- "updated": "2026-12-07",
+ "pieces": 21,
+ "updated": "2026-12-08",
  "considered": [
   "RPHiGyIedfI",
-  "ZPEatG3LNOA"
+  "ZPEatG3LNOA",
+  "kha0A5qXsCo"
  ],
  "changes": [
+  {
+   "date": "2026-12-08",
+   "watched": 1,
+   "added": [
+    {
+     "name": "Trump accepts Huang's explanation on chip diversion",
+     "role": "Donald Trump · President of the United States",
+     "episode": "Did the President expect favors for interfering in his reinstatement?"
+    },
+    {
+     "name": "Huang's legal wording crafted for national security",
+     "role": "Alyssa Farah Griffin · Political Analyst and Former White House Director of Strategic Communications",
+     "episode": "Why was the affair omitted from his security clearance documentation?"
+    },
+    {
+     "name": "Corporate compliance under fire for evasive answers",
+     "role": "Cari Champion · Media Host and Political Commentator",
+     "episode": "Has the Nvidia board failed in its oversight of the CEO?"
+    }
+   ],
+   "echoed": [
+    {
+     "name": "The president called me to ask about my family",
+     "how": "President Trump's public acceptance of Huang's statement confirms the political dynamics surrounding executive intervention."
+    }
+   ],
+   "dropped": [],
+   "headline": "President Trump accepts Jensen Huang's opening statement while analysts parse his careful legal wording.",
+   "predictions": [
+    {
+     "id": "jensen-hearing-1",
+     "statement": "Jensen Huang will be forced to resign from Nvidia due to security clearance revocation.",
+     "rung": "Mainstream news",
+     "first": false,
+     "leans": "unclear",
+     "note": "Alyssa Farah Griffin noted that Huang's carefully crafted wording addresses national security duties, keeping the focus on his clearance."
+    },
+    {
+     "id": "jensen-hearing-2",
+     "statement": "Nvidia board members will testify publicly about failure of CEO oversight.",
+     "rung": "Mainstream news",
+     "first": true,
+     "leans": "for",
+     "note": "Cari Champion emphasized that Nvidia's board and compliance structure must face direct scrutiny over CEO oversight."
+    }
+   ],
+   "labour": "No change to who produces what."
+  },
   {
    "date": "2026-12-07",
    "watched": 1,
