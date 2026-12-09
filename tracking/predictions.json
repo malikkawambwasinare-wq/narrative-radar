@@ -300,6 +300,63 @@
     "rsa",
     "post-quantum"
    ]
+  },
+  {
+   "series": "always-on-market",
+   "made": "2026-12-09",
+   "by": "draft for Malik",
+   "id": "aom-night-crash",
+   "statement": "A flash crash or trading halt in the overnight session hits a major US stock or ETF by 30 June 2027.",
+   "decide_by": "2027-06-30",
+   "watch_for": [
+    "overnight price spikes on earnings or news",
+    "halts outside regular hours",
+    "broker complaints about overnight fills"
+   ],
+   "keywords": [
+    "overnight",
+    "flash crash",
+    "trading halt",
+    "after hours"
+   ]
+  },
+  {
+   "series": "always-on-market",
+   "made": "2026-12-09",
+   "by": "draft for Malik",
+   "id": "aom-exchange-attack",
+   "statement": "A cyberattack blamed on state or AI-driven hackers disrupts a US exchange or major broker by the end of 2027.",
+   "decide_by": "2027-12-31",
+   "watch_for": [
+    "FBI and CISA warnings",
+    "AI hacking tools in the wild",
+    "outages first called 'technical'"
+   ],
+   "keywords": [
+    "cyberattack",
+    "hack",
+    "exchange outage",
+    "broker outage"
+   ]
+  },
+  {
+   "series": "always-on-market",
+   "made": "2026-12-09",
+   "by": "draft for Malik",
+   "id": "aom-volume-3pct",
+   "statement": "Overnight trading passes 3% of total US share volume by the end of 2027.",
+   "decide_by": "2027-12-31",
+   "watch_for": [
+    "monthly overnight volume figures",
+    "brokers adding 23/5",
+    "Asian investors' activity"
+   ],
+   "keywords": [
+    "overnight trading",
+    "23-hour",
+    "24-hour trading",
+    "overnight volume"
+   ]
   }
  ]
 }
