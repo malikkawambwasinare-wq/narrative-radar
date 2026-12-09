@@ -7,7 +7,7 @@
  "shelf": true,
  "name": "Expanding consciousness: when intelligence and strength become products",
  "stance": "Tracked",
- "status": "Musk frames SpaceX, xAI, Neuralink and Optimus as one mission: expand the scope and scale of consciousness. The arc: from technology that sold people (attention, data) to technology that sells intelligence (AI by the token) and strength (humanoid robots). Humanoid deployment has now reached the factory floor at BMW via labor-rental models. Builders say abundance and optional work within 10-15 years; critics point out productivity hasn't moved yet. Tracked daily.",
+ "status": "Musk frames SpaceX, xAI, Neuralink and Optimus as one mission: expand the scope and scale of consciousness. The arc: from technology that sold people (attention, data) to technology that sells intelligence (AI by the token) and strength (humanoid robots). Tesla has now transitioned its Optimus Gen 4 robots to active factory roles using internal AI5 chips. Builders say abundance and optional work within 10-15 years; critics point out productivity hasn't moved yet.",
  "claim": "Technology is moving from selling people to manufacturing what people were: their intelligence and their strength.",
  "born": 2019,
  "watched": 20,
@@ -301,7 +301,13 @@
      "start": 0,
      "end": 46,
      "sells": "",
-     "note": ""
+     "note": "",
+     "echo": [
+      {
+       "date": "2026-12-09",
+       "how": "The release of Gen 4 hardware confirms the transition from research to a viable commercial product."
+      }
+     ]
     },
     {
      "id": "rEh06X4YMwk",
@@ -348,6 +354,10 @@
       {
        "date": "2026-12-08",
        "how": "Confirms Figure has moved from the prototype scaling phase into active industrial deployment."
+      },
+      {
+       "date": "2026-12-09",
+       "how": "Actual factory deployment validates the path toward scaling humanoid production for GDP-level impact."
       }
      ]
     }
@@ -567,6 +577,18 @@
    "meaning": "The use of the humanoid form to ensure robots are compatible with infrastructure already built for humans.",
    "who": "Narrator",
    "added": "2026-12-08"
+  },
+  {
+   "term": "22 Degrees of Freedom",
+   "meaning": "The number of independent joints in the new Optimus hand, allowing for human-level dexterity.",
+   "who": "Narrator",
+   "added": "2026-12-09"
+  },
+  {
+   "term": "AI5 Chip",
+   "meaning": "Tesla's proprietary computer hardware designed specifically to power the neural networks in Optimus.",
+   "who": "Narrator",
+   "added": "2026-12-09"
   }
  ],
  "deeper": [
@@ -603,16 +625,36 @@
   ]
  },
  "pieces": 30,
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "considered": [
   "4ZX-SIze-zg",
   "BJYq9AXxzLA",
+  "DkF9BjoAiqk",
   "dXLQ-xlHd48",
   "eY2BTlBHp8A",
   "tL57en_VGO4"
  ],
- "quiet": 0,
+ "quiet": 1,
  "changes": [
+  {
+   "date": "2026-12-09",
+   "watched": 1,
+   "added": [],
+   "echoed": [
+    {
+     "name": "\"Humanoid robots will be the biggest product ever\"",
+     "how": "The release of Gen 4 hardware confirms the transition from research to a viable commercial product."
+    },
+    {
+     "name": "Scaling humanoid production",
+     "how": "Actual factory deployment validates the path toward scaling humanoid production for GDP-level impact."
+    }
+   ],
+   "dropped": [],
+   "headline": "No new developments since 2026-12-08; adding hardware specifications and factory deployment status for Tesla's Gen 4 Optimus.",
+   "predictions": [],
+   "labour": "No change to who produces what, though the move of Gen 4 robots into active factory roles signals a shift toward automated labor production."
+  },
   {
    "date": "2026-12-08",
    "watched": 1,
