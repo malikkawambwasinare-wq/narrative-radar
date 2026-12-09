@@ -888,10 +888,11 @@
   ]
  },
  "pieces": 48,
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "considered": [
   "8cWMZTZz0S4",
   "Aw1xntbjQlw",
+  "M9s_8i7f46c",
   "SJN-5BxWnfc",
   "rDvs8sgwJJ0",
   "sVEcpLAVykg"
@@ -940,8 +941,18 @@
    "added": "2026-12-07"
   }
  ],
- "quiet": 1,
+ "quiet": 2,
  "changes": [
+  {
+   "date": "2026-12-09",
+   "watched": 1,
+   "added": [],
+   "echoed": [],
+   "dropped": [],
+   "headline": "Nothing changed today: secondary commentary published on December 5 adds no new facts or authoritative voices to the story.",
+   "predictions": [],
+   "labour": "No change to who produces what."
+  },
   {
    "date": "2026-12-08",
    "watched": 1,
