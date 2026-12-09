@@ -1,0 +1,23 @@
+{"note": "Narratives that are related. A daily update that finds news mattering to a linked narrative adds it to that narrative's Now section too. Edit freely.",
+ "links": [
+  {"a": "always-on-market", "b": "ai-dark-side-hacking", "why": "A market open 23 hours meets attackers armed with AI who never sleep"},
+  {"a": "always-on-market", "b": "nvidia-chips-china", "why": "Chips allegedly used to train cyberattacks; the overnight market is a target"},
+  {"a": "always-on-market", "b": "us-payrolls", "why": "Who works the night shift: thinner human cover, more automated monitoring"},
+  {"a": "ai-dark-side-hacking", "b": "nvidia-chips-china", "why": "Diverted AI chips and state hackers"},
+  {"a": "ai-dark-side-hacking", "b": "quantum-priority", "why": "Q-Day and the switch to quantum-proof encryption"},
+  {"a": "ai-dark-side-hacking", "b": "russia-turn", "why": "Russian sabotage and cyber attacks in Europe (MI6, Dec 2026)"},
+  {"a": "jensen-hearing", "b": "nvidia-chips-china", "why": "The CEO questioned over the chips that reached China"},
+  {"a": "jensen-hearing", "b": "china-power", "why": "Export controls and Chinese influence operations"},
+  {"a": "china-power", "b": "nvidia-chips-china", "why": "Chips, export controls and China's AI"},
+  {"a": "china-power", "b": "quantum-priority", "why": "The US-China technology race"},
+  {"a": "china-power", "b": "new-world-order", "why": "The rise of China in a multipolar order"},
+  {"a": "russia-turn", "b": "new-world-order", "why": "Russia's place in the new order"},
+  {"a": "russia-turn", "b": "china-power", "why": "The China-Russia axis and the Shenzhen summit"},
+  {"a": "fed-chair-tone", "b": "us-payrolls", "why": "The jobs report is the Fed's main reading of the labour market"},
+  {"a": "fed-chair-tone", "b": "usdjpy-voices", "why": "US rates drive the dollar-yen"},
+  {"a": "usdjpy-voices", "b": "elsa-lignos-voice", "why": "She is an FX strategist; the dollar and the yen are her subject"},
+  {"a": "france-budget", "b": "elsa-lignos-voice", "why": "She read France's budget fight through the euro"},
+  {"a": "us-payrolls", "b": "labour-first", "why": "The jobs report is the labour-first lens in numbers"},
+  {"a": "ai-maths", "b": "musk-consciousness", "why": "AI turning intelligence into a product"},
+  {"a": "ai-maths", "b": "quantum-priority", "why": "The frontier of computing and what it unlocks"}
+ ]}
