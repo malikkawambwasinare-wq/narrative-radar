@@ -721,16 +721,27 @@
   ]
  },
  "pieces": 37,
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "considered": [
   "A3vQNI4vrkQ",
   "P1a6LmkraPE",
+  "RJgYGj1APUw",
   "VoEswspcAZI",
   "bjPIHvmvHx8",
   "zWlrvZTFSKg"
  ],
- "quiet": 1,
+ "quiet": 2,
  "changes": [
+  {
+   "date": "2026-12-09",
+   "watched": 1,
+   "added": [],
+   "echoed": [],
+   "dropped": [],
+   "headline": "Nothing changed today: no new news was published, and an earlier explainer from 4 December adds no new reporting.",
+   "predictions": [],
+   "labour": "No change to who produces what."
+  },
   {
    "date": "2026-12-08",
    "watched": 1,
