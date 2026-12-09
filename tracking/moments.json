@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T13:46:48.563623+00:00",
+ "updated": "2026-12-09T14:35:51.023298+00:00",
  "moments": [
   {
    "id": "TGFUb6w1hCo-0",
@@ -131,6 +131,221 @@
     }
    ],
    "found": "2026-12-08"
+  },
+  {
+   "id": "SDPOgD1yZ4M-0",
+   "video": "SDPOgD1yZ4M",
+   "channel": "Onn TV Uncovered",
+   "title": "Vizio Before Walmart vs Vizio After Walmart – An Honest Home-Screen Comparison",
+   "published": "2026-12-04",
+   "start": 145,
+   "end": 193,
+   "speaker": "Dana",
+   "credential": "host, Onn TV Uncovered",
+   "practises": false,
+   "line": "CNBC called it a bid to grow Walmart's high-margin ad business.",
+   "gist": "Walmart acquired TV maker Vizio for $2.3 billion primarily to expand its retail advertising arm, Walmart Connect.",
+   "kind": "explanation",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "co-walmart",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-09"
+  },
+  {
+   "id": "SDPOgD1yZ4M-1",
+   "video": "SDPOgD1yZ4M",
+   "channel": "Onn TV Uncovered",
+   "title": "Vizio Before Walmart vs Vizio After Walmart – An Honest Home-Screen Comparison",
+   "published": "2026-12-04",
+   "start": 935,
+   "end": 979,
+   "speaker": "Dana",
+   "credential": "host, Onn TV Uncovered",
+   "practises": false,
+   "line": "Walmart paid about $2.3 billion. Divide that by 18 and a half million active accounts, and you get roughly $124 per account.",
+   "gist": "Walmart paid roughly $124 per active TV account, planning to speed up monetization by linking in-store shopping data to television screens.",
+   "kind": "explanation",
+   "horizon": "years",
+   "tracks": [
+    {
+     "id": "co-walmart",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-09"
+  },
+  {
+   "id": "SDPOgD1yZ4M-2",
+   "video": "SDPOgD1yZ4M",
+   "channel": "Onn TV Uncovered",
+   "title": "Vizio Before Walmart vs Vizio After Walmart – An Honest Home-Screen Comparison",
+   "published": "2026-12-04",
+   "start": 978,
+   "end": 1020,
+   "speaker": "Dana",
+   "credential": "host, Onn TV Uncovered",
+   "practises": false,
+   "line": "For the fiscal year that ended January 31st, 2026, Walmart's global advertising business grew 46%, to about $6.4 billion.",
+   "gist": "Walmart's global ad business expanded 46% to about $6.4 billion in fiscal 2026, driven by rapid gains in connected TV ads.",
+   "kind": "data",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "co-walmart",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-09"
+  },
+  {
+   "id": "SDPOgD1yZ4M-3",
+   "video": "SDPOgD1yZ4M",
+   "channel": "Onn TV Uncovered",
+   "title": "Vizio Before Walmart vs Vizio After Walmart – An Honest Home-Screen Comparison",
+   "published": "2026-12-04",
+   "start": 1022,
+   "end": 1041,
+   "speaker": "Dana",
+   "credential": "host, Onn TV Uncovered",
+   "practises": false,
+   "line": "Walmart records its ad money either as sales, or as a reduction to the cost of what it sells, depending on the arrangement.",
+   "gist": "Walmart's accounting can treat advertising revenue as a reduction in inventory costs, directly subsidizing low shelf prices for shoppers.",
+   "kind": "explanation",
+   "horizon": "years",
+   "tracks": [
+    {
+     "id": "co-walmart",
+     "fit": "yes"
+    },
+    {
+     "id": "idea-customer",
+     "fit": "partly"
+    }
+   ],
+   "found": "2026-12-09"
+  },
+  {
+   "id": "MGO0h1vaPrM-0",
+   "video": "MGO0h1vaPrM",
+   "channel": "Top News Channel — Insurance, Tax & Markets",
+   "title": "Dell Doubles Revenue and Shares Still Fall, Walmart & Best Buy Raise Forecasts & a $129M AI CEO Scam",
+   "published": "2026-12-04",
+   "start": 88,
+   "end": 101,
+   "speaker": "News anchor",
+   "credential": "",
+   "practises": false,
+   "line": "Dell booked $60.2 billion of new AI server orders in the quarter, the second straight quarter above 60 billion, and ended the quarter with a record backlog of $132.3 billion",
+   "gist": "Dell booked $60.2 billion of new AI server orders in the quarter, bringing its order backlog to a record $132.3 billion.",
+   "kind": "data",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "idea-demand",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-09"
+  },
+  {
+   "id": "MGO0h1vaPrM-1",
+   "video": "MGO0h1vaPrM",
+   "channel": "Top News Channel — Insurance, Tax & Markets",
+   "title": "Dell Doubles Revenue and Shares Still Fall, Walmart & Best Buy Raise Forecasts & a $129M AI CEO Scam",
+   "published": "2026-12-04",
+   "start": 168,
+   "end": 181,
+   "speaker": "News anchor",
+   "credential": "",
+   "practises": false,
+   "line": "Chief Operating Officer Jeff Clarke pushed back on the earnings call, saying demand, quote, 'has not slowed down,' and that the gap between demand and supply will widen in 2027.",
+   "gist": "Dell COO Jeff Clarke stated that AI server demand has not slowed down and projected that supply shortages will widen further in 2027.",
+   "kind": "view",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "idea-demand",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-09"
+  },
+  {
+   "id": "MGO0h1vaPrM-2",
+   "video": "MGO0h1vaPrM",
+   "channel": "Top News Channel — Insurance, Tax & Markets",
+   "title": "Dell Doubles Revenue and Shares Still Fall, Walmart & Best Buy Raise Forecasts & a $129M AI CEO Scam",
+   "published": "2026-12-04",
+   "start": 193,
+   "end": 208,
+   "speaker": "News anchor",
+   "credential": "",
+   "practises": false,
+   "line": "On November 19th, the world's largest retailer reported third-quarter revenue of $188.8 billion, up 5.2% from a year ago, beating the $187.4 billion analysts expected.",
+   "gist": "Walmart beat third-quarter revenue forecasts with $188.8 billion in net sales, an increase of 5.2% over the previous year.",
+   "kind": "data",
+   "horizon": "today",
+   "tracks": [
+    {
+     "id": "co-walmart",
+     "fit": "yes"
+    },
+    {
+     "id": "idea-customer",
+     "fit": "partly"
+    }
+   ],
+   "found": "2026-12-09"
+  },
+  {
+   "id": "MGO0h1vaPrM-3",
+   "video": "MGO0h1vaPrM",
+   "channel": "Top News Channel — Insurance, Tax & Markets",
+   "title": "Dell Doubles Revenue and Shares Still Fall, Walmart & Best Buy Raise Forecasts & a $129M AI CEO Scam",
+   "published": "2026-12-04",
+   "start": 231,
+   "end": 245,
+   "speaker": "News anchor",
+   "credential": "",
+   "practises": false,
+   "line": "The company raised its full-year guidance, sales now expected to grow 4.9% to 5.2%, and adjusted earnings per share of $2.84 to $2.89.",
+   "gist": "Walmart upgraded its full-year guidance, anticipating net sales growth between 4.9% and 5.2%.",
+   "kind": "data",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "co-walmart",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-09"
+  },
+  {
+   "id": "MGO0h1vaPrM-4",
+   "video": "MGO0h1vaPrM",
+   "channel": "Top News Channel — Insurance, Tax & Markets",
+   "title": "Dell Doubles Revenue and Shares Still Fall, Walmart & Best Buy Raise Forecasts & a $129M AI CEO Scam",
+   "published": "2026-12-04",
+   "start": 372,
+   "end": 384,
+   "speaker": "News anchor",
+   "credential": "",
+   "practises": false,
+   "line": "Then the conspirators called an accounting employee, using AI to copy the chief executive's voice and at times the face, on phone and video calls, and told the employee a sensitive transaction needed to be paid urgently.",
+   "gist": "Criminals utilized AI voice and video cloning of chief executives to trick corporate accounting employees into sending unauthorized wire transfers.",
+   "kind": "fact",
+   "horizon": "today",
+   "tracks": [
+    {
+     "id": "ai-cyber",
+     "fit": "partly"
+    }
+   ],
+   "found": "2026-12-09"
   },
   {
    "id": "ZPEatG3LNOA-0",
@@ -1034,6 +1249,369 @@
    "found": "2026-12-04"
   },
   {
+   "id": "7phGBfZa0CE-0",
+   "video": "7phGBfZa0CE",
+   "channel": "BNN Bloomberg",
+   "title": "Anthropic CEO warns of AI safety risks",
+   "published": "2026-11-30",
+   "start": 30,
+   "end": 67,
+   "speaker": "Stuart Kaiser",
+   "credential": "Head of Equity Trading Strategy, Citi Global Markets",
+   "practises": true,
+   "line": "I think what's holding Nvidia back is just kind of the overhang from the uncertainty around, you know, their revenues on a go-forward basis.",
+   "gist": "Nvidia is lagging the broader AI rebound due to overhang from disrupted China chip sales, though reset valuations leave room for upside on positive news.",
+   "kind": "view",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "co-nvidia",
+     "fit": "yes"
+    },
+    {
+     "id": "china-power",
+     "fit": "partly"
+    }
+   ],
+   "found": "2026-12-09"
+  },
+  {
+   "id": "7phGBfZa0CE-1",
+   "video": "7phGBfZa0CE",
+   "channel": "BNN Bloomberg",
+   "title": "Anthropic CEO warns of AI safety risks",
+   "published": "2026-11-30",
+   "start": 85,
+   "end": 112,
+   "speaker": "Stuart Kaiser",
+   "credential": "Head of Equity Trading Strategy, Citi Global Markets",
+   "practises": true,
+   "line": "I think there's a perception out there that the US government has kind of, you know, endorsed his return.",
+   "gist": "Expectations that Washington has endorsed Jensen Huang's return have softened the perceived tail risk of his upcoming congressional testimony.",
+   "kind": "view",
+   "horizon": "today",
+   "tracks": [
+    {
+     "id": "nvidia-after-huang",
+     "fit": "yes"
+    },
+    {
+     "id": "co-nvidia",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-09"
+  },
+  {
+   "id": "7phGBfZa0CE-2",
+   "video": "7phGBfZa0CE",
+   "channel": "BNN Bloomberg",
+   "title": "Anthropic CEO warns of AI safety risks",
+   "published": "2026-11-30",
+   "start": 133,
+   "end": 174,
+   "speaker": "Stuart Kaiser",
+   "credential": "Head of Equity Trading Strategy, Citi Global Markets",
+   "practises": true,
+   "line": "The fact is we've also priced in a fair amount of uncertainty about those safety concerns.",
+   "gist": "Markets have already absorbed safety concerns alongside earnings growth expectations for Anthropic, making renewed safety warnings unlikely to shift the baseline.",
+   "kind": "view",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "co-anthropic",
+     "fit": "yes"
+    },
+    {
+     "id": "anthropic-ipo",
+     "fit": "partly"
+    }
+   ],
+   "found": "2026-12-09"
+  },
+  {
+   "id": "7phGBfZa0CE-3",
+   "video": "7phGBfZa0CE",
+   "channel": "BNN Bloomberg",
+   "title": "Anthropic CEO warns of AI safety risks",
+   "published": "2026-11-30",
+   "start": 353,
+   "end": 405,
+   "speaker": "Stuart Kaiser",
+   "credential": "Head of Equity Trading Strategy, Citi Global Markets",
+   "practises": true,
+   "line": "I think equity investors are going to be relatively skeptical of large oil moves in either direction, to your point, unless we get kind of a definitive outcome.",
+   "gist": "Equity investors remain doubtful of major oil price breakouts until there is a conclusive escalation or resolution in the Iran conflict.",
+   "kind": "view",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "hormuz-oil",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-09"
+  },
+  {
+   "id": "DIkhWeJkd4Q-0",
+   "video": "DIkhWeJkd4Q",
+   "channel": "Bloomberg Podcasts",
+   "title": "Huang’s Nvidia Comeback Tour Takes Him to a Hostile Congress | Balance of Power",
+   "published": "2026-11-30",
+   "start": 125,
+   "end": 158,
+   "speaker": "Eric Wasson",
+   "credential": "Congressional Reporter, Bloomberg News",
+   "practises": false,
+   "line": "Lawmakers want to know, did he work with the Commerce Department to get these Blackwell chips into China, which is a story that we broke here at Bloomberg News?",
+   "gist": "Congress is probing whether Nvidia worked with the Commerce Department and Megaspeed to send Blackwell chips to China ahead of tighter export controls.",
+   "kind": "fact",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "co-nvidia",
+     "fit": "yes"
+    },
+    {
+     "id": "nvidia-after-huang",
+     "fit": "yes"
+    },
+    {
+     "id": "china-power",
+     "fit": "partly"
+    }
+   ],
+   "found": "2026-12-09"
+  },
+  {
+   "id": "DIkhWeJkd4Q-1",
+   "video": "DIkhWeJkd4Q",
+   "channel": "Bloomberg Podcasts",
+   "title": "Huang’s Nvidia Comeback Tour Takes Him to a Hostile Congress | Balance of Power",
+   "published": "2026-11-30",
+   "start": 464,
+   "end": 509,
+   "speaker": "Darrell Issa",
+   "credential": "US Representative for California's 48th District",
+   "practises": false,
+   "line": "The reality is Jensen may have broken no laws. He clearly said that he had intent... to make sure that we remain supreme in the chips and that we continue to have 95% market share.",
+   "gist": "Representative Issa says Jensen Huang may not have broken any laws, as his strategy aimed to retain Nvidia's 95% market share and disincentivize China from developing its own chips.",
+   "kind": "view",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "co-nvidia",
+     "fit": "yes"
+    },
+    {
+     "id": "nvidia-after-huang",
+     "fit": "yes"
+    },
+    {
+     "id": "china-power",
+     "fit": "partly"
+    }
+   ],
+   "found": "2026-12-09"
+  },
+  {
+   "id": "DIkhWeJkd4Q-2",
+   "video": "DIkhWeJkd4Q",
+   "channel": "Bloomberg Podcasts",
+   "title": "Huang’s Nvidia Comeback Tour Takes Him to a Hostile Congress | Balance of Power",
+   "published": "2026-11-30",
+   "start": 554,
+   "end": 605,
+   "speaker": "Darrell Issa",
+   "credential": "US Representative for California's 48th District",
+   "practises": false,
+   "line": "You can't sideline the general who has gotten you there when you're in a war that by the minute we could lose.",
+   "gist": "Darrell Issa defends restoring Jensen Huang, warning that having lost 5G to Huawei, America cannot risk losing the AI race by benching Nvidia's leader.",
+   "kind": "view",
+   "horizon": "years",
+   "tracks": [
+    {
+     "id": "co-nvidia",
+     "fit": "yes"
+    },
+    {
+     "id": "nvidia-after-huang",
+     "fit": "yes"
+    },
+    {
+     "id": "china-power",
+     "fit": "partly"
+    }
+   ],
+   "found": "2026-12-09"
+  },
+  {
+   "id": "DIkhWeJkd4Q-3",
+   "video": "DIkhWeJkd4Q",
+   "channel": "Bloomberg Podcasts",
+   "title": "Huang’s Nvidia Comeback Tour Takes Him to a Hostile Congress | Balance of Power",
+   "published": "2026-11-30",
+   "start": 605,
+   "end": 644,
+   "speaker": "Darrell Issa",
+   "credential": "US Representative for California's 48th District",
+   "practises": false,
+   "line": "Years ago, Steve Jobs was essential, and when you lost him, you almost lost Apple, and when you got him back, you got it back. This man is that important for now.",
+   "gist": "Darrell Issa argues Jensen Huang is as irreplaceable to Nvidia as Steve Jobs was to Apple, warning that the company cannot be run effectively without him.",
+   "kind": "view",
+   "horizon": "years",
+   "tracks": [
+    {
+     "id": "co-nvidia",
+     "fit": "yes"
+    },
+    {
+     "id": "nvidia-after-huang",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-09"
+  },
+  {
+   "id": "DIkhWeJkd4Q-4",
+   "video": "DIkhWeJkd4Q",
+   "channel": "Bloomberg Podcasts",
+   "title": "Huang’s Nvidia Comeback Tour Takes Him to a Hostile Congress | Balance of Power",
+   "published": "2026-11-30",
+   "start": 861,
+   "end": 893,
+   "speaker": "Darrell Issa",
+   "credential": "US Representative for California's 48th District",
+   "practises": false,
+   "line": "Nobody just came in in the dead of night and took what would be racks and racks of equipment. It was shipped and there were all kinds of documents that were with it.",
+   "gist": "Representative Issa says Nvidia's shipments were approved and documented through the Bureau of Industry and Security rather than being secretly diverted.",
+   "kind": "explanation",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "co-nvidia",
+     "fit": "yes"
+    },
+    {
+     "id": "nvidia-after-huang",
+     "fit": "yes"
+    },
+    {
+     "id": "china-power",
+     "fit": "partly"
+    }
+   ],
+   "found": "2026-12-09"
+  },
+  {
+   "id": "UTwPxguWziY-0",
+   "video": "UTwPxguWziY",
+   "channel": "Bloomberg Podcasts",
+   "title": "Anthropic Delays New Model, Urges Rules to Slow AI Development",
+   "published": "2026-11-30",
+   "start": 23,
+   "end": 52,
+   "speaker": "Maggie Eastland",
+   "credential": "Tech & Industrial Policy Reporter, Bloomberg News",
+   "practises": false,
+   "line": "If AI models were to do something dangerous, that creates a big liability for the company, maybe one that they can't even insure.",
+   "gist": "Anthropic warned in its IPO prospectus that dangerous model behavior could create massive liabilities that insurers might refuse to cover.",
+   "kind": "explanation",
+   "horizon": "years",
+   "tracks": [
+    {
+     "id": "co-anthropic",
+     "fit": "yes"
+    },
+    {
+     "id": "anthropic-ipo",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-09"
+  },
+  {
+   "id": "UTwPxguWziY-1",
+   "video": "UTwPxguWziY",
+   "channel": "Bloomberg Podcasts",
+   "title": "Anthropic Delays New Model, Urges Rules to Slow AI Development",
+   "published": "2026-11-30",
+   "start": 110,
+   "end": 155,
+   "speaker": "Maggie Eastland",
+   "credential": "Tech & Industrial Policy Reporter, Bloomberg News",
+   "practises": false,
+   "line": "To some extent it is kind of already baked into the stock price because investors have known for a long time that this was a safety-first company.",
+   "gist": "Anthropic's calls for regulatory guardrails and slower development are already factored into its valuation by investors accustomed to its safety-first mission.",
+   "kind": "view",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "co-anthropic",
+     "fit": "yes"
+    },
+    {
+     "id": "anthropic-ipo",
+     "fit": "partly"
+    }
+   ],
+   "found": "2026-12-09"
+  },
+  {
+   "id": "UTwPxguWziY-2",
+   "video": "UTwPxguWziY",
+   "channel": "Bloomberg Podcasts",
+   "title": "Anthropic Delays New Model, Urges Rules to Slow AI Development",
+   "published": "2026-11-30",
+   "start": 175,
+   "end": 209,
+   "speaker": "Maggie Eastland",
+   "credential": "Tech & Industrial Policy Reporter, Bloomberg News",
+   "practises": false,
+   "line": "We do see from what Dario wrote that there's going to be, you know, a six-week delay on training one of Anthropic's models.",
+   "gist": "Anthropic is imposing a six-week delay on training one of its frontier AI models while continuing to gate sensitive releases.",
+   "kind": "fact",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "co-anthropic",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-09"
+  },
+  {
+   "id": "UTwPxguWziY-3",
+   "video": "UTwPxguWziY",
+   "channel": "Bloomberg Podcasts",
+   "title": "Anthropic Delays New Model, Urges Rules to Slow AI Development",
+   "published": "2026-11-30",
+   "start": 266,
+   "end": 329,
+   "speaker": "Maggie Eastland",
+   "credential": "Tech & Industrial Policy Reporter, Bloomberg News",
+   "practises": false,
+   "line": "What we saw especially in the wake of the whole scandal involving, you know, Jensen Huang of Nvidia is that rules here in the United States were tightened.",
+   "gist": "Following controversy around Jensen Huang, US regulators tightened remote computing rules to restrict Chinese access to advanced chips ahead of congressional hearings.",
+   "kind": "explanation",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "co-nvidia",
+     "fit": "yes"
+    },
+    {
+     "id": "nvidia-after-huang",
+     "fit": "yes"
+    },
+    {
+     "id": "china-power",
+     "fit": "partly"
+    }
+   ],
+   "found": "2026-12-09"
+  },
+  {
    "id": "ARkC1AOUc_o-0",
    "video": "ARkC1AOUc_o",
    "channel": "No News Is News with Alex R. Wagner",
@@ -1163,6 +1741,249 @@
     }
    ],
    "found": "2026-12-04"
+  },
+  {
+   "id": "VZ98OXwJMfI-0",
+   "video": "VZ98OXwJMfI",
+   "channel": "ABC News",
+   "title": "A.I. Outrage: Nvidia CEO Reinstated, Anthropic Goes Public, Service Outages. What You Need to Know",
+   "published": "2026-11-28",
+   "start": 43,
+   "end": 87,
+   "speaker": "Elizabeth Schulze",
+   "credential": "ABC News",
+   "practises": false,
+   "line": "Nvidia founder Jensen Huang was reinstated as CEO and chairman just days after resigning amid reports of two affairs, including one involving a woman suspected of having ties to Chinese intelligence.",
+   "gist": "Jensen Huang returned as Nvidia CEO after US officials cleared him of criminal charges or national security risks connected to a suspected Chinese intelligence link.",
+   "kind": "fact",
+   "horizon": "today",
+   "tracks": [
+    {
+     "id": "nvidia-after-huang",
+     "fit": "yes"
+    },
+    {
+     "id": "co-nvidia",
+     "fit": "yes"
+    },
+    {
+     "id": "china-power",
+     "fit": "partly"
+    }
+   ],
+   "found": "2026-12-09"
+  },
+  {
+   "id": "VZ98OXwJMfI-1",
+   "video": "VZ98OXwJMfI",
+   "channel": "ABC News",
+   "title": "A.I. Outrage: Nvidia CEO Reinstated, Anthropic Goes Public, Service Outages. What You Need to Know",
+   "published": "2026-11-28",
+   "start": 103,
+   "end": 132,
+   "speaker": "Gene Munster",
+   "credential": "Partner, Deepwater Asset Management",
+   "practises": true,
+   "line": "This was the most anticipated earnings call in the history of the markets, and the company sent a resounding message that demand is much better than what expectations are.",
+   "gist": "Nvidia's latest earnings confirmed that chip demand is running ahead of market expectations, signaling continued expansion in AI processing power.",
+   "kind": "view",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "idea-demand",
+     "fit": "yes"
+    },
+    {
+     "id": "co-nvidia",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-09"
+  },
+  {
+   "id": "VZ98OXwJMfI-2",
+   "video": "VZ98OXwJMfI",
+   "channel": "ABC News",
+   "title": "A.I. Outrage: Nvidia CEO Reinstated, Anthropic Goes Public, Service Outages. What You Need to Know",
+   "published": "2026-11-28",
+   "start": 130,
+   "end": 160,
+   "speaker": "Elizabeth Schulze",
+   "credential": "ABC News",
+   "practises": false,
+   "line": "The reason why we're watching Nvidia so closely is because its stock alone accounts for about 6% of the entire S&P 500.",
+   "gist": "Nvidia makes up 6% of the S&P 500, with broader AI capital expenditure driving nearly two-thirds of US economic growth this year.",
+   "kind": "data",
+   "horizon": "today",
+   "tracks": [
+    {
+     "id": "co-nvidia",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-09"
+  },
+  {
+   "id": "VZ98OXwJMfI-3",
+   "video": "VZ98OXwJMfI",
+   "channel": "ABC News",
+   "title": "A.I. Outrage: Nvidia CEO Reinstated, Anthropic Goes Public, Service Outages. What You Need to Know",
+   "published": "2026-11-28",
+   "start": 159,
+   "end": 200,
+   "speaker": "Elizabeth Schulze",
+   "credential": "ABC News",
+   "practises": false,
+   "line": "Its IPO was priced at $83 a share, valuing the company at about $1.5 trillion, the biggest IPO on record.",
+   "gist": "Anthropic completed the largest IPO on record at a $1.5 trillion valuation, while warning investors about potential catastrophic risks from AI.",
+   "kind": "fact",
+   "horizon": "today",
+   "tracks": [
+    {
+     "id": "anthropic-ipo",
+     "fit": "yes"
+    },
+    {
+     "id": "co-anthropic",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-09"
+  },
+  {
+   "id": "VZ98OXwJMfI-4",
+   "video": "VZ98OXwJMfI",
+   "channel": "ABC News",
+   "title": "A.I. Outrage: Nvidia CEO Reinstated, Anthropic Goes Public, Service Outages. What You Need to Know",
+   "published": "2026-11-28",
+   "start": 224,
+   "end": 237,
+   "speaker": "Satya Nadella",
+   "credential": "CEO, Microsoft",
+   "practises": true,
+   "line": "The thing that I think we are facing right now as a consequence, quite frankly, of AI, is we now have a very powerful tool that finds vulnerabilities.",
+   "gist": "AI has become a potent mechanism for discovering software bugs and vulnerabilities, driving a race to patch systems that is triggering service outages.",
+   "kind": "view",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "ai-cyber",
+     "fit": "partly"
+    }
+   ],
+   "found": "2026-12-09"
+  },
+  {
+   "id": "EJ0L2lzi6Ts-0",
+   "video": "EJ0L2lzi6Ts",
+   "channel": "Bloomberg Podcasts",
+   "title": "Nvidia’s U-Turn Is Bad News for Anthropic | Bloomberg Businessweek",
+   "published": "2026-11-27",
+   "start": 111,
+   "end": 171,
+   "speaker": "Parmy Olson",
+   "credential": "Columnist, Bloomberg Opinion",
+   "practises": false,
+   "line": "Anthropic CEO Dario Amodei is so different to Huang, not just in terms of their strategy, but also in terms of their approach to different things.",
+   "gist": "Anthropic opposes open-source AI and worries about model sentience, contrasting with Nvidia's view of AI as a tool and its embrace of open weights.",
+   "kind": "explanation",
+   "horizon": "years",
+   "tracks": [
+    {
+     "id": "co-anthropic",
+     "fit": "yes"
+    },
+    {
+     "id": "co-nvidia",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-09"
+  },
+  {
+   "id": "EJ0L2lzi6Ts-1",
+   "video": "EJ0L2lzi6Ts",
+   "channel": "Bloomberg Podcasts",
+   "title": "Nvidia’s U-Turn Is Bad News for Anthropic | Bloomberg Businessweek",
+   "published": "2026-11-27",
+   "start": 186,
+   "end": 250,
+   "speaker": "Parmy Olson",
+   "credential": "Columnist, Bloomberg Opinion",
+   "practises": false,
+   "line": "And of course, thanks to that, we saw Trump intervene with Nvidia's board to bring Huang back.",
+   "gist": "Donald Trump clashed with Anthropic over military AI limits while intervening with Nvidia's board to bring Jensen Huang back due to their close relationship.",
+   "kind": "explanation",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "nvidia-after-huang",
+     "fit": "yes"
+    },
+    {
+     "id": "co-anthropic",
+     "fit": "yes"
+    },
+    {
+     "id": "co-nvidia",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-09"
+  },
+  {
+   "id": "EJ0L2lzi6Ts-2",
+   "video": "EJ0L2lzi6Ts",
+   "channel": "Bloomberg Podcasts",
+   "title": "Nvidia’s U-Turn Is Bad News for Anthropic | Bloomberg Businessweek",
+   "published": "2026-11-27",
+   "start": 248,
+   "end": 300,
+   "speaker": "Parmy Olson",
+   "credential": "Columnist, Bloomberg Opinion",
+   "practises": false,
+   "line": "Do they need to actually start reassessing that stance and softening it a little bit?",
+   "gist": "Now that Anthropic is publicly traded, it may face pressure from shareholders to soften its principled safety stances and build ties with Washington.",
+   "kind": "view",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "anthropic-ipo",
+     "fit": "yes"
+    },
+    {
+     "id": "co-anthropic",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-09"
+  },
+  {
+   "id": "EJ0L2lzi6Ts-3",
+   "video": "EJ0L2lzi6Ts",
+   "channel": "Bloomberg Podcasts",
+   "title": "Nvidia’s U-Turn Is Bad News for Anthropic | Bloomberg Businessweek",
+   "published": "2026-11-27",
+   "start": 350,
+   "end": 389,
+   "speaker": "Parmy Olson",
+   "credential": "Columnist, Bloomberg Opinion",
+   "practises": false,
+   "line": "It seems like Anthropic is really being squeezed by these cheaper models. So it needs to stay on the frontier.",
+   "gist": "Anthropic must maintain frontier model performance to justify premium pricing for enterprise clients as cheaper alternatives depress token prices.",
+   "kind": "view",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "co-anthropic",
+     "fit": "yes"
+    },
+    {
+     "id": "idea-demand",
+     "fit": "partly"
+    }
+   ],
+   "found": "2026-12-09"
   },
   {
    "id": "vEKskY7YPBE-0",
