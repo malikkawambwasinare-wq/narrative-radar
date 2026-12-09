@@ -255,20 +255,6 @@
    "why": "Released 4 December, five days before the Fed's 9 December meeting, with markets pricing a hike. Every daily update lands here and is checked against the predictions.",
    "videos": [
     {
-     "id": "pEYjCJDTt3w",
-     "title": "This Payroll Report Has Lots of Noise, Rosenberg Says",
-     "channel": "Bloomberg Television",
-     "length": "3:34",
-     "published": "2026-12-04",
-     "name": "Initial Market Reaction and Payroll Volatility",
-     "role": "Jeffrey Rosenberg · BlackRock Portfolio Manager of the Systematic Multi-Strategy Fund",
-     "why": "Bond yield drops and payroll report surprises",
-     "start": 0,
-     "end": 61,
-     "sells": "",
-     "note": ""
-    },
-    {
      "id": "wEKHmHESQBs",
      "title": "Hiring stalled in November, new jobs report says. Here's what that means for you | The Price of It A",
      "channel": "WUSA9",
@@ -330,7 +316,13 @@
      "end": 409,
      "sells": "",
      "note": "",
-     "added": "2026-12-08"
+     "added": "2026-12-08",
+     "echo": [
+      {
+       "date": "2026-12-09",
+       "how": "Cleveland confirms that the decline in unemployment is due to a lower participation rate rather than genuine hiring strength."
+      }
+     ]
     },
     {
      "id": "zOB7NB38yy8",
@@ -346,6 +338,51 @@
      "sells": "",
      "note": "",
      "added": "2026-12-08"
+    },
+    {
+     "id": "IeoSHoRAZRw",
+     "title": "Jeffrey Cleveland: Nov. Jobs Report 'Takes Pressure Out of the Fed'",
+     "channel": "Bloomberg Podcasts",
+     "length": "5:27",
+     "published": "2026-12-04",
+     "name": "November jobs data dampens the three-month payroll average",
+     "role": "Jeffrey Cleveland · Chief Economist, Payden & Rygel",
+     "why": "It contextualizes the single-month payroll shock by showing how it drags down the broader quarterly trend.",
+     "start": 0,
+     "end": 61,
+     "sells": "",
+     "note": "",
+     "added": "2026-12-09"
+    },
+    {
+     "id": "IeoSHoRAZRw",
+     "title": "Jeffrey Cleveland: Nov. Jobs Report 'Takes Pressure Out of the Fed'",
+     "channel": "Bloomberg Podcasts",
+     "length": "5:27",
+     "published": "2026-12-04",
+     "name": "Fed rate hike of 25 basis points remains likely",
+     "role": "Jeffrey Cleveland · Chief Economist, Payden & Rygel",
+     "why": "It argues that the Fed will look past the noisy payroll number to focus on persistent inflation.",
+     "start": 136,
+     "end": 172,
+     "sells": "",
+     "note": "",
+     "added": "2026-12-09"
+    },
+    {
+     "id": "IeoSHoRAZRw",
+     "title": "Jeffrey Cleveland: Nov. Jobs Report 'Takes Pressure Out of the Fed'",
+     "channel": "Bloomberg Podcasts",
+     "length": "5:27",
+     "published": "2026-12-04",
+     "name": "Labor market reaches 1:1 balance of vacancies to seekers",
+     "role": "Jeffrey Cleveland · Chief Economist, Payden & Rygel",
+     "why": "It introduces a structural metric showing the market has stabilized compared to 2025's imbalances.",
+     "start": 184,
+     "end": 242,
+     "sells": "",
+     "note": "",
+     "added": "2026-12-09"
     }
    ]
   }
@@ -410,6 +447,12 @@
    "meaning": "A decrease in the percentage of the working-age population employed or actively looking for work, which can mechanically lower the headline unemployment rate.",
    "who": "Kathryn Anne Edwards",
    "added": "2026-12-08"
+  },
+  {
+   "term": "1:1 vacancy-to-seeker balance",
+   "meaning": "A state where the number of open job postings exactly matches the number of unemployed people looking for work.",
+   "who": "Jeffrey Cleveland",
+   "added": "2026-12-09"
   }
  ],
  "predictions": [
@@ -433,6 +476,16 @@
     "rate hike"
    ],
    "evidence": [
+    {
+     "date": "2026-12-09",
+     "published": "2026-12-04",
+     "id": "IeoSHoRAZRw",
+     "start": 136,
+     "channel": "Bloomberg Podcasts",
+     "rung": 2,
+     "leans": "for",
+     "note": "Jeffrey Cleveland argues that the Fed will likely proceed with a 25 basis point hike because they are still missing their inflation target."
+    },
     {
      "date": "2026-12-08",
      "published": "2026-12-05",
@@ -465,6 +518,11 @@
      0
     ],
     "2026-12-08": [
+     0,
+     0,
+     0
+    ],
+    "2026-12-09": [
      0,
      0,
      0
@@ -536,6 +594,11 @@
      0,
      0,
      0
+    ],
+    "2026-12-09": [
+     0,
+     0,
+     0
     ]
    },
    "stage": 3
@@ -593,6 +656,11 @@
      0,
      0,
      0
+    ],
+    "2026-12-09": [
+     0,
+     0,
+     0
     ]
    },
    "stage": 2
@@ -605,14 +673,60 @@
    "Noise"
   ]
  },
- "pieces": 21,
- "updated": "2026-12-08",
+ "pieces": 23,
+ "updated": "2026-12-09",
  "considered": [
   "AMeSGz7kxdI",
+  "IeoSHoRAZRw",
   "zOB7NB38yy8"
  ],
  "quiet": 0,
  "changes": [
+  {
+   "date": "2026-12-09",
+   "watched": 1,
+   "added": [
+    {
+     "name": "November jobs data dampens the three-month payroll average",
+     "role": "Jeffrey Cleveland · Chief Economist, Payden & Rygel",
+     "episode": "November 2026: payrolls fall 6,000, 90,000 expected"
+    },
+    {
+     "name": "Fed rate hike of 25 basis points remains likely",
+     "role": "Jeffrey Cleveland · Chief Economist, Payden & Rygel",
+     "episode": "November 2026: payrolls fall 6,000, 90,000 expected"
+    },
+    {
+     "name": "Labor market reaches 1:1 balance of vacancies to seekers",
+     "role": "Jeffrey Cleveland · Chief Economist, Payden & Rygel",
+     "episode": "November 2026: payrolls fall 6,000, 90,000 expected"
+    }
+   ],
+   "echoed": [
+    {
+     "name": "How falling participation rate kept the unemployment rate low",
+     "how": "Cleveland confirms that the decline in unemployment is due to a lower participation rate rather than genuine hiring strength."
+    }
+   ],
+   "dropped": [
+    {
+     "name": "Initial Market Reaction and Payroll Volatility",
+     "why": "Cleveland's analysis of the three-month average provides a more precise trend measurement than the initial observation of volatility."
+    }
+   ],
+   "headline": "No new reports were published after December 8; new analysis from Jeffrey Cleveland contextualizes the November drop within a broader three-month trend and labor market balance.",
+   "predictions": [
+    {
+     "id": "jobs-fed-dec",
+     "statement": "The Fed still raises rates on 9 December, despite November's payroll drop.",
+     "rung": "Financial press",
+     "first": false,
+     "leans": "for",
+     "note": "Jeffrey Cleveland argues that the Fed will likely proceed with a 25 basis point hike because they are still missing their inflation target."
+    }
+   ],
+   "labour": "The labor market has reached a one-to-one balance of vacancies to seekers, indicating more efficient personnel matching compared to the prior year."
+  },
   {
    "date": "2026-12-08",
    "watched": 1,
@@ -685,6 +799,17 @@
     }
    ],
    "labour": "Seasonal holiday recruitment in retail and services lagged expectations despite solid consumer demand."
+  }
+ ],
+ "dropped": [
+  {
+   "id": "pEYjCJDTt3w",
+   "start": 0,
+   "name": "Initial Market Reaction and Payroll Volatility",
+   "role": "Jeffrey Rosenberg · BlackRock Portfolio Manager of the Systematic Multi-Strategy Fund",
+   "channel": "Bloomberg Television",
+   "dropped": "2026-12-09",
+   "why": "Cleveland's analysis of the three-month average provides a more precise trend measurement than the initial observation of volatility."
   }
  ]
 }
