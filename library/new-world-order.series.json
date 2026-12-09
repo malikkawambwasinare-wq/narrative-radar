@@ -7,7 +7,7 @@
  "shelf": true,
  "name": "The new world order: politics and economics",
  "stance": "Tracked",
- "status": "Leaders and analysts continue to map out the economic and political shifts of the emerging multipolar order, with new expert focus on the structural resilience of dollar plumbing, digital stablecoin rails, and the reality of reserve asset diversification.",
+ "status": "The transition toward a multipolar order is being reinforced by central banks repatriating physical gold to mitigate sanction risks, even as internal diplomatic friction within the BRICS bloc limits its ability to present a unified financial front.",
  "claim": "The US-led order is giving way to a contested, multipolar one; who wins depends on power, money and who the Global South sides with.",
  "born": 2017,
  "watched": 20,
@@ -454,7 +454,13 @@
      "start": 796,
      "end": 857,
      "sells": "",
-     "note": ""
+     "note": "",
+     "echo": [
+      {
+       "date": "2026-12-09",
+       "how": "Confirms Dalio's observation of gold as a primary reserve asset by adding the specific mechanic of physical repatriation."
+      }
+     ]
     },
     {
      "id": "0m4GpI2PbBc",
@@ -565,21 +571,6 @@
      "end": 579,
      "sells": "",
      "note": ""
-    },
-    {
-     "id": "wSn65FYqRS4",
-     "title": "Gold Revaluation Incoming! De-dollarization and Global Reserve Trends | Luke Gromen Silver & Gold",
-     "channel": "Gold Silver Investing",
-     "length": "16:59",
-     "published": "2026-12-03",
-     "name": "Foreigners buying gold instead of Treasury bonds",
-     "role": "Guest · financial commentator",
-     "why": "It adds recent evidence on how central banks are shifting their FX reserves away from Treasuries.",
-     "start": 379,
-     "end": 459,
-     "sells": "",
-     "note": "",
-     "added": "2026-12-03"
     },
     {
      "id": "VF-b7vDFr-4",
@@ -762,6 +753,18 @@
    "meaning": "Digital tokens pegged to fiat currencies that extend the global reach and distribution of the US dollar on new digital rails.",
    "who": "Niall Ferguson",
    "added": "2026-12-08"
+  },
+  {
+   "term": "Gold repatriation",
+   "meaning": "The act of moving physical gold reserves from foreign vaults back to the home country's central bank to ensure control and avoid seizure.",
+   "who": "Ruvenzo",
+   "added": "2026-12-09"
+  },
+  {
+   "term": "Dark gold buying",
+   "meaning": "The acquisition of gold reserves by central banks without public reporting to avoid market or political scrutiny.",
+   "who": "Ruvenzo",
+   "added": "2026-12-09"
   }
  ],
  "deeper": [
@@ -789,9 +792,10 @@
    "The US is still strongest"
   ]
  },
- "pieces": 42,
- "updated": "2026-12-08",
+ "pieces": 41,
+ "updated": "2026-12-09",
  "considered": [
+  "0A8o-M_5psQ",
   "VF-b7vDFr-4",
   "aaXJzzBVzAI",
   "wSn65FYqRS4",
@@ -800,6 +804,26 @@
  ],
  "quiet": 0,
  "changes": [
+  {
+   "date": "2026-12-09",
+   "watched": 1,
+   "added": [],
+   "echoed": [
+    {
+     "name": "Gold surpasses currencies as the second largest central bank reserve",
+     "how": "Confirms Dalio's observation of gold as a primary reserve asset by adding the specific mechanic of physical repatriation."
+    }
+   ],
+   "dropped": [
+    {
+     "name": "Foreigners buying gold instead of Treasury bonds",
+     "why": "The new piece provides a more detailed geopolitical explanation for gold accumulation by focusing on the physical repatriation trend."
+    }
+   ],
+   "headline": "No news has been published since the last update on December 8th; today's update adds earlier analysis of physical gold repatriation and internal BRICS friction.",
+   "predictions": [],
+   "labour": "No change to who produces what."
+  },
   {
    "date": "2026-12-08",
    "watched": 1,
@@ -912,5 +936,16 @@
    "headline": "New commentary details how foreign buyers shift from Treasury bonds to gold and outlines BRICS petroleum strategies."
   }
  ],
- "predictions": []
+ "predictions": [],
+ "dropped": [
+  {
+   "id": "wSn65FYqRS4",
+   "start": 379,
+   "name": "Foreigners buying gold instead of Treasury bonds",
+   "role": "Guest · financial commentator",
+   "channel": "Gold Silver Investing",
+   "dropped": "2026-12-09",
+   "why": "The new piece provides a more detailed geopolitical explanation for gold accumulation by focusing on the physical repatriation trend."
+  }
+ ]
 }
