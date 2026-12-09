@@ -281,10 +281,19 @@
   ]
  },
  "pieces": 13,
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "considered": [],
- "quiet": 7,
+ "quiet": 8,
  "changes": [
+  {
+   "date": "2026-12-09",
+   "watched": 0,
+   "added": [],
+   "echoed": [],
+   "dropped": [],
+   "headline": "No new videos on this story today.",
+   "predictions": []
+  },
   {
    "date": "2026-12-08",
    "watched": 0,
