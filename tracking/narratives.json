@@ -892,6 +892,53 @@
      "executive order"
     ]
    ]
+  },
+  {
+   "id": "always-on-market",
+   "kind": "story",
+   "name": "A market that never closes, in the age of AI hackers",
+   "line": "23-hour stock trading, overnight sessions, flash crashes and outages, AI trading agents, and AI-driven attacks on markets and banks.",
+   "cat": "money",
+   "queries": [
+    "23 hour trading",
+    "overnight stock trading",
+    "flash crash",
+    "exchange outage",
+    "AI trading agents",
+    "AI hacking banks"
+   ],
+   "match": [
+    [
+     "overnight",
+     "23-hour",
+     "24-hour",
+     "24/7",
+     "flash crash",
+     "outage",
+     "halt",
+     "glitch",
+     "hack",
+     "hacking",
+     "cyberattack",
+     "ai trading",
+     "trading agent"
+    ],
+    [
+     "stock",
+     "stocks",
+     "market",
+     "markets",
+     "trading",
+     "exchange",
+     "nasdaq",
+     "nyse",
+     "bank",
+     "banks",
+     "broker",
+     "robinhood",
+     "sec"
+    ]
+   ]
   }
  ]
 }
