@@ -291,7 +291,7 @@ const lastRead = () => store.get("updatesRead", "");
 function allUpdates() {
   const out = [];
   STORIES.forEach((s, i) => (s.changes || []).forEach(c => {
-    const moved = (c.added || []).length || (c.dropped || []).length || (c.predictions || []).length || (c.echoed || []).length;
+    const moved = (c.added || []).length || (c.dropped || []).length || (c.predictions || []).length || (c.echoed || []).length || (c.linked || []).length || (c.also || []).length;
     if (moved) out.push({ si: i, story: s.name, ...c });
   }));
   return out.sort((a, b) => b.date.localeCompare(a.date)).slice(0, 40);
@@ -300,6 +300,8 @@ const unread = () => { const r = lastRead(); return allUpdates().filter(u => u.d
 function updateCard(u, r) {
   const items = [...(u.predictions || []).map(x => `Prediction: ${x.first ? `reached ${x.rung} for the first time` : `more from ${x.rung}`} (${x.leans}): ${x.note}`),
     ...(u.added || []).map(a => `New: ${a.name}${a.role ? ` (${a.role})` : ""}`),
+    ...(u.linked || []).map(l => `From ${l.name}: ${l.piece}. ${l.how}`),
+    ...(u.also || []).map(l => `Also moves ${l.name}: ${l.how}`),
     ...(u.echoed || []).slice(0, 2).map(a => `Repeated: ${a.name}`),
     ...(u.dropped || []).map(a => `Dropped: ${a.name}`)];
   return `<button class="up ${u.date > r ? "unread" : ""}" data-home="${u.si}"><span class="d">${esc(u.date)}</span><b>${esc(u.story)}</b>
