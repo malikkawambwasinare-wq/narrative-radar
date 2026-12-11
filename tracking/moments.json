@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T17:19:12.116416+00:00",
+ "updated": "2026-12-11T22:16:40.813131+00:00",
  "moments": [
   {
    "id": "TGFUb6w1hCo-0",
@@ -131,6 +131,106 @@
     }
    ],
    "found": "2026-12-08"
+  },
+  {
+   "id": "Ojd7ykc7mM4-0",
+   "video": "Ojd7ykc7mM4",
+   "channel": "Matt Pierce",
+   "title": "Walmart Says It Doesn't Use Surge Pricing. So Why Did My Prices Jump?",
+   "published": "2026-12-04",
+   "start": 31,
+   "end": 56,
+   "speaker": "Matt Pierce",
+   "credential": "",
+   "practises": false,
+   "line": "He says we price the product, not the person.",
+   "gist": "Walmart CEO John Furner released a public letter explicitly denying that the retailer uses surge pricing or personalizes prices.",
+   "kind": "fact",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "co-walmart",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-11"
+  },
+  {
+   "id": "Ojd7ykc7mM4-1",
+   "video": "Ojd7ykc7mM4",
+   "channel": "Matt Pierce",
+   "title": "Walmart Says It Doesn't Use Surge Pricing. So Why Did My Prices Jump?",
+   "published": "2026-12-04",
+   "start": 143,
+   "end": 166,
+   "speaker": "Matt Pierce",
+   "credential": "",
+   "practises": false,
+   "line": "For more than 50 years our pricing principle has been Every Day Low Prices (EDLP), right? Low, consistent prices you can count on",
+   "gist": "Walmart reiterated its foundational commitment to Every Day Low Prices, promising customers consistent pricing regardless of the shopping day.",
+   "kind": "fact",
+   "horizon": "years",
+   "tracks": [
+    {
+     "id": "co-walmart",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-11"
+  },
+  {
+   "id": "Ojd7ykc7mM4-2",
+   "video": "Ojd7ykc7mM4",
+   "channel": "Matt Pierce",
+   "title": "Walmart Says It Doesn't Use Surge Pricing. So Why Did My Prices Jump?",
+   "published": "2026-12-04",
+   "start": 189,
+   "end": 235,
+   "speaker": "Matt Pierce",
+   "credential": "",
+   "practises": false,
+   "line": "Three days, you see a 60 cent change. Now I get it. Surge pricing is everywhere, but you claim that you're not doing it.",
+   "gist": "A shopper documents daily price increases on milk on Walmart's website, directly challenging management's denial of surge pricing.",
+   "kind": "view",
+   "horizon": "today",
+   "tracks": [
+    {
+     "id": "co-walmart",
+     "fit": "yes"
+    },
+    {
+     "id": "idea-customer",
+     "fit": "partly"
+    }
+   ],
+   "found": "2026-12-11"
+  },
+  {
+   "id": "Ojd7ykc7mM4-3",
+   "video": "Ojd7ykc7mM4",
+   "channel": "Matt Pierce",
+   "title": "Walmart Says It Doesn't Use Surge Pricing. So Why Did My Prices Jump?",
+   "published": "2026-12-04",
+   "start": 260,
+   "end": 298,
+   "speaker": "Matt Pierce",
+   "credential": "",
+   "practises": false,
+   "line": "On Wednesday, those hamburger patties cost me $11... Thursday night I log onto walmart.com, that same pack of hamburgers cost 14.",
+   "gist": "Online prices for hamburger patties jumped over 27% in 24 hours in a customer's Walmart.com cart.",
+   "kind": "fact",
+   "horizon": "today",
+   "tracks": [
+    {
+     "id": "co-walmart",
+     "fit": "yes"
+    },
+    {
+     "id": "idea-customer",
+     "fit": "partly"
+    }
+   ],
+   "found": "2026-12-11"
   },
   {
    "id": "SDPOgD1yZ4M-0",
@@ -1743,6 +1843,68 @@
    "found": "2026-12-04"
   },
   {
+   "id": "k73pnGqvO_k-0",
+   "video": "k73pnGqvO_k",
+   "channel": "Alex Wanderlust",
+   "title": "tech news nov 28 openai countersues apple phones get pricier in 2027 nvidia halts southeast asia shi",
+   "published": "2026-11-28",
+   "start": 136,
+   "end": 166,
+   "speaker": "Emily",
+   "credential": "",
+   "practises": false,
+   "line": "Nvidia has told Dell and Super Micro to halt server shipments to Malaysia, Singapore, Thailand and Indonesia while it audits regional partners for export compliance.",
+   "gist": "Nvidia paused Southeast Asian server shipments to audit partner compliance after US rules restricted Chinese firms from accessing high-end AI compute remotely.",
+   "kind": "fact",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "co-nvidia",
+     "fit": "yes"
+    },
+    {
+     "id": "china-power",
+     "fit": "partly"
+    },
+    {
+     "id": "idea-demand",
+     "fit": "partly"
+    }
+   ],
+   "found": "2026-12-11"
+  },
+  {
+   "id": "k73pnGqvO_k-1",
+   "video": "k73pnGqvO_k",
+   "channel": "Alex Wanderlust",
+   "title": "tech news nov 28 openai countersues apple phones get pricier in 2027 nvidia halts southeast asia shi",
+   "published": "2026-11-28",
+   "start": 166,
+   "end": 185,
+   "speaker": "Emily",
+   "credential": "",
+   "practises": false,
+   "line": "For American buyers, the message is that the chip war is now a supply chain war, and it can interrupt deliveries overnight.",
+   "gist": "Tightened US rules targeting remote compute access have turned the chip conflict into a broader supply-chain risk capable of halting deliveries without warning.",
+   "kind": "view",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "co-nvidia",
+     "fit": "yes"
+    },
+    {
+     "id": "china-power",
+     "fit": "partly"
+    },
+    {
+     "id": "idea-demand",
+     "fit": "partly"
+    }
+   ],
+   "found": "2026-12-11"
+  },
+  {
    "id": "VZ98OXwJMfI-0",
    "video": "VZ98OXwJMfI",
    "channel": "ABC News",
@@ -1874,6 +2036,64 @@
    "found": "2026-12-09"
   },
   {
+   "id": "dzZiRUJhJ58-0",
+   "video": "dzZiRUJhJ58",
+   "channel": "Bloomberg Podcasts",
+   "title": "Nvidia Pares Gains on Blackwell Report; Altria Lower | Stock Movers",
+   "published": "2026-11-27",
+   "start": 7,
+   "end": 55,
+   "speaker": "Anchor",
+   "credential": "",
+   "practises": false,
+   "line": "It reveals for the first time that Nvidia's Blackwell processors found their way into Chinese data centers that have ties to Alice Wong and Megaspeed.",
+   "gist": "Nvidia's advanced Blackwell semiconductors have been identified inside a Shanghai data center despite export restrictions.",
+   "kind": "fact",
+   "horizon": "today",
+   "tracks": [
+    {
+     "id": "co-nvidia",
+     "fit": "yes"
+    },
+    {
+     "id": "nvidia-after-huang",
+     "fit": "partly"
+    },
+    {
+     "id": "china-power",
+     "fit": "partly"
+    }
+   ],
+   "found": "2026-12-11"
+  },
+  {
+   "id": "50pnLiEbL18-0",
+   "video": "50pnLiEbL18",
+   "channel": "Bloomberg Podcasts",
+   "title": "Nvidia Blackwell Chips; Altria Lower; SAP Job Cuts | Stock Movers",
+   "published": "2026-11-27",
+   "start": 29,
+   "end": 77,
+   "speaker": "Bloomberg Radio Host",
+   "credential": "Host, Bloomberg Radio",
+   "practises": false,
+   "line": "It reveals for the first time that Nvidia's Blackwell processors found their way into Chinese data centers that have ties to Alice Wong and Megaspeed.",
+   "gist": "Regulatory filings show Nvidia's Blackwell AI chips reached a Shanghai data center tied to Megaspeed and were used as collateral for loans.",
+   "kind": "fact",
+   "horizon": "today",
+   "tracks": [
+    {
+     "id": "co-nvidia",
+     "fit": "yes"
+    },
+    {
+     "id": "china-power",
+     "fit": "partly"
+    }
+   ],
+   "found": "2026-12-11"
+  },
+  {
    "id": "EJ0L2lzi6Ts-0",
    "video": "EJ0L2lzi6Ts",
    "channel": "Bloomberg Podcasts",
@@ -1986,6 +2206,114 @@
    "found": "2026-12-09"
   },
   {
+   "id": "PScxLpeOLoc-0",
+   "video": "PScxLpeOLoc",
+   "channel": "Alex Wanderlust",
+   "title": "tech news nov 26 anthropic founders sell 280 million dollars in stock amazon buys chip tech for 75 b",
+   "published": "2026-11-26",
+   "start": 20,
+   "end": 31,
+   "speaker": "Emily",
+   "credential": "",
+   "practises": false,
+   "line": "According to filings from Monday, Dario Amodei and his sister Daniela Amodei, the two co-founders, each sold more than 3.37 million shares, worth more than $280 million apiece.",
+   "gist": "Anthropic co-founders Dario and Daniela Amodei sold over $280 million in stock each just one week after the IPO.",
+   "kind": "fact",
+   "horizon": "today",
+   "tracks": [
+    {
+     "id": "co-anthropic",
+     "fit": "yes"
+    },
+    {
+     "id": "anthropic-ipo",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-11"
+  },
+  {
+   "id": "PScxLpeOLoc-1",
+   "video": "PScxLpeOLoc",
+   "channel": "Alex Wanderlust",
+   "title": "tech news nov 26 anthropic founders sell 280 million dollars in stock amazon buys chip tech for 75 b",
+   "published": "2026-11-26",
+   "start": 104,
+   "end": 125,
+   "speaker": "Emily",
+   "credential": "",
+   "practises": false,
+   "line": "Nvidia supplies up to 4.7 gigawatts, about 42% of Anthropic's total capacity.",
+   "gist": "Anthropic is diversifying its chip demand away from Nvidia, allocating major long-term capacity to Google TPUs and Amazon Trainium.",
+   "kind": "data",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "co-anthropic",
+     "fit": "yes"
+    },
+    {
+     "id": "co-nvidia",
+     "fit": "yes"
+    },
+    {
+     "id": "idea-demand",
+     "fit": "partly"
+    }
+   ],
+   "found": "2026-12-11"
+  },
+  {
+   "id": "PScxLpeOLoc-2",
+   "video": "PScxLpeOLoc",
+   "channel": "Alex Wanderlust",
+   "title": "tech news nov 26 anthropic founders sell 280 million dollars in stock amazon buys chip tech for 75 b",
+   "published": "2026-11-26",
+   "start": 172,
+   "end": 182,
+   "speaker": "Emily",
+   "credential": "",
+   "practises": false,
+   "line": "From late 2027, Amazon plans to start selling Trainium to outside customers, competing directly with Nvidia.",
+   "gist": "Amazon plans to commercialise its in-house Trainium chips for external customers by late 2027 to rival Nvidia directly.",
+   "kind": "fact",
+   "horizon": "years",
+   "tracks": [
+    {
+     "id": "co-nvidia",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-11"
+  },
+  {
+   "id": "PScxLpeOLoc-3",
+   "video": "PScxLpeOLoc",
+   "channel": "Alex Wanderlust",
+   "title": "tech news nov 26 anthropic founders sell 280 million dollars in stock amazon buys chip tech for 75 b",
+   "published": "2026-11-26",
+   "start": 298,
+   "end": 316,
+   "speaker": "Emily",
+   "credential": "",
+   "practises": false,
+   "line": "The price is $29,990 before taxes. But there are two catches: a $1,000 deposit that you cannot get back, and a mandatory Autonomy Subscription of $299 a month.",
+   "gist": "Tesla's Cybercab costs under $30,000 upfront but requires a non-refundable deposit and a permanent $299 monthly subscription for the car to operate.",
+   "kind": "data",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "idea-customer",
+     "fit": "yes"
+    },
+    {
+     "id": "musk-consciousness",
+     "fit": "partly"
+    }
+   ],
+   "found": "2026-12-11"
+  },
+  {
    "id": "vEKskY7YPBE-0",
    "video": "vEKskY7YPBE",
    "channel": "Arirang News",
@@ -2038,6 +2366,99 @@
     }
    ],
    "found": "2026-12-04"
+  },
+  {
+   "id": "z6uhseQ37GQ-0",
+   "video": "z6uhseQ37GQ",
+   "channel": "Bloomberg Podcasts",
+   "title": "Nvidia U-Turn Is Bad News For Anthropic, Says Parmy Olson",
+   "published": "2026-11-25",
+   "start": 62,
+   "end": 106,
+   "speaker": "Parmy Olson",
+   "credential": "Bloomberg Opinion Columnist",
+   "practises": false,
+   "line": "Huang is a big cheerleader for open weight, aka open source AI systems. Dario Amodei and Anthropic, very much against open source AI systems because they could be misused.",
+   "gist": "Nvidia's Jensen Huang champions open-source AI, whereas Anthropic's Dario Amodei opposes it over safety risks and takes a far more hawkish stance toward China.",
+   "kind": "explanation",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "co-anthropic",
+     "fit": "yes"
+    },
+    {
+     "id": "co-nvidia",
+     "fit": "yes"
+    },
+    {
+     "id": "nvidia-after-huang",
+     "fit": "partly"
+    }
+   ],
+   "found": "2026-12-11"
+  },
+  {
+   "id": "z6uhseQ37GQ-1",
+   "video": "z6uhseQ37GQ",
+   "channel": "Bloomberg Podcasts",
+   "title": "Nvidia U-Turn Is Bad News For Anthropic, Says Parmy Olson",
+   "published": "2026-11-25",
+   "start": 178,
+   "end": 238,
+   "speaker": "Parmy Olson",
+   "credential": "Bloomberg Opinion Columnist",
+   "practises": false,
+   "line": "Now that Anthropic has a fiduciary duty to shareholders, to public investors, do they need to actually start reassessing that stance and softening it a little bit?",
+   "gist": "Unlike Nvidia, which enjoys White House backing, Anthropic's strained political relationship may force it to compromise its strict AI safety principles now that it is public.",
+   "kind": "view",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "co-anthropic",
+     "fit": "yes"
+    },
+    {
+     "id": "anthropic-ipo",
+     "fit": "yes"
+    },
+    {
+     "id": "nvidia-after-huang",
+     "fit": "partly"
+    }
+   ],
+   "found": "2026-12-11"
+  },
+  {
+   "id": "z6uhseQ37GQ-2",
+   "video": "z6uhseQ37GQ",
+   "channel": "Bloomberg Podcasts",
+   "title": "Nvidia U-Turn Is Bad News For Anthropic, Says Parmy Olson",
+   "published": "2026-11-25",
+   "start": 298,
+   "end": 328,
+   "speaker": "Parmy Olson",
+   "credential": "Bloomberg Opinion Columnist",
+   "practises": false,
+   "line": "Anthropic is really being squeezed by these cheaper models. So it needs to stay on the frontier... and it can charge a premium on that, and it's going to need to keep doing that as these token prices start coming down.",
+   "gist": "Anthropic is being squeezed by cheaper AI models and must retain the performance frontier to keep charging premium prices as token costs drop.",
+   "kind": "explanation",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "co-anthropic",
+     "fit": "yes"
+    },
+    {
+     "id": "idea-customer",
+     "fit": "yes"
+    },
+    {
+     "id": "idea-demand",
+     "fit": "partly"
+    }
+   ],
+   "found": "2026-12-11"
   },
   {
    "id": "RW5B3LyCWZY-0",
