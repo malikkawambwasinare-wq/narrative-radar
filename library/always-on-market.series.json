@@ -1,0 +1,407 @@
+{
+ "id": "always-on-market",
+ "cat": "money",
+ "region": "world",
+ "g": "g2",
+ "glow": "rgba(240,90,90,.4)",
+ "shelf": true,
+ "name": "A market that never closes, in the age of AI hackers",
+ "stance": "Tracked",
+ "status": "Since 6 December 2026 US stocks trade 23 hours a day. Overnight volume is under 1%, only limit orders are allowed, and the night shift is thin. At the same time attackers armed with AI are going after banks and wealth firms. The question: are the quiet hours the new weak point? Tracked daily with the linked AI hacking and Nvidia chips stories.",
+ "claim": "A market that never sleeps meets attackers that never sleep: the overnight hours are thin, automated and less watched, which makes them the likeliest place for the first big AI-era market accident.",
+ "born": 2010,
+ "watched": 21,
+ "eps": [
+  {
+   "n": "Episode 1",
+   "title": "The bell, and the promise of always-on",
+   "why": "Markets used to close every night and humans watched the open. Brokers, new overnight venues and the SEC pushed for round-the-clock trading. What they promised, and what they sell.",
+   "videos": [
+    {
+     "id": "p94pmoeOe3c",
+     "title": "Robinhood CEO says company could lead the '24/7' trading market",
+     "channel": "Yahoo Finance",
+     "length": "6:50",
+     "published": "2023-12-04",
+     "name": "24-hour trading as the future industry standard",
+     "role": "Vlad Tenev · Robinhood Co-Founder and CEO",
+     "why": "The shift toward 24-hour stock markets",
+     "start": 142,
+     "end": 226,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "SY5fgs_y00I",
+     "title": "After Hours and Overnight Trading on thinkorswim®",
+     "channel": "Charles Schwab",
+     "length": "3:38",
+     "published": "2025-02-11",
+     "name": "Overview of Extended Trading Hours",
+     "role": "Host · Platform presenter",
+     "why": "Explaining the 24/5 trading schedule and settlement rules",
+     "start": 1,
+     "end": 101,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "avZqK3Vgrmw",
+     "title": "Blue Ocean ATS Dominates Overnight Trading, Expects to Maintain Edge for 3-5 Years",
+     "channel": "John Lothian News (JLN)",
+     "length": "4:01",
+     "published": "2025-03-20",
+     "name": "24/5 Trading is Already a Global Reality",
+     "role": "Brian Hyndman · CEO, Blue Ocean",
+     "why": "Overview of current overnight trading landscape",
+     "start": 0,
+     "end": 76,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "c5FNr98ANwI",
+     "title": "Markets Never Sleep | The Evolution of Market Access with Robinhood & Bruce Markets",
+     "channel": "Robinhood",
+     "length": "30:34",
+     "published": "2026-11-16",
+     "name": "Historical Context of Market Hours and Continuous Trading",
+     "role": "Jason Wallach · CEO of Bruce Markets, LLC",
+     "why": "History of stock market trading hours from 1792 onward",
+     "start": 720,
+     "end": 963,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "rES0sl5MrdE",
+     "title": "Modernizing Market Infrastructure | Material Matters with SEC Chairman Paul Atkins",
+     "channel": "U.S. Securities and Exchange Commission",
+     "length": "45:04",
+     "published": "2026-11-20",
+     "name": "The Shift to 24/5 and 24/7 Trading",
+     "role": "Jamie Selway · SEC Director, The Division of Trading and Markets",
+     "why": "Discussion on overnight trading volumes and exchange hours expansion",
+     "start": 1154,
+     "end": 1226,
+     "sells": "",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "n": "Episode 2",
+   "title": "When the machines went wrong",
+   "why": "Flash crashes, risky ultra-short options and now AI trading agents: what happens when speed meets thin markets and nobody is watching.",
+   "videos": [
+    {
+     "id": "htHUJOgX_nw",
+     "title": "Flash Crash 2010: Trader Relives Nightmare Three Years Later",
+     "channel": "IBTimesTV",
+     "length": "5:09",
+     "published": "2013-05-06",
+     "name": "Mark Otto on the Flash Crash Experience",
+     "role": "Mark Otto · Director at Knight Capital and Floor Official",
+     "why": "The events and market impact of the May 6, 2010 flash crash",
+     "start": 27,
+     "end": 187,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "5atTocDOTpY",
+     "title": "0DTE: Inside the Explosion of Ultra-Risky Options Trading | WSJ",
+     "channel": "The Wall Street Journal",
+     "length": "5:16",
+     "published": "2023-10-15",
+     "name": "The Rise of 0DTE Options",
+     "role": "Gunjan Banerji · WSJ Markets Reporter",
+     "why": "Explosion in popularity of zero-days-to-expiration options",
+     "start": 4,
+     "end": 80,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "1zW6Uu21Q40",
+     "title": "The Rise Of AI-Powered Trading Agents",
+     "channel": "CNBC",
+     "length": "8:36",
+     "published": "2026-07-28",
+     "name": "Automating Portfolio Strategies",
+     "role": "Yun Li · Markets and Investing Reporter, CNBC",
+     "why": "Brokerage integration of AI agents and execution guardrails",
+     "start": 217,
+     "end": 356,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "cbdl6LtCqLA",
+     "title": "Robinhood launches AI trading agents",
+     "channel": "Fox Business Clips",
+     "length": "8:31",
+     "published": "2026-09-30",
+     "name": "Robinhood Agents: Putting Hedge-Fund Power in Your Pocket",
+     "role": "Vlad Tenev · Robinhood Chairman and CEO",
+     "why": "The launch of Robinhood's AI trading agents",
+     "start": 39,
+     "end": 130,
+     "sells": "",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "n": "Episode 3",
+   "title": "The AI hacking threat",
+   "why": "Attackers with AI tools are going after banks and wealth firms; defenders admit their systems weren't built for it. Linked to the AI hacking story.",
+   "videos": [
+    {
+     "id": "Fg9hCKH1sYs",
+     "title": "Hackers expose deep cybersecurity vulnerabilities in AI | BBC News",
+     "channel": "BBC News",
+     "length": "20:58",
+     "published": "2024-06-27",
+     "name": "The Threat of Deepfakes to Reality and Democracy",
+     "role": "Connor Leahy · CEO of Conjecture",
+     "why": "How AI-generated deepfakes make it impossible to tell what is real, threatening democratic systems",
+     "start": 699,
+     "end": 862,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "0tHb6U2604g",
+     "title": "AI ATTACKS! How Hackers Weaponize Artificial Intelligence",
+     "channel": "IBM Technology",
+     "length": "18:36",
+     "published": "2025-11-18",
+     "name": "Introduction to AI Attacks and Brute-force AI",
+     "role": "Jeff Crume · Distinguished Engineer at IBM",
+     "why": "Overview of AI-powered cyberattacks and login testing frameworks.",
+     "start": 0,
+     "end": 108,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "SPavR0H_wcw",
+     "title": "Is AI coming for your online banking? | DW News",
+     "channel": "DW News",
+     "length": "10:36",
+     "published": "2026-12-05",
+     "name": "Is AI Coming for Online Banking?",
+     "role": "Pablo Foley Elias · DW Reporter",
+     "why": "Introduction to AI threats in banking",
+     "start": 0,
+     "end": 97,
+     "sells": "",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "n": "Episode 4",
+   "title": "The turn: 23-hour trading from 6 December 2026",
+   "why": "Nasdaq and NYSE Arca open overnight sessions: 9pm Eastern, 23 hours a day, five days a week, limit orders only, under 1% of volume so far. The NYSE says more hours mean more liquidity; critics say thin hours mean bigger swings.",
+   "videos": [
+    {
+     "id": "cwOCoiSsWPU",
+     "title": "How the NYSE Is Preparing to Let Stocks Trade All Night",
+     "channel": "Bloomberg Television",
+     "length": "5:16",
+     "published": "2026-12-04",
+     "name": "The Shift to 23-Hour Trading",
+     "role": "Kevin Tyrrell · NYSE Chief Product Officer",
+     "why": "Reasons for launching extended trading hours",
+     "start": 22,
+     "end": 86,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "UCrXtuFJh1A",
+     "title": "The Hidden Risks Of A Stock Market That Never Closes",
+     "channel": "CNBC",
+     "length": "5:33",
+     "published": "2026-12-07",
+     "name": "Wall Street gears up for extended trading",
+     "role": "Sean Conlon · Reporter, CNBC",
+     "why": "Introduction to 23/5 trading expansion and industry push",
+     "start": 0,
+     "end": 76,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "10q2D3xuv3s",
+     "title": "Wall Street launches 23-hour trading: Who really benefits? | DW News",
+     "channel": "DW News",
+     "length": "9:17",
+     "published": "2026-12-07",
+     "name": "Volume and Hours of 23-Hour Trading",
+     "role": "Dennis Dick · Chief Market Strategist, Stock Trader Network",
+     "why": "Breakdown of trading volumes across different market sessions",
+     "start": 56,
+     "end": 200,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "0_vqNzX9aO8",
+     "title": "Wall Street’s shift to 23-hour trading: What it means for Asian investors",
+     "channel": "CNA",
+     "length": "3:12",
+     "published": "2026-12-07",
+     "name": "Liquidity and Execution Risks",
+     "role": "Charu Chanana · Chief Investment Strategist, Saxo Singapore",
+     "why": "The risks of lower liquidity and wider spreads during overnight trading",
+     "start": 100,
+     "end": 192,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "KQwvzYqaa-M",
+     "title": "NYSE President on 23-Hour Trading Day",
+     "channel": "Bloomberg Television",
+     "length": "11:10",
+     "published": "2026-12-07",
+     "name": "Collaboration with Asian Exchanges and the 24-Hour Future",
+     "role": "Lynn Martin · NYSE Group President",
+     "why": "APAC collaboration and future 24-hour prospects",
+     "start": 471,
+     "end": 670,
+     "sells": "",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "n": "Now",
+   "title": "Now: what's happening",
+   "now": true,
+   "why": "The first days of the overnight market, and the daily news from this story and the linked AI hacking and Nvidia chips stories.",
+   "videos": []
+  }
+ ],
+ "terms": [
+  {
+   "term": "23/5 trading",
+   "meaning": "Stocks trade 23 hours a day, five days a week; a one-hour break each weekday evening.",
+   "who": "Nasdaq, NYSE Arca",
+   "added": "2026-12-09"
+  },
+  {
+   "term": "Limit order",
+   "meaning": "An order to buy or sell only at a set price or better. The only kind allowed overnight.",
+   "who": "Exchanges",
+   "added": "2026-12-09"
+  },
+  {
+   "term": "Good-till-cancelled (GTC)",
+   "meaning": "A limit order that stays live; it can now fill at 3am in a sudden swing.",
+   "who": "Brokers",
+   "added": "2026-12-09"
+  },
+  {
+   "term": "Liquidity",
+   "meaning": "How easily you can trade without moving the price. Thin overnight.",
+   "who": "Market makers",
+   "added": "2026-12-09"
+  },
+  {
+   "term": "Flash crash",
+   "meaning": "A sudden collapse and recovery in minutes, often driven by automated trading.",
+   "who": "Regulators",
+   "added": "2026-12-09"
+  },
+  {
+   "term": "AI trading agent",
+   "meaning": "Software that decides and places trades by itself on someone's behalf.",
+   "who": "Brokers, Robinhood",
+   "added": "2026-12-09"
+  }
+ ],
+ "predictions": [
+  {
+   "series": "always-on-market",
+   "made": "2026-12-09",
+   "by": "draft for Malik",
+   "id": "aom-night-crash",
+   "statement": "A flash crash or trading halt in the overnight session hits a major US stock or ETF by 30 June 2027.",
+   "decide_by": "2027-06-30",
+   "watch_for": [
+    "overnight price spikes on earnings or news",
+    "halts outside regular hours",
+    "broker complaints about overnight fills"
+   ],
+   "keywords": [
+    "overnight",
+    "flash crash",
+    "trading halt",
+    "after hours"
+   ],
+   "evidence": [],
+   "reached": {},
+   "travel": {},
+   "stage": 0
+  },
+  {
+   "series": "always-on-market",
+   "made": "2026-12-09",
+   "by": "draft for Malik",
+   "id": "aom-exchange-attack",
+   "statement": "A cyberattack blamed on state or AI-driven hackers disrupts a US exchange or major broker by the end of 2027.",
+   "decide_by": "2027-12-31",
+   "watch_for": [
+    "FBI and CISA warnings",
+    "AI hacking tools in the wild",
+    "outages first called 'technical'"
+   ],
+   "keywords": [
+    "cyberattack",
+    "hack",
+    "exchange outage",
+    "broker outage"
+   ],
+   "evidence": [],
+   "reached": {},
+   "travel": {},
+   "stage": 0
+  },
+  {
+   "series": "always-on-market",
+   "made": "2026-12-09",
+   "by": "draft for Malik",
+   "id": "aom-volume-3pct",
+   "statement": "Overnight trading passes 3% of total US share volume by the end of 2027.",
+   "decide_by": "2027-12-31",
+   "watch_for": [
+    "monthly overnight volume figures",
+    "brokers adding 23/5",
+    "Asian investors' activity"
+   ],
+   "keywords": [
+    "overnight trading",
+    "23-hour",
+    "24-hour trading",
+    "overnight volume"
+   ],
+   "evidence": [],
+   "reached": {},
+   "travel": {},
+   "stage": 0
+  }
+ ],
+ "debate": {
+  "statement": "Do more trading hours make markets deeper and calmer, or thinner and easier to break?",
+  "camps": [
+   "Deeper and calmer",
+   "Thinner and easier to break"
+  ]
+ },
+ "pieces": 17,
+ "updated": "2026-12-11"
+}
