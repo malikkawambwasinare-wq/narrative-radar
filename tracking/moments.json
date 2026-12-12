@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T22:16:40.813131+00:00",
+ "updated": "2026-12-12T13:39:23.329711+00:00",
  "moments": [
   {
    "id": "TGFUb6w1hCo-0",
@@ -2366,6 +2366,350 @@
     }
    ],
    "found": "2026-12-04"
+  },
+  {
+   "id": "Y8b9rnbGdRI-0",
+   "video": "Y8b9rnbGdRI",
+   "channel": "NDTV",
+   "title": "Nvidia Chief Jensen Huang Faces Congressional Testimony As Trump Weighs Possible Pardon",
+   "published": "2026-11-25",
+   "start": 64,
+   "end": 95,
+   "speaker": "Akshobh Giridharadas",
+   "credential": "U.S. editor, NDTV",
+   "practises": false,
+   "line": "President Trump said the bigger risk in national security, the bigger risk for America's AI dominance is not having Jensen Huang in.",
+   "gist": "Donald Trump considers losing Jensen Huang a greater risk to US AI leadership than any controversy over his conduct.",
+   "kind": "view",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "co-nvidia",
+     "fit": "yes"
+    },
+    {
+     "id": "nvidia-after-huang",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-12"
+  },
+  {
+   "id": "Y8b9rnbGdRI-1",
+   "video": "Y8b9rnbGdRI",
+   "channel": "NDTV",
+   "title": "Nvidia Chief Jensen Huang Faces Congressional Testimony As Trump Weighs Possible Pardon",
+   "published": "2026-11-25",
+   "start": 211,
+   "end": 246,
+   "speaker": "Akshobh Giridharadas",
+   "credential": "U.S. editor, NDTV",
+   "practises": false,
+   "line": "How much time will Jensen Huang actually have to run his own company if he is in Capitol every day speaking to all these committees?",
+   "gist": "Escalating congressional hearings into Huang's China links risk distracting him from leading Nvidia well into 2027.",
+   "kind": "question",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "co-nvidia",
+     "fit": "yes"
+    },
+    {
+     "id": "nvidia-after-huang",
+     "fit": "yes"
+    },
+    {
+     "id": "china-power",
+     "fit": "partly"
+    }
+   ],
+   "found": "2026-12-12"
+  },
+  {
+   "id": "6sjD-DXkQeU-0",
+   "video": "6sjD-DXkQeU",
+   "channel": "NDTV Profit",
+   "title": "Jensen Huang Returns To Nvidia Within 11 Days, But Can Nvidia's Board Be Trusted?",
+   "published": "2026-11-25",
+   "start": 397,
+   "end": 465,
+   "speaker": "Lindsey Stewart",
+   "credential": "Director, Institutional Insights, Morningstar",
+   "practises": true,
+   "line": "if the market has decided that Nvidia is worth 30% more with Jensen Huang than without him, that isn't something a board can just ignore.",
+   "gist": "Nvidia's board was compelled to reinstate Jensen Huang by market pressure after investors wiped value without him, despite unresolved governance questions.",
+   "kind": "view",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "co-nvidia",
+     "fit": "yes"
+    },
+    {
+     "id": "nvidia-after-huang",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-12"
+  },
+  {
+   "id": "6sjD-DXkQeU-1",
+   "video": "6sjD-DXkQeU",
+   "channel": "NDTV Profit",
+   "title": "Jensen Huang Returns To Nvidia Within 11 Days, But Can Nvidia's Board Be Trusted?",
+   "published": "2026-11-25",
+   "start": 825,
+   "end": 866,
+   "speaker": "Dr Chris Moos",
+   "credential": "Lecturer, Organisation Studies, Oxford University",
+   "practises": false,
+   "line": "having a leader at the top which has made himself, through his own actions, indispensable... in the long run, this can be a strategy for failure",
+   "gist": "Allowing a founder to build a structure with 60 direct reports and no successor creates acute single-person risk for shareholders.",
+   "kind": "explanation",
+   "horizon": "years",
+   "tracks": [
+    {
+     "id": "co-nvidia",
+     "fit": "yes"
+    },
+    {
+     "id": "nvidia-after-huang",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-12"
+  },
+  {
+   "id": "6sjD-DXkQeU-2",
+   "video": "6sjD-DXkQeU",
+   "channel": "NDTV Profit",
+   "title": "Jensen Huang Returns To Nvidia Within 11 Days, But Can Nvidia's Board Be Trusted?",
+   "published": "2026-11-25",
+   "start": 1058,
+   "end": 1124,
+   "speaker": "Prof Dr Dennis-Kenji Kipker",
+   "credential": "Cyberintelligence Institute",
+   "practises": true,
+   "line": "the man at the center of the questions is now the man answering them, and he is a witness and the chief executive at the same time",
+   "gist": "Reinstating Huang before federal investigations finish leaves Nvidia with an executive who is simultaneously the subject of probes and the leader managing them.",
+   "kind": "view",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "co-nvidia",
+     "fit": "yes"
+    },
+    {
+     "id": "nvidia-after-huang",
+     "fit": "yes"
+    },
+    {
+     "id": "china-power",
+     "fit": "partly"
+    }
+   ],
+   "found": "2026-12-12"
+  },
+  {
+   "id": "6sjD-DXkQeU-3",
+   "video": "6sjD-DXkQeU",
+   "channel": "NDTV Profit",
+   "title": "Jensen Huang Returns To Nvidia Within 11 Days, But Can Nvidia's Board Be Trusted?",
+   "published": "2026-11-25",
+   "start": 1176,
+   "end": 1205,
+   "speaker": "Lindsey Stewart",
+   "credential": "Director, Institutional Insights, Morningstar",
+   "practises": true,
+   "line": "Nvidia is at the center of an interconnected web of financing and vendor and supplier relationships within the AI ecosystem",
+   "gist": "The dense network of financing and supplier relationships around Nvidia introduces broad systemic vulnerabilities across the AI sector.",
+   "kind": "explanation",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "co-nvidia",
+     "fit": "yes"
+    },
+    {
+     "id": "nvidia-after-huang",
+     "fit": "yes"
+    },
+    {
+     "id": "ai-debt",
+     "fit": "partly"
+    }
+   ],
+   "found": "2026-12-12"
+  },
+  {
+   "id": "6sjD-DXkQeU-4",
+   "video": "6sjD-DXkQeU",
+   "channel": "NDTV Profit",
+   "title": "Jensen Huang Returns To Nvidia Within 11 Days, But Can Nvidia's Board Be Trusted?",
+   "published": "2026-11-25",
+   "start": 1305,
+   "end": 1377,
+   "speaker": "Prof Dr Dennis-Kenji Kipker",
+   "credential": "Cyberintelligence Institute",
+   "practises": true,
+   "line": "export controls were built to slow China down on one hand, but if they leak right through Nvidia's own sales channels, the story is no longer about a smuggler",
+   "gist": "Allegations of illicit chip diversion to China threaten Nvidia with severe regulatory penalties and a loss of political standing in Washington.",
+   "kind": "explanation",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "china-power",
+     "fit": "yes"
+    },
+    {
+     "id": "co-nvidia",
+     "fit": "yes"
+    },
+    {
+     "id": "nvidia-after-huang",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-12"
+  },
+  {
+   "id": "6sjD-DXkQeU-5",
+   "video": "6sjD-DXkQeU",
+   "channel": "NDTV Profit",
+   "title": "Jensen Huang Returns To Nvidia Within 11 Days, But Can Nvidia's Board Be Trusted?",
+   "published": "2026-11-25",
+   "start": 1474,
+   "end": 1536,
+   "speaker": "Ayesha Tariq",
+   "credential": "CFA & Co-founder, MacroVisor",
+   "practises": true,
+   "line": "if you look at how this circular financing has been set up, it's very risky, but at the same time I would say it's very, very clever",
+   "gist": "The AI trade suffered a sharp pullback when Nvidia's interim leadership signaled plans to curb the circular financing arrangements supporting the ecosystem.",
+   "kind": "explanation",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "ai-debt",
+     "fit": "yes"
+    },
+    {
+     "id": "co-nvidia",
+     "fit": "yes"
+    },
+    {
+     "id": "nvidia-after-huang",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-12"
+  },
+  {
+   "id": "x0HKvsQpNEI-0",
+   "video": "x0HKvsQpNEI",
+   "channel": "Bloomberg Podcasts",
+   "title": "Bloomberg News Now | AI Fears Hit Markets, Nvidia Faces Washington Scrutiny",
+   "published": "2026-11-25",
+   "start": 35,
+   "end": 54,
+   "speaker": "Ven Ram",
+   "credential": "Cross-Asset Strategist, Bloomberg News",
+   "practises": true,
+   "line": "The markets have been worried about the debt binge surrounding the AI build out, the circular financing, and the need for the Federal Reserve to keep raising interest rates",
+   "gist": "AI markets are falling under pressure from circular financing concerns, elevated debt levels, and the dampening impact of higher interest rates on future payoffs.",
+   "kind": "explanation",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "ai-debt",
+     "fit": "yes"
+    },
+    {
+     "id": "idea-demand",
+     "fit": "partly"
+    }
+   ],
+   "found": "2026-12-12"
+  },
+  {
+   "id": "x0HKvsQpNEI-1",
+   "video": "x0HKvsQpNEI",
+   "channel": "Bloomberg Podcasts",
+   "title": "Bloomberg News Now | AI Fears Hit Markets, Nvidia Faces Washington Scrutiny",
+   "published": "2026-11-25",
+   "start": 90,
+   "end": 119,
+   "speaker": "Ann Lipton",
+   "credential": "Professor of Law, University of Colorado Boulder",
+   "practises": false,
+   "line": "We're still in the situation where a lot of people seem to feel that he is this one man underpinning a huge amount of the American economy right now.",
+   "gist": "Jensen Huang's ongoing refusal to institute a formal succession plan leaves Nvidia and the broader economy exposed to immense single-person risk.",
+   "kind": "view",
+   "horizon": "years",
+   "tracks": [
+    {
+     "id": "nvidia-after-huang",
+     "fit": "yes"
+    },
+    {
+     "id": "co-nvidia",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-12"
+  },
+  {
+   "id": "x0HKvsQpNEI-2",
+   "video": "x0HKvsQpNEI",
+   "channel": "Bloomberg Podcasts",
+   "title": "Bloomberg News Now | AI Fears Hit Markets, Nvidia Faces Washington Scrutiny",
+   "published": "2026-11-25",
+   "start": 184,
+   "end": 217,
+   "speaker": "Courtney Donohoe",
+   "credential": "Bloomberg News",
+   "practises": false,
+   "line": "In the Post interview, the president said he didn't think a pardon would be necessary, and that he also thought about having the US government take a stake in Nvidia.",
+   "gist": "Donald Trump indicated that Jensen Huang should be forthright with lawmakers and floated the idea of the federal government taking a direct stake in Nvidia.",
+   "kind": "fact",
+   "horizon": "today",
+   "tracks": [
+    {
+     "id": "nvidia-after-huang",
+     "fit": "yes"
+    },
+    {
+     "id": "co-nvidia",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-12"
+  },
+  {
+   "id": "x0HKvsQpNEI-3",
+   "video": "x0HKvsQpNEI",
+   "channel": "Bloomberg Podcasts",
+   "title": "Bloomberg News Now | AI Fears Hit Markets, Nvidia Faces Washington Scrutiny",
+   "published": "2026-11-25",
+   "start": 217,
+   "end": 243,
+   "speaker": "Nathan Hager",
+   "credential": "Bloomberg News",
+   "practises": false,
+   "line": "Another high-profile AI-related company begins the trading day below its IPO price of $83 a share. That would be Anthropic.",
+   "gist": "Anthropic slipped beneath its $83 IPO price, falling more than 5% in premarket trading as volatility hit newly public AI firms.",
+   "kind": "fact",
+   "horizon": "today",
+   "tracks": [
+    {
+     "id": "anthropic-ipo",
+     "fit": "yes"
+    },
+    {
+     "id": "co-anthropic",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-12"
   },
   {
    "id": "z6uhseQ37GQ-0",
