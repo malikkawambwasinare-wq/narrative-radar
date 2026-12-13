@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T13:39:23.329711+00:00",
+ "updated": "2026-12-13T13:44:24.502304+00:00",
  "moments": [
   {
    "id": "TGFUb6w1hCo-0",
@@ -2803,6 +2803,373 @@
     }
    ],
    "found": "2026-12-11"
+  },
+  {
+   "id": "cD7KzCRVFrA-0",
+   "video": "cD7KzCRVFrA",
+   "channel": "NDTV",
+   "title": "Trump Personally Intervened To Bring Jensen Huang Back As Nvidia CEO: New York Times Report",
+   "published": "2026-11-24",
+   "start": 38,
+   "end": 66,
+   "speaker": "Vishal Vivek",
+   "credential": "Reporter, NDTV",
+   "practises": false,
+   "line": "Trump reportedly enlisted Vice President JD Vance to speak directly with Huang and help secure the assurances Nvidia's board needed.",
+   "gist": "The White House pushed for Jensen Huang's return as Nvidia CEO through JD Vance despite US intelligence concerns over Chinese smuggling ties.",
+   "kind": "fact",
+   "horizon": "today",
+   "tracks": [
+    {
+     "id": "co-nvidia",
+     "fit": "yes"
+    },
+    {
+     "id": "nvidia-after-huang",
+     "fit": "yes"
+    },
+    {
+     "id": "china-power",
+     "fit": "partly"
+    }
+   ],
+   "found": "2026-12-13"
+  },
+  {
+   "id": "cD7KzCRVFrA-1",
+   "video": "cD7KzCRVFrA",
+   "channel": "NDTV",
+   "title": "Trump Personally Intervened To Bring Jensen Huang Back As Nvidia CEO: New York Times Report",
+   "published": "2026-11-24",
+   "start": 85,
+   "end": 100,
+   "speaker": "Donald Trump",
+   "credential": "US President",
+   "practises": false,
+   "line": "I've been speaking to the board directly and indirectly, and I felt very strongly about it... because that was, to me, a very important part of our country.",
+   "gist": "Donald Trump confirms he lobbied Nvidia's board directly and indirectly to bring back Jensen Huang, calling the company vital to the country.",
+   "kind": "view",
+   "horizon": "today",
+   "tracks": [
+    {
+     "id": "co-nvidia",
+     "fit": "yes"
+    },
+    {
+     "id": "nvidia-after-huang",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-13"
+  },
+  {
+   "id": "cD7KzCRVFrA-2",
+   "video": "cD7KzCRVFrA",
+   "channel": "NDTV",
+   "title": "Trump Personally Intervened To Bring Jensen Huang Back As Nvidia CEO: New York Times Report",
+   "published": "2026-11-24",
+   "start": 193,
+   "end": 231,
+   "speaker": "Vishal Vivek",
+   "credential": "Reporter, NDTV",
+   "practises": false,
+   "line": "The New York Times reported over the weekend that a woman with whom Huang had an alleged affair was in regular contact with Chinese intelligence operatives during their relationship.",
+   "gist": "Huang returns to Nvidia facing continued scrutiny over reported ties between his alleged mistress and Chinese intelligence operatives, internal misconduct, and congressional inquiries.",
+   "kind": "fact",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "co-nvidia",
+     "fit": "yes"
+    },
+    {
+     "id": "nvidia-after-huang",
+     "fit": "yes"
+    },
+    {
+     "id": "china-power",
+     "fit": "partly"
+    }
+   ],
+   "found": "2026-12-13"
+  },
+  {
+   "id": "nf5xru1bRb4-0",
+   "video": "nf5xru1bRb4",
+   "channel": "FRANCE 24 English",
+   "title": "Republicans, Democrats unite in anger over Trump's Nvidia intervention • FRANCE 24 English",
+   "published": "2026-11-24",
+   "start": 44,
+   "end": 61,
+   "speaker": "Donald Trump",
+   "credential": "US President",
+   "practises": false,
+   "line": "The board decided to do what we wanted to do.",
+   "gist": "Donald Trump confirmed that Nvidia's board of directors complied with his demands to reinstate Jensen Huang as CEO.",
+   "kind": "fact",
+   "horizon": "today",
+   "tracks": [
+    {
+     "id": "co-nvidia",
+     "fit": "yes"
+    },
+    {
+     "id": "nvidia-after-huang",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-13"
+  },
+  {
+   "id": "nf5xru1bRb4-1",
+   "video": "nf5xru1bRb4",
+   "channel": "FRANCE 24 English",
+   "title": "Republicans, Democrats unite in anger over Trump's Nvidia intervention • FRANCE 24 English",
+   "published": "2026-11-24",
+   "start": 72,
+   "end": 139,
+   "speaker": "Douglas Herbert",
+   "credential": "France 24 International Affairs Commentator",
+   "practises": false,
+   "line": "Lawmakers, what people are saying, they're doubling down. They want the hearings, and they want the investigations.",
+   "gist": "Both Democratic and Republican lawmakers are demanding hearings to investigate how government pressure forced Nvidia to reinstate Jensen Huang.",
+   "kind": "fact",
+   "horizon": "today",
+   "tracks": [
+    {
+     "id": "co-nvidia",
+     "fit": "yes"
+    },
+    {
+     "id": "nvidia-after-huang",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-13"
+  },
+  {
+   "id": "nf5xru1bRb4-2",
+   "video": "nf5xru1bRb4",
+   "channel": "FRANCE 24 English",
+   "title": "Republicans, Democrats unite in anger over Trump's Nvidia intervention • FRANCE 24 English",
+   "published": "2026-11-24",
+   "start": 275,
+   "end": 339,
+   "speaker": "Douglas Herbert",
+   "credential": "France 24 International Affairs Commentator",
+   "practises": false,
+   "line": "Donald Trump has basically done trades of about 97, up to 97.5 million dollars since he's returned to office, in Nvidia, 103 trades.",
+   "gist": "Trump's investment accounts traded up to $97.5 million in Nvidia stock across 103 transactions, intensifying conflict-of-interest allegations.",
+   "kind": "data",
+   "horizon": "today",
+   "tracks": [
+    {
+     "id": "co-nvidia",
+     "fit": "yes"
+    },
+    {
+     "id": "nvidia-after-huang",
+     "fit": "partly"
+    }
+   ],
+   "found": "2026-12-13"
+  },
+  {
+   "id": "nf5xru1bRb4-3",
+   "video": "nf5xru1bRb4",
+   "channel": "FRANCE 24 English",
+   "title": "Republicans, Democrats unite in anger over Trump's Nvidia intervention • FRANCE 24 English",
+   "published": "2026-11-24",
+   "start": 400,
+   "end": 460,
+   "speaker": "Douglas Herbert",
+   "credential": "France 24 International Affairs Commentator",
+   "practises": false,
+   "line": "The question is, how independent will it really be if the man being investigated is now the CEO again, reinstated at that company?",
+   "gist": "Nvidia appointed a new compliance officer to enforce China chip export restrictions while Huang faces internal investigations and upcoming Senate testimony.",
+   "kind": "explanation",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "co-nvidia",
+     "fit": "yes"
+    },
+    {
+     "id": "nvidia-after-huang",
+     "fit": "yes"
+    },
+    {
+     "id": "china-power",
+     "fit": "partly"
+    }
+   ],
+   "found": "2026-12-13"
+  },
+  {
+   "id": "HDNsi5IyoEE-0",
+   "video": "HDNsi5IyoEE",
+   "channel": "Yahoo Finance",
+   "title": "Why Jensen Huang's Return Won't Solve Nvidia's Biggest Problems",
+   "published": "2026-11-24",
+   "start": 162,
+   "end": 203,
+   "speaker": "Madhu Namburi",
+   "credential": "Managing Director, General Catalyst",
+   "practises": true,
+   "line": "There is a faith in Jensen that he will help the company navigate through those headwinds, and that's why you're seeing that, but make no mistake, it ain't as easy.",
+   "gist": "Investors trust Jensen Huang to navigate Nvidia through margin pressure and custom chip competition from hyperscalers, though significant hurdles remain.",
+   "kind": "view",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "co-nvidia",
+     "fit": "yes"
+    },
+    {
+     "id": "idea-demand",
+     "fit": "partly"
+    }
+   ],
+   "found": "2026-12-13"
+  },
+  {
+   "id": "HDNsi5IyoEE-1",
+   "video": "HDNsi5IyoEE",
+   "channel": "Yahoo Finance",
+   "title": "Why Jensen Huang's Return Won't Solve Nvidia's Biggest Problems",
+   "published": "2026-11-24",
+   "start": 229,
+   "end": 283,
+   "speaker": "Madhu Namburi",
+   "credential": "Managing Director, General Catalyst",
+   "practises": true,
+   "line": "If you look at the GPU pricing, it has continued to go up, any rental GPU pricing, while the token pricings have been coming down. That's not a sustainable economic model.",
+   "gist": "Lower GPU prices would make AI economically sustainable and accelerate adoption by aligning chip costs with collapsing token prices.",
+   "kind": "explanation",
+   "horizon": "years",
+   "tracks": [
+    {
+     "id": "co-nvidia",
+     "fit": "yes"
+    },
+    {
+     "id": "idea-demand",
+     "fit": "partly"
+    }
+   ],
+   "found": "2026-12-13"
+  },
+  {
+   "id": "HDNsi5IyoEE-2",
+   "video": "HDNsi5IyoEE",
+   "channel": "Yahoo Finance",
+   "title": "Why Jensen Huang's Return Won't Solve Nvidia's Biggest Problems",
+   "published": "2026-11-24",
+   "start": 313,
+   "end": 378,
+   "speaker": "Madhu Namburi",
+   "credential": "Managing Director, General Catalyst",
+   "practises": true,
+   "line": "If that goes away and that supply is now fed back into the system, you could argue that could have a little bit of a ripple effect.",
+   "gist": "A total export ban to China would return $40 billion to $50 billion worth of GPUs into Western supply chains, helping resolve severe backlogs.",
+   "kind": "view",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "co-nvidia",
+     "fit": "yes"
+    },
+    {
+     "id": "idea-demand",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-13"
+  },
+  {
+   "id": "HDNsi5IyoEE-3",
+   "video": "HDNsi5IyoEE",
+   "channel": "Yahoo Finance",
+   "title": "Why Jensen Huang's Return Won't Solve Nvidia's Biggest Problems",
+   "published": "2026-11-24",
+   "start": 384,
+   "end": 449,
+   "speaker": "Madhu Namburi",
+   "credential": "Managing Director, General Catalyst",
+   "practises": true,
+   "line": "With rising interest rates, there's a whole pressure, what is the unit economics, that's why you're seeing that, and Nvidia to large degree is financing and helped finance that.",
+   "gist": "Higher interest rates are squeezing neocloud economics and leading to cancelled contracts across the debt-financed data centre buildout Nvidia helped bankroll.",
+   "kind": "explanation",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "ai-debt",
+     "fit": "yes"
+    },
+    {
+     "id": "co-nvidia",
+     "fit": "yes"
+    },
+    {
+     "id": "idea-demand",
+     "fit": "partly"
+    }
+   ],
+   "found": "2026-12-13"
+  },
+  {
+   "id": "HDNsi5IyoEE-4",
+   "video": "HDNsi5IyoEE",
+   "channel": "Yahoo Finance",
+   "title": "Why Jensen Huang's Return Won't Solve Nvidia's Biggest Problems",
+   "published": "2026-11-24",
+   "start": 483,
+   "end": 518,
+   "speaker": "Madhu Namburi",
+   "credential": "Managing Director, General Catalyst",
+   "practises": true,
+   "line": "In fact, forget that much money, they upsized the deal, they increased the price range, but most importantly the quality of investors they were able to garner.",
+   "gist": "Anthropic's IPO succeeded despite a weak macro environment, upsizing the deal and raising its price range behind strong institutional investor demand.",
+   "kind": "view",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "anthropic-ipo",
+     "fit": "yes"
+    },
+    {
+     "id": "co-anthropic",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-13"
+  },
+  {
+   "id": "HDNsi5IyoEE-5",
+   "video": "HDNsi5IyoEE",
+   "channel": "Yahoo Finance",
+   "title": "Why Jensen Huang's Return Won't Solve Nvidia's Biggest Problems",
+   "published": "2026-11-24",
+   "start": 541,
+   "end": 569,
+   "speaker": "Madhu Namburi",
+   "credential": "Managing Director, General Catalyst",
+   "practises": true,
+   "line": "The most important fact nobody flags, go look at the volume of shares that traded today, that traded even on Friday when it was a bloodbath, it was tiny.",
+   "gist": "Very low post-IPO trading volumes in Anthropic reveal that institutional holders are holding their shares rather than selling into the market downturn.",
+   "kind": "data",
+   "horizon": "today",
+   "tracks": [
+    {
+     "id": "anthropic-ipo",
+     "fit": "yes"
+    },
+    {
+     "id": "co-anthropic",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-13"
   },
   {
    "id": "RW5B3LyCWZY-0",
