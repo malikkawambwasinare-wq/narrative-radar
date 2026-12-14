@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T13:44:24.502304+00:00",
+ "updated": "2026-12-14T15:40:30.530082+00:00",
  "moments": [
   {
    "id": "TGFUb6w1hCo-0",
@@ -3732,6 +3732,141 @@
     }
    ],
    "found": "2026-11-24"
+  },
+  {
+   "id": "byxMks2a-yA-0",
+   "video": "byxMks2a-yA",
+   "channel": "McNallie Money",
+   "title": "Jensen Is Back & AI Stocks Rally | Latest NVDA, ABTC, GRDX, HIVE, APLD, BTDR, KEEL Stock News",
+   "published": "2026-11-23",
+   "start": 594,
+   "end": 645,
+   "speaker": "Anthony Power",
+   "credential": "Co-Founder & CEO, Power Analysis",
+   "practises": true,
+   "line": "the National Security Advisors and their teams have done an assessment... and they're confident now that he possesses no such risk at all.",
+   "gist": "US national security advisers evaluated Jensen Huang and determined he posed no security risk regarding China, facilitating his reinstatement as Nvidia's CEO.",
+   "kind": "fact",
+   "horizon": "today",
+   "tracks": [
+    {
+     "id": "nvidia-after-huang",
+     "fit": "yes"
+    },
+    {
+     "id": "co-nvidia",
+     "fit": "yes"
+    },
+    {
+     "id": "china-power",
+     "fit": "partly"
+    }
+   ],
+   "found": "2026-12-14"
+  },
+  {
+   "id": "byxMks2a-yA-1",
+   "video": "byxMks2a-yA",
+   "channel": "McNallie Money",
+   "title": "Jensen Is Back & AI Stocks Rally | Latest NVDA, ABTC, GRDX, HIVE, APLD, BTDR, KEEL Stock News",
+   "published": "2026-11-23",
+   "start": 686,
+   "end": 723,
+   "speaker": "Anthony Power",
+   "credential": "Co-Founder & CEO, Power Analysis",
+   "practises": true,
+   "line": "We are talking about somebody who has led the way over the last 20 years in terms of of this business... and has effectively in his own head got the next two iterations of chips",
+   "gist": "Donald Trump backed Jensen Huang's return because Huang holds the roadmap for the next two generations of AI chips critical to US tech leadership over China.",
+   "kind": "explanation",
+   "horizon": "years",
+   "tracks": [
+    {
+     "id": "nvidia-after-huang",
+     "fit": "yes"
+    },
+    {
+     "id": "co-nvidia",
+     "fit": "yes"
+    },
+    {
+     "id": "china-power",
+     "fit": "partly"
+    }
+   ],
+   "found": "2026-12-14"
+  },
+  {
+   "id": "byxMks2a-yA-2",
+   "video": "byxMks2a-yA",
+   "channel": "McNallie Money",
+   "title": "Jensen Is Back & AI Stocks Rally | Latest NVDA, ABTC, GRDX, HIVE, APLD, BTDR, KEEL Stock News",
+   "published": "2026-11-23",
+   "start": 835,
+   "end": 867,
+   "speaker": "Anthony Power",
+   "credential": "Co-Founder & CEO, Power Analysis",
+   "practises": true,
+   "line": "considering it had the IPO last week and a very, very, very, very good IPO day, that stock price has pulled back and it's getting closer and closer to that initial IPO buy price at $83.",
+   "gist": "Anthropic's stock has retreated toward its initial $83 IPO price after the initial post-listing surge subsided.",
+   "kind": "data",
+   "horizon": "today",
+   "tracks": [
+    {
+     "id": "anthropic-ipo",
+     "fit": "yes"
+    },
+    {
+     "id": "co-anthropic",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-14"
+  },
+  {
+   "id": "byxMks2a-yA-3",
+   "video": "byxMks2a-yA",
+   "channel": "McNallie Money",
+   "title": "Jensen Is Back & AI Stocks Rally | Latest NVDA, ABTC, GRDX, HIVE, APLD, BTDR, KEEL Stock News",
+   "published": "2026-11-23",
+   "start": 1803,
+   "end": 1865,
+   "speaker": "Anthony Power",
+   "credential": "Co-Founder & CEO, Power Analysis",
+   "practises": true,
+   "line": "The total revenue value of this 18-year agreement for that 150 megawatts is $5.4 billion, and the company says that the base term contract revenue would increase to $12.7 billion if every renewal option is used",
+   "gist": "Applied Digital secured an 18-year, $5.4 billion lease with an investment-grade hyperscaler, highlighting the lengthening contract duration for AI power capacity.",
+   "kind": "data",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "idea-demand",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-14"
+  },
+  {
+   "id": "byxMks2a-yA-4",
+   "video": "byxMks2a-yA",
+   "channel": "McNallie Money",
+   "title": "Jensen Is Back & AI Stocks Rally | Latest NVDA, ABTC, GRDX, HIVE, APLD, BTDR, KEEL Stock News",
+   "published": "2026-11-23",
+   "start": 1898,
+   "end": 1935,
+   "speaker": "Anthony Power",
+   "credential": "Co-Founder & CEO, Power Analysis",
+   "practises": true,
+   "line": "some of those hyperscaler deals... were averaging that sort of $1.6 million to $1.7 million per megawatt. This deal itself suggests that's closer now to $2 million per megawatt of revenue.",
+   "gist": "Hyperscaler AI data center contract pricing has climbed to nearly $2 million per megawatt from earlier benchmarks of $1.6 million to $1.7 million.",
+   "kind": "data",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "idea-demand",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-14"
   },
   {
    "id": "wdZsp1BC6Nc-1",
