@@ -7,7 +7,7 @@
  "shelf": true,
  "name": "The US jobs report",
  "stance": "Tracked",
- "status": "November: payrolls fell 6,000 against an expected gain of 90,000, five days before a Fed meeting where markets priced a hike. First learn what the report is and the system around it; then each day adds the news that bears on the next one (8 January) and the Fed's reading of it.",
+ "status": "November: payrolls fell 6,000 against an expected gain of 90,000. Analysis now focuses on whether AI-driven productivity gains mean the Fed can achieve high GDP growth without the inflation typically associated with a tight labor market.",
  "claim": "The jobs report is the Fed's main monthly reading of the labour market, so the surprise against the estimate moves rates, the dollar and stocks, and now trust in the number is part of the story.",
  "born": 2026,
  "watched": 23,
@@ -269,26 +269,6 @@
      "note": ""
     },
     {
-     "id": "m63B8DNFeL8",
-     "title": "November Jobs See Surprise Loss, Complicate Fed's Rate Hiking Path",
-     "channel": "Schwab Network",
-     "length": "9:17",
-     "published": "2026-12-04",
-     "name": "Initial Breakdown of November Jobs Report",
-     "role": "Kevin Hincks · Senior Manager Trading Services, Charles Schwab & Co., Inc. / Senior Equities Contributor",
-     "why": "November 2026 payroll decline, unemployment rate, and wage growth",
-     "start": 6,
-     "end": 246,
-     "sells": "",
-     "note": "",
-     "echo": [
-      {
-       "date": "2026-12-07",
-       "how": "Confirms the unexpected decline in November jobs by highlighting weakness in seasonal holiday recruitment."
-      }
-     ]
-    },
-    {
      "id": "AMeSGz7kxdI",
      "title": "What the latest jobs report says about the economy",
      "channel": "ABC News",
@@ -321,6 +301,14 @@
       {
        "date": "2026-12-09",
        "how": "Cleveland confirms that the decline in unemployment is due to a lower participation rate rather than genuine hiring strength."
+      },
+      {
+       "date": "2026-12-12",
+       "how": "Romans confirms that the unemployment rate remained low specifically because workers left the labor force."
+      },
+      {
+       "date": "2026-12-13",
+       "how": "It confirms that the drop in labor force participation is the primary reason the unemployment rate did not rise."
       }
      ]
     },
@@ -367,7 +355,13 @@
      "end": 172,
      "sells": "",
      "note": "",
-     "added": "2026-12-09"
+     "added": "2026-12-09",
+     "echo": [
+      {
+       "date": "2026-12-10",
+       "how": "The new expert commentary confirms his view that the Fed remains on track to raise rates by 25 basis points."
+      }
+     ]
     },
     {
      "id": "IeoSHoRAZRw",
@@ -382,7 +376,132 @@
      "end": 242,
      "sells": "",
      "note": "",
-     "added": "2026-12-09"
+     "added": "2026-12-09",
+     "echo": [
+      {
+       "date": "2026-12-11",
+       "how": "Hassett’s view on abundant opportunity confirms Cleveland’s observation of a 1:1 balance between vacancies and seekers."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": "Now",
+   "title": "Now: what's happening",
+   "now": true,
+   "why": "November: payrolls fell 6,000 against an expected gain of 90,000. Analysis now focuses on whether AI-driven productivity gains mean the Fed can achieve high GDP growth without the inflation typically associated with a tight labor market. Latest: No new developments reported since December 13.",
+   "videos": [
+    {
+     "id": "h_xbj-YHBsk",
+     "title": "The AI trade and jobs report push stocks lower: The Investment Committee weighs in",
+     "channel": "CNBC Television",
+     "length": "8:04",
+     "published": "2026-12-04",
+     "name": "Fed is green-lit for 25 basis point hike",
+     "role": "Jim Lebenthal · Partner and Chief Investment Officer, Cerity Partners",
+     "why": "It adds a market expert's view that the Fed will proceed with a quarter-point rate increase despite the soft jobs print.",
+     "start": 327,
+     "end": 428,
+     "sells": "",
+     "note": "",
+     "added": "2026-12-10"
+    },
+    {
+     "id": "CCYf7k2A1Y8",
+     "title": "White House NEC Director Kevin Hassett Talks Jobs Report, Rates | Bloomberg Talks",
+     "channel": "Bloomberg Podcasts",
+     "length": "15:35",
+     "published": "2026-12-04",
+     "name": "Supply-side growth vs rate hikes",
+     "role": "Kevin Hassett · Former Chairman of the Council of Economic Advisers",
+     "why": "It introduces a theoretical framework where supply-side productivity prevents the need for rate hikes despite growth.",
+     "start": 281,
+     "end": 349,
+     "sells": "",
+     "note": "",
+     "added": "2026-12-11"
+    },
+    {
+     "id": "CCYf7k2A1Y8",
+     "title": "White House NEC Director Kevin Hassett Talks Jobs Report, Rates | Bloomberg Talks",
+     "channel": "Bloomberg Podcasts",
+     "length": "15:35",
+     "published": "2026-12-04",
+     "name": "AI and the Productivity Boom",
+     "role": "Kevin Hassett · Former Chairman of the Council of Economic Advisers",
+     "why": "It links high GDP growth to AI-driven efficiency rather than traditional labor market expansion.",
+     "start": 382,
+     "end": 452,
+     "sells": "",
+     "note": "",
+     "added": "2026-12-11"
+    },
+    {
+     "id": "CCYf7k2A1Y8",
+     "title": "White House NEC Director Kevin Hassett Talks Jobs Report, Rates | Bloomberg Talks",
+     "channel": "Bloomberg Podcasts",
+     "length": "15:35",
+     "published": "2026-12-04",
+     "name": "Redefining full employment in a productive economy",
+     "role": "Kevin Hassett · Former Chairman of the Council of Economic Advisers",
+     "why": "He argues that high job opportunity confirms full employment even when payroll numbers miss expectations.",
+     "start": 104,
+     "end": 166,
+     "sells": "",
+     "note": "",
+     "added": "2026-12-11"
+    },
+    {
+     "id": "6rduAGIKyAQ",
+     "title": "Labor market dealt major blow as U.S. economy lost 6,000 jobs in November",
+     "channel": "NBC News",
+     "length": "3:23",
+     "published": "2026-12-04",
+     "name": "Retail and hospitality lead November job losses",
+     "role": "Allie Canal · Business Reporter, NBC News",
+     "why": "It identifies the specific consumer-facing sectors that drove the unexpected payroll decline.",
+     "start": 49,
+     "end": 100,
+     "sells": "",
+     "note": "",
+     "added": "2026-12-12"
+    },
+    {
+     "id": "6rduAGIKyAQ",
+     "title": "Labor market dealt major blow as U.S. economy lost 6,000 jobs in November",
+     "channel": "NBC News",
+     "length": "3:23",
+     "published": "2026-12-04",
+     "name": "Trump claims unprecedented job projections after Warsh call",
+     "role": "Donald Trump · President of the United States",
+     "why": "It introduces the role of executive communication and political narrative in how labor data is received.",
+     "start": 26,
+     "end": 51,
+     "sells": "",
+     "note": "",
+     "added": "2026-12-12"
+    },
+    {
+     "id": "6rduAGIKyAQ",
+     "title": "Labor market dealt major blow as U.S. economy lost 6,000 jobs in November",
+     "channel": "NBC News",
+     "length": "3:23",
+     "published": "2026-12-04",
+     "name": "Inflation continues to outpace wage growth",
+     "role": "Christine Romans · Business Correspondent, NBC News",
+     "why": "It explains how inflation is eroding the value of current wage gains despite the low unemployment rate.",
+     "start": 118,
+     "end": 185,
+     "sells": "",
+     "note": "",
+     "added": "2026-12-12",
+     "echo": [
+      {
+       "date": "2026-12-13",
+       "how": "It reinforces the observation that wage growth is failing to keep pace with inflation."
+      }
+     ]
     }
    ]
   }
@@ -453,6 +572,54 @@
    "meaning": "A state where the number of open job postings exactly matches the number of unemployed people looking for work.",
    "who": "Jeffrey Cleveland",
    "added": "2026-12-09"
+  },
+  {
+   "term": "Market outlier",
+   "meaning": "A data point that deviates significantly from the established trend or consensus expectation.",
+   "who": "Jim Lebenthal",
+   "added": "2026-12-10"
+  },
+  {
+   "term": "Double bottom retest",
+   "meaning": "A technical analysis pattern where asset prices test a previous low before staging a recovery.",
+   "who": "Jim Lebenthal",
+   "added": "2026-12-10"
+  },
+  {
+   "term": "Supply-side shock",
+   "meaning": "Rapid economic growth caused by increased production capacity—like AI adoption—rather than consumer demand pressure.",
+   "who": "Kevin Hassett",
+   "added": "2026-12-11"
+  },
+  {
+   "term": "Supply factors",
+   "meaning": "Influences on growth tied to the efficiency and volume of production rather than the spending of consumers.",
+   "who": "Kevin Hassett",
+   "added": "2026-12-11"
+  },
+  {
+   "term": "Wrong reasons (unemployment)",
+   "meaning": "A drop in the unemployment rate caused by workers leaving the labor force rather than finding new employment.",
+   "who": "Christine Romans",
+   "added": "2026-12-12"
+  },
+  {
+   "term": "Real wages",
+   "meaning": "Wage levels adjusted for inflation to show actual consumer purchasing power.",
+   "who": "Christine Romans",
+   "added": "2026-12-12"
+  },
+  {
+   "term": "Data quality problem",
+   "meaning": "The decline in survey response rates that makes preliminary payroll estimates more prone to large revisions.",
+   "who": "Narrator · Signal Desk US",
+   "added": "2026-12-13"
+  },
+  {
+   "term": "Sectoral job shifts",
+   "meaning": "The movement of employment between industries, such as losses in retail being offset by gains in AI-linked construction.",
+   "who": "Narrator · Signal Desk US",
+   "added": "2026-12-13"
   }
  ],
  "predictions": [
@@ -476,6 +643,46 @@
     "rate hike"
    ],
    "evidence": [
+    {
+     "date": "2026-12-13",
+     "published": "2026-12-05",
+     "id": "kbhzcmN6cXU",
+     "start": 487,
+     "channel": "Signal Desk US",
+     "rung": 1,
+     "leans": "unclear",
+     "note": "The narrator states the conflicting data makes the December 9 rate decision significantly harder for the Fed to call."
+    },
+    {
+     "date": "2026-12-12",
+     "published": "2026-12-04",
+     "id": "6rduAGIKyAQ",
+     "start": 118,
+     "channel": "NBC News",
+     "rung": 3,
+     "leans": "against",
+     "note": "Romans notes that the soft labor market print and poor quality of the unemployment drop add to economic concerns."
+    },
+    {
+     "date": "2026-12-11",
+     "published": "2026-12-04",
+     "id": "CCYf7k2A1Y8",
+     "start": 281,
+     "channel": "Bloomberg Podcasts",
+     "rung": 2,
+     "leans": "against",
+     "note": "Kevin Hassett argues that supply-side growth removes the pressure for the Fed to hike interest rates."
+    },
+    {
+     "date": "2026-12-10",
+     "published": "2026-12-04",
+     "id": "h_xbj-YHBsk",
+     "start": 327,
+     "channel": "CNBC Television",
+     "rung": 3,
+     "leans": "for",
+     "note": "Jim Lebenthal argues the Fed is green-lit to raise rates by 25 basis points."
+    },
     {
      "date": "2026-12-09",
      "published": "2026-12-04",
@@ -509,6 +716,12 @@
      "channel": "Bloomberg Opinion",
      "title": "Jobs Day: Breaking Down the Latest Data",
      "id": "zOB7NB38yy8"
+    },
+    "3": {
+     "date": "2026-12-04",
+     "channel": "CNBC Television",
+     "title": "The AI trade and jobs report push stocks lower: The Investment Committee weighs in",
+     "id": "h_xbj-YHBsk"
     }
    },
    "travel": {
@@ -526,9 +739,34 @@
      0,
      0,
      0
+    ],
+    "2026-12-10": [
+     0,
+     0,
+     0
+    ],
+    "2026-12-11": [
+     0,
+     0,
+     0
+    ],
+    "2026-12-12": [
+     0,
+     0,
+     0
+    ],
+    "2026-12-13": [
+     0,
+     0,
+     0
+    ],
+    "2026-12-14": [
+     0,
+     0,
+     0
     ]
    },
-   "stage": 2
+   "stage": 3
   },
   {
    "series": "us-payrolls",
@@ -599,6 +837,31 @@
      0,
      0,
      0
+    ],
+    "2026-12-10": [
+     0,
+     0,
+     0
+    ],
+    "2026-12-11": [
+     0,
+     0,
+     0
+    ],
+    "2026-12-12": [
+     0,
+     0,
+     0
+    ],
+    "2026-12-13": [
+     0,
+     0,
+     0
+    ],
+    "2026-12-14": [
+     0,
+     0,
+     0
     ]
    },
    "stage": 3
@@ -622,6 +885,36 @@
    ],
    "evidence": [
     {
+     "date": "2026-12-13",
+     "published": "2026-12-05",
+     "id": "kbhzcmN6cXU",
+     "start": 100,
+     "channel": "Signal Desk US",
+     "rung": 1,
+     "leans": "against",
+     "note": "A shrinking labor force is currently masking weakness, which prevents the headline unemployment rate from rising."
+    },
+    {
+     "date": "2026-12-12",
+     "published": "2026-12-04",
+     "id": "6rduAGIKyAQ",
+     "start": 118,
+     "channel": "NBC News",
+     "rung": 3,
+     "leans": "for",
+     "note": "Romans highlights that the current low rate is fragile as it depends on workers staying out of the labor force."
+    },
+    {
+     "date": "2026-12-11",
+     "published": "2026-12-04",
+     "id": "CCYf7k2A1Y8",
+     "start": 104,
+     "channel": "Bloomberg Podcasts",
+     "rung": 2,
+     "leans": "against",
+     "note": "Hassett believes the economy is at full employment with plentiful opportunity, suggesting the jobless rate will stay stable."
+    },
+    {
      "date": "2026-12-08",
      "published": "2026-12-05",
      "id": "zOB7NB38yy8",
@@ -644,6 +937,12 @@
      "channel": "Bloomberg Opinion",
      "title": "Jobs Day: Breaking Down the Latest Data",
      "id": "zOB7NB38yy8"
+    },
+    "3": {
+     "date": "2026-12-04",
+     "channel": "NBC News",
+     "title": "Labor market dealt major blow as U.S. economy lost 6,000 jobs in November",
+     "id": "6rduAGIKyAQ"
     }
    },
    "travel": {
@@ -661,9 +960,34 @@
      0,
      0,
      0
+    ],
+    "2026-12-10": [
+     0,
+     0,
+     0
+    ],
+    "2026-12-11": [
+     0,
+     0,
+     0
+    ],
+    "2026-12-12": [
+     0,
+     0,
+     0
+    ],
+    "2026-12-13": [
+     0,
+     0,
+     0
+    ],
+    "2026-12-14": [
+     0,
+     0,
+     0
     ]
    },
-   "stage": 2
+   "stage": 3
   }
  ],
  "debate": {
@@ -673,15 +997,255 @@
    "Noise"
   ]
  },
- "pieces": 23,
- "updated": "2026-12-09",
+ "pieces": 29,
+ "updated": "2026-12-14",
  "considered": [
+  "6rduAGIKyAQ",
   "AMeSGz7kxdI",
+  "CCYf7k2A1Y8",
   "IeoSHoRAZRw",
+  "h_xbj-YHBsk",
+  "k-p6lY7naaI",
+  "kbhzcmN6cXU",
   "zOB7NB38yy8"
  ],
- "quiet": 0,
+ "quiet": 1,
  "changes": [
+  {
+   "date": "2026-12-14",
+   "watched": 1,
+   "added": [],
+   "echoed": [],
+   "dropped": [],
+   "headline": "No new developments reported since December 13.",
+   "predictions": [],
+   "labour": "No change to who produces what."
+  },
+  {
+   "date": "2026-12-13",
+   "watched": 1,
+   "added": [],
+   "echoed": [
+    {
+     "name": "How falling participation rate kept the unemployment rate low",
+     "how": "It confirms that the drop in labor force participation is the primary reason the unemployment rate did not rise."
+    },
+    {
+     "name": "Inflation continues to outpace wage growth",
+     "how": "It reinforces the observation that wage growth is failing to keep pace with inflation."
+    }
+   ],
+   "dropped": [
+    {
+     "name": "Initial Breakdown of November Jobs Report",
+     "why": "The new summary provides a more integrated overview of the November payroll decline and its surrounding context."
+    }
+   ],
+   "headline": "No new developments since December 12; historical context on sector shifts and data quality was added.",
+   "predictions": [
+    {
+     "id": "jobs-fed-dec",
+     "statement": "The Fed still raises rates on 9 December, despite November's payroll drop.",
+     "rung": "Specialists",
+     "first": false,
+     "leans": "unclear",
+     "note": "The narrator states the conflicting data makes the December 9 rate decision significantly harder for the Fed to call."
+    },
+    {
+     "id": "jobs-unemp-up",
+     "statement": "The unemployment rate in the December report is above November's 4.0%.",
+     "rung": "Specialists",
+     "first": false,
+     "leans": "against",
+     "note": "A shrinking labor force is currently masking weakness, which prevents the headline unemployment rate from rising."
+    }
+   ],
+   "also": [
+    {
+     "id": "fed-chair-tone",
+     "name": "Reading the Fed chair's tone",
+     "how": "The conflicting labor data complicates the Fed's ability to maintain a clear hawkish or dovish tone ahead of the rate decision."
+    },
+    {
+     "id": "labour-first",
+     "name": "labour-first",
+     "how": "Degrading survey data quality makes it harder to accurately measure the efficiency and capacity of the current workforce."
+    }
+   ],
+   "labour": "Production is shifting as AI-driven investment sustains manufacturing and construction jobs despite weakening demand in retail and hospitality."
+  },
+  {
+   "date": "2026-12-12",
+   "watched": 1,
+   "added": [
+    {
+     "name": "Retail and hospitality lead November job losses",
+     "role": "Allie Canal · Business Reporter, NBC News",
+     "episode": "Now"
+    },
+    {
+     "name": "Trump claims unprecedented job projections after Warsh call",
+     "role": "Donald Trump · President of the United States",
+     "episode": "Now"
+    },
+    {
+     "name": "Inflation continues to outpace wage growth",
+     "role": "Christine Romans · Business Correspondent, NBC News",
+     "episode": "Now"
+    }
+   ],
+   "echoed": [
+    {
+     "name": "How falling participation rate kept the unemployment rate low",
+     "how": "Romans confirms that the unemployment rate remained low specifically because workers left the labor force."
+    }
+   ],
+   "dropped": [],
+   "headline": "No new developments since December 10; added context on political communication and sectoral job losses from the report release date.",
+   "predictions": [
+    {
+     "id": "jobs-fed-dec",
+     "statement": "The Fed still raises rates on 9 December, despite November's payroll drop.",
+     "rung": "Mainstream news",
+     "first": false,
+     "leans": "against",
+     "note": "Romans notes that the soft labor market print and poor quality of the unemployment drop add to economic concerns."
+    },
+    {
+     "id": "jobs-unemp-up",
+     "statement": "The unemployment rate in the December report is above November's 4.0%.",
+     "rung": "Mainstream news",
+     "first": true,
+     "leans": "for",
+     "note": "Romans highlights that the current low rate is fragile as it depends on workers staying out of the labor force."
+    }
+   ],
+   "also": [
+    {
+     "id": "fed-chair-tone",
+     "name": "Reading the Fed chair's tone",
+     "how": "Trump's disclosure of a private call with Warsh on report day complicates the public perception of Fed independence."
+    },
+    {
+     "id": "labour-first",
+     "name": "labour-first",
+     "how": "The focus on inflation outpacing wages shifts the narrative from employment volume to the actual purchasing power of labor."
+    }
+   ],
+   "labour": "November's data shows manufacturing and healthcare maintaining production capacity while retail and hospitality sectors scale back labor inputs."
+  },
+  {
+   "date": "2026-12-11",
+   "watched": 1,
+   "added": [
+    {
+     "name": "Supply-side growth vs rate hikes",
+     "role": "Kevin Hassett · Former Chairman of the Council of Economic Advisers",
+     "episode": "Now"
+    },
+    {
+     "name": "AI and the Productivity Boom",
+     "role": "Kevin Hassett · Former Chairman of the Council of Economic Advisers",
+     "episode": "Now"
+    },
+    {
+     "name": "Redefining full employment in a productive economy",
+     "role": "Kevin Hassett · Former Chairman of the Council of Economic Advisers",
+     "episode": "Now"
+    }
+   ],
+   "echoed": [
+    {
+     "name": "Labor market reaches 1:1 balance of vacancies to seekers",
+     "how": "Hassett’s view on abundant opportunity confirms Cleveland’s observation of a 1:1 balance between vacancies and seekers."
+    }
+   ],
+   "dropped": [
+    {
+     "name": "Concerns over a Fed-induced recession",
+     "why": "Hassett provides a more specific supply-side economic argument against hikes than Simpson's general recession warning."
+    }
+   ],
+   "headline": "No new developments since December 10; added expert analysis from the report's release date regarding AI productivity and supply-side growth.",
+   "predictions": [
+    {
+     "id": "jobs-fed-dec",
+     "statement": "The Fed still raises rates on 9 December, despite November's payroll drop.",
+     "rung": "Financial press",
+     "first": false,
+     "leans": "against",
+     "note": "Kevin Hassett argues that supply-side growth removes the pressure for the Fed to hike interest rates."
+    },
+    {
+     "id": "jobs-unemp-up",
+     "statement": "The unemployment rate in the December report is above November's 4.0%.",
+     "rung": "Financial press",
+     "first": false,
+     "leans": "against",
+     "note": "Hassett believes the economy is at full employment with plentiful opportunity, suggesting the jobless rate will stay stable."
+    }
+   ],
+   "also": [
+    {
+     "id": "fed-chair-tone",
+     "name": "Reading the Fed chair's tone",
+     "how": "Hassett aligns the President's preference for no hikes with supply-side economic theory, potentially influencing the Fed's stance."
+    },
+    {
+     "id": "labour-first",
+     "name": "labour-first",
+     "how": "It highlights AI adoption as a primary driver of production efficiency that offsets weak payroll numbers."
+    }
+   ],
+   "labour": "Hassett's analysis suggests AI-driven productivity is decoupling GDP growth from traditional payroll expansion, allowing for high output with fewer new hires."
+  },
+  {
+   "date": "2026-12-10",
+   "watched": 1,
+   "added": [
+    {
+     "name": "Fed is green-lit for 25 basis point hike",
+     "role": "Jim Lebenthal · Partner and Chief Investment Officer, Cerity Partners",
+     "episode": "Now"
+    },
+    {
+     "name": "Concerns over a Fed-induced recession",
+     "role": "Kevin Simpson · Founder and Chief Investment Officer, Capital Wealth Planning",
+     "episode": "Now"
+    }
+   ],
+   "echoed": [
+    {
+     "name": "Fed rate hike of 25 basis points remains likely",
+     "how": "The new expert commentary confirms his view that the Fed remains on track to raise rates by 25 basis points."
+    }
+   ],
+   "dropped": [],
+   "headline": "Market analysts debate whether November's negative payroll print alters the Federal Reserve's rate hike trajectory.",
+   "predictions": [
+    {
+     "id": "jobs-fed-dec",
+     "statement": "The Fed still raises rates on 9 December, despite November's payroll drop.",
+     "rung": "Mainstream news",
+     "first": true,
+     "leans": "for",
+     "note": "Jim Lebenthal argues the Fed is green-lit to raise rates by 25 basis points."
+    }
+   ],
+   "also": [
+    {
+     "id": "always-on-market",
+     "name": "always-on-market",
+     "how": "Equities adjust expectations as market participants price in a quarter-point rate hike following the jobs release."
+    },
+    {
+     "id": "fed-chair-tone",
+     "name": "Reading the Fed chair's tone",
+     "how": "Commentators analyze how the central bank will communicate its policy decision in light of contradictory labor metrics."
+    }
+   ],
+   "labour": "No change to who produces what."
+  },
   {
    "date": "2026-12-09",
    "watched": 1,
@@ -802,6 +1366,24 @@
   }
  ],
  "dropped": [
+  {
+   "id": "m63B8DNFeL8",
+   "start": 6,
+   "name": "Initial Breakdown of November Jobs Report",
+   "role": "Kevin Hincks · Senior Manager Trading Services, Charles Schwab & Co., Inc. / Senior Equities Contributor",
+   "channel": "Schwab Network",
+   "dropped": "2026-12-13",
+   "why": "The new summary provides a more integrated overview of the November payroll decline and its surrounding context."
+  },
+  {
+   "id": "h_xbj-YHBsk",
+   "start": 431,
+   "name": "Concerns over a Fed-induced recession",
+   "role": "Kevin Simpson · Founder and Chief Investment Officer, Capital Wealth Planning",
+   "channel": "CNBC Television",
+   "dropped": "2026-12-11",
+   "why": "Hassett provides a more specific supply-side economic argument against hikes than Simpson's general recession warning."
+  },
   {
    "id": "pEYjCJDTt3w",
    "start": 0,
