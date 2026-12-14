@@ -162,7 +162,13 @@
      "end": 233,
      "sells": "",
      "note": "",
-     "added": "2026-12-03"
+     "added": "2026-12-03",
+     "echo": [
+      {
+       "date": "2026-12-12",
+       "how": "The piece confirms Bridson's emphasis on the strict institutional review process required for official mathematical recognition."
+      }
+     ]
     }
    ]
   },
@@ -616,6 +622,10 @@
       {
        "date": "2026-12-08",
        "how": "The organization of a global effort to translate Lean code back to traditional proofs confirms Maynard's assessment of the significant gap between machine verification and human understanding."
+      },
+      {
+       "date": "2026-12-12",
+       "how": "It reinforces Maynard's assessment of the significant time gap between receiving a machine's answer and gaining human insight."
       }
      ]
     }
@@ -888,12 +898,17 @@
   ]
  },
  "pieces": 48,
- "updated": "2026-12-09",
+ "updated": "2026-12-14",
  "considered": [
+  "0D2P6lJzQDc",
   "8cWMZTZz0S4",
   "Aw1xntbjQlw",
+  "ImafsCABoQw",
+  "M-VIPN80c0I",
   "M9s_8i7f46c",
   "SJN-5BxWnfc",
+  "SrWVd1xIRr8",
+  "XHW7z1ESoqc",
   "rDvs8sgwJJ0",
   "sVEcpLAVykg"
  ],
@@ -939,10 +954,87 @@
    "meaning": "The metaphor for how AI shifts the mathematician's role from raw proof generation to curating AI outputs.",
    "who": "Terence Tao",
    "added": "2026-12-07"
+  },
+  {
+   "term": "Artifact first",
+   "meaning": "The state of having a verified mathematical result as an object before a human narrative or understanding of it exists.",
+   "who": "Narrator · Nova Hardware",
+   "added": "2026-12-12"
+  },
+  {
+   "term": "Comprehension gap",
+   "meaning": "The intellectual distance between a machine-verified mathematical proof and the human ability to interpret its steps.",
+   "who": "Narrator · Nova Hardware",
+   "added": "2026-12-12"
   }
  ],
- "quiet": 2,
+ "quiet": 8,
  "changes": [
+  {
+   "date": "2026-12-14",
+   "watched": 0,
+   "added": [],
+   "echoed": [],
+   "dropped": [],
+   "headline": "Nothing new was said today.",
+   "predictions": []
+  },
+  {
+   "date": "2026-12-13",
+   "watched": 1,
+   "added": [],
+   "echoed": [],
+   "dropped": [],
+   "headline": "Nothing new changed today; no new developments have emerged since December 12, and retrospective commentary on complexity theory added no new authoritative voices.",
+   "predictions": [],
+   "labour": "No change to who produces what."
+  },
+  {
+   "date": "2026-12-12",
+   "watched": 1,
+   "added": [],
+   "echoed": [
+    {
+     "name": "The Canary in the Coal Mine",
+     "how": "The piece confirms Bridson's emphasis on the strict institutional review process required for official mathematical recognition."
+    },
+    {
+     "name": "Years to understand how Claude solved it",
+     "how": "It reinforces Maynard's assessment of the significant time gap between receiving a machine's answer and gaining human insight."
+    }
+   ],
+   "dropped": [],
+   "headline": "No new developments since the December 11 update; integrated context from earlier in the month clarifies the Clay Institute's prize rules and the widening comprehension gap.",
+   "predictions": [],
+   "also": [
+    {
+     "id": "musk-consciousness",
+     "name": "Expanding consciousness: when intelligence and strength become products",
+     "how": "The decoupling of verified mathematical results from human comprehension illustrates a trend where intelligence becomes a black-box product."
+    }
+   ],
+   "labour": "No change to who produces what."
+  },
+  {
+   "date": "2026-12-11",
+   "watched": 1,
+   "added": [],
+   "echoed": [],
+   "dropped": [],
+   "headline": "No new news today; an earlier explainer from December 5 recaps the Alpoge-Claude Riemann proof, Lean verification, and cryptography impacts without offering new information or named expert voices.",
+   "predictions": [],
+   "labour": "No change to who produces what."
+  },
+  {
+   "date": "2026-12-10",
+   "watched": 1,
+   "added": [],
+   "echoed": [],
+   "dropped": [],
+   "headline": "The story of AI in mathematics has settled, with no new verified breakthroughs or institutional updates reported since December 9, 2026.",
+   "predictions": [],
+   "labour": "No change to who produces what."
+  },
   {
    "date": "2026-12-09",
    "watched": 1,
