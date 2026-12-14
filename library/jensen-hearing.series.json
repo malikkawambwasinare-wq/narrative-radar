@@ -197,23 +197,16 @@
       {
        "date": "2026-12-08",
        "how": "President Trump's public acceptance of Huang's statement confirms the political dynamics surrounding executive intervention."
+      },
+      {
+       "date": "2026-12-13",
+       "how": "It demonstrates the President's support is escalating from family calls to considering legal and financial shields."
+      },
+      {
+       "date": "2026-12-14",
+       "how": "Reinforces scrutiny over the President's private discussions and motivations regarding Huang's position at Nvidia."
       }
      ]
-    },
-    {
-     "id": "kha0A5qXsCo",
-     "title": "I didn't give sensitive information to Alice Huang: Nvidia CEO",
-     "channel": "CNN",
-     "length": "9:56",
-     "published": "2026-12-01",
-     "name": "Trump accepts Huang's explanation on chip diversion",
-     "role": "Donald Trump · President of the United States",
-     "why": "It brings the President's direct reaction to Huang's prepared congressional statement into the record.",
-     "start": 117,
-     "end": 144,
-     "sells": "",
-     "note": "",
-     "added": "2026-12-08"
     }
    ]
   },
@@ -234,7 +227,13 @@
      "start": 758,
      "end": 852,
      "sells": "",
-     "note": ""
+     "note": "",
+     "echo": [
+      {
+       "date": "2026-12-13",
+       "how": "It confirms the board's inability to manage Huang by highlighting his refusal to cooperate with succession planning."
+      }
+     ]
     },
     {
      "id": "hxwpHlck2pU",
@@ -250,21 +249,6 @@
      "sells": "",
      "note": "",
      "verdict": "Dodged"
-    },
-    {
-     "id": "kha0A5qXsCo",
-     "title": "I didn't give sensitive information to Alice Huang: Nvidia CEO",
-     "channel": "CNN",
-     "length": "9:56",
-     "published": "2026-12-01",
-     "name": "Corporate compliance under fire for evasive answers",
-     "role": "Cari Champion · Media Host and Political Commentator",
-     "why": "It highlights critics' demands for complete transparency over standard congressional deflections.",
-     "start": 326,
-     "end": 390,
-     "sells": "",
-     "note": "",
-     "added": "2026-12-08"
     }
    ]
   },
@@ -394,6 +378,59 @@
      "added": "2026-12-07"
     }
    ]
+  },
+  {
+   "n": "Now",
+   "title": "Now: what's happening",
+   "now": true,
+   "why": "The congressional hearings were a brutal bipartisan pile-on that left Jensen Huang visibly damaged and accused of lying to the public. Lawmakers from both parties maintained the upper hand throughout the three-day inquiry, culminating in threats of criminal referrals and calls for his removal from Nvidia. Concerns: 2 partly answered, 2 answered, 2 dodged. The event ended with Huang appearing severely damaged and a bipartisan coalition of senators moving toward subpoenas and criminal referrals. It is not settled; the investigation is expanding into broader probes of the Nvidia board and federal law enforcement inquiries. Latest: No new news occurred since December 13; added earlier panel discussion highlighting the President's personal stock holdings in Nvidia.",
+   "videos": [
+    {
+     "id": "x0HKvsQpNEI",
+     "title": "Bloomberg News Now | AI Fears Hit Markets, Nvidia Faces Washington Scrutiny",
+     "channel": "Bloomberg Podcasts",
+     "length": "6:40",
+     "published": "2026-11-25",
+     "name": "Huang apologizes for oversight but refuses board requests for succession planning",
+     "role": "John Tucker · Bloomberg Radio News Anchor",
+     "why": "It confirms Huang is personally resisting the board's attempt to establish a post-Jensen leadership plan.",
+     "start": 58,
+     "end": 128,
+     "sells": "",
+     "note": "",
+     "added": "2026-12-13"
+    },
+    {
+     "id": "x0HKvsQpNEI",
+     "title": "Bloomberg News Now | AI Fears Hit Markets, Nvidia Faces Washington Scrutiny",
+     "channel": "Bloomberg Podcasts",
+     "length": "6:40",
+     "published": "2026-11-25",
+     "name": "President floats pardon and government stake to shield Nvidia from fallout",
+     "role": "Nathan Hager · Bloomberg Radio Host",
+     "why": "It reveals the President's consideration of direct federal intervention to protect the company's market position.",
+     "start": 125,
+     "end": 220,
+     "sells": "",
+     "note": "",
+     "added": "2026-12-13"
+    },
+    {
+     "id": "zdfypeSP89M",
+     "title": "'The President is enriching himself': CNN panel on Nvidia affair",
+     "channel": "CNN",
+     "length": "10:39",
+     "published": "2026-11-24",
+     "name": "Trump faces conflict of interest over personal Nvidia stock holdings",
+     "role": "Terry Schilling · Political Commentator, CNN",
+     "why": "It highlights that the President's personal financial stake in Nvidia introduces a major conflict of interest into his intervention to reinstate Huang.",
+     "start": 79,
+     "end": 278,
+     "sells": "",
+     "note": "",
+     "added": "2026-12-14"
+    }
+   ]
   }
  ],
  "terms": [
@@ -408,6 +445,18 @@
    "meaning": "A security briefing given by intelligence agencies to warn an individual about potential targeting or compromise by foreign intelligence.",
    "who": "Sen. Jack Reed",
    "added": "2026-12-08"
+  },
+  {
+   "term": "pardon option",
+   "meaning": "The potential use of executive clemency to protect Huang from criminal referrals or perjury charges",
+   "who": "Nathan Hager",
+   "added": "2026-12-13"
+  },
+  {
+   "term": "government stake",
+   "meaning": "A proposal for the US federal government to take an equity position in Nvidia",
+   "who": "Nathan Hager",
+   "added": "2026-12-13"
   }
  ],
  "predictions": [
@@ -428,6 +477,16 @@
     "clearance"
    ],
    "evidence": [
+    {
+     "date": "2026-12-13",
+     "published": "2026-11-25",
+     "id": "x0HKvsQpNEI",
+     "start": 125,
+     "channel": "Bloomberg Podcasts",
+     "rung": 2,
+     "leans": "against",
+     "note": "Nathan Hager reports the President is floating a pardon option, which could shield Huang from the consequences of criminal referrals."
+    },
     {
      "date": "2026-12-08",
      "published": "2026-12-01",
@@ -455,6 +514,12 @@
      "channel": "CNBC Television",
      "title": "Market Open: Stocks Mixed, U.S. Loses Jobs in November, Nvidia Shares Lower",
      "id": "RPHiGyIedfI"
+    },
+    "2": {
+     "date": "2026-11-25",
+     "channel": "Bloomberg Podcasts",
+     "title": "Bloomberg News Now | AI Fears Hit Markets, Nvidia Faces Washington Scrutiny",
+     "id": "x0HKvsQpNEI"
     }
    },
    "travel": {
@@ -479,6 +544,31 @@
      0
     ],
     "2026-12-09": [
+     0,
+     0,
+     0
+    ],
+    "2026-12-10": [
+     0,
+     0,
+     0
+    ],
+    "2026-12-11": [
+     0,
+     0,
+     0
+    ],
+    "2026-12-12": [
+     0,
+     0,
+     0
+    ],
+    "2026-12-13": [
+     0,
+     0,
+     0
+    ],
+    "2026-12-14": [
      0,
      0,
      0
@@ -504,6 +594,16 @@
    ],
    "evidence": [
     {
+     "date": "2026-12-13",
+     "published": "2026-11-25",
+     "id": "x0HKvsQpNEI",
+     "start": 58,
+     "channel": "Bloomberg Podcasts",
+     "rung": 2,
+     "leans": "for",
+     "note": "John Tucker reports that Huang is refusing boardroom succession planning, increasing pressure on the board to explain their oversight."
+    },
+    {
      "date": "2026-12-08",
      "published": "2026-12-01",
      "id": "kha0A5qXsCo",
@@ -520,6 +620,12 @@
      "channel": "CNN",
      "title": "I didn't give sensitive information to Alice Huang: Nvidia CEO",
      "id": "kha0A5qXsCo"
+    },
+    "2": {
+     "date": "2026-11-25",
+     "channel": "Bloomberg Podcasts",
+     "title": "Bloomberg News Now | AI Fears Hit Markets, Nvidia Faces Washington Scrutiny",
+     "id": "x0HKvsQpNEI"
     }
    },
    "travel": {
@@ -544,6 +650,31 @@
      0
     ],
     "2026-12-09": [
+     0,
+     0,
+     0
+    ],
+    "2026-12-10": [
+     0,
+     0,
+     0
+    ],
+    "2026-12-11": [
+     0,
+     0,
+     0
+    ],
+    "2026-12-12": [
+     0,
+     0,
+     0
+    ],
+    "2026-12-13": [
+     0,
+     0,
+     0
+    ],
+    "2026-12-14": [
      0,
      0,
      0
@@ -606,15 +737,127 @@
    "The counter reading"
   ]
  },
- "pieces": 21,
- "updated": "2026-12-09",
+ "pieces": 22,
+ "updated": "2026-12-14",
  "considered": [
+  "50pnLiEbL18",
+  "6sjD-DXkQeU",
   "ARkC1AOUc_o",
   "RPHiGyIedfI",
   "ZPEatG3LNOA",
-  "kha0A5qXsCo"
+  "dzZiRUJhJ58",
+  "kha0A5qXsCo",
+  "x0HKvsQpNEI",
+  "zdfypeSP89M"
  ],
  "changes": [
+  {
+   "date": "2026-12-14",
+   "watched": 1,
+   "added": [
+    {
+     "name": "Trump faces conflict of interest over personal Nvidia stock holdings",
+     "role": "Terry Schilling · Political Commentator, CNN",
+     "episode": "Now"
+    }
+   ],
+   "echoed": [
+    {
+     "name": "The president called me to ask about my family",
+     "how": "Reinforces scrutiny over the President's private discussions and motivations regarding Huang's position at Nvidia."
+    }
+   ],
+   "dropped": [],
+   "headline": "No new news occurred since December 13; added earlier panel discussion highlighting the President's personal stock holdings in Nvidia.",
+   "predictions": [],
+   "labour": "No change to who produces what."
+  },
+  {
+   "date": "2026-12-13",
+   "watched": 1,
+   "added": [
+    {
+     "name": "Huang apologizes for oversight but refuses board requests for succession planning",
+     "role": "John Tucker · Bloomberg Radio News Anchor",
+     "episode": "Now"
+    },
+    {
+     "name": "President floats pardon and government stake to shield Nvidia from fallout",
+     "role": "Nathan Hager · Bloomberg Radio Host",
+     "episode": "Now"
+    }
+   ],
+   "echoed": [
+    {
+     "name": "A complete failure by the board to hold their CEO accountable",
+     "how": "It confirms the board's inability to manage Huang by highlighting his refusal to cooperate with succession planning."
+    },
+    {
+     "name": "The president called me to ask about my family",
+     "how": "It demonstrates the President's support is escalating from family calls to considering legal and financial shields."
+    }
+   ],
+   "dropped": [
+    {
+     "name": "Corporate compliance under fire for evasive answers",
+     "why": "Tucker's reporting on the specific refusal of succession planning provides a concrete example of the compliance failure."
+    },
+    {
+     "name": "Trump accepts Huang's explanation on chip diversion",
+     "why": "The prospect of a pardon and government stake is a much more significant development than just a reaction to a statement."
+    }
+   ],
+   "headline": "No new news has occurred since December 12; today's additions clarify the President's proposed interventions and Huang's refusal to plan for a successor.",
+   "predictions": [
+    {
+     "id": "jensen-hearing-1",
+     "statement": "Jensen Huang will be forced to resign from Nvidia due to security clearance revocation.",
+     "rung": "Financial press",
+     "first": true,
+     "leans": "against",
+     "note": "Nathan Hager reports the President is floating a pardon option, which could shield Huang from the consequences of criminal referrals."
+    },
+    {
+     "id": "jensen-hearing-2",
+     "statement": "Nvidia board members will testify publicly about failure of CEO oversight.",
+     "rung": "Financial press",
+     "first": true,
+     "leans": "for",
+     "note": "John Tucker reports that Huang is refusing boardroom succession planning, increasing pressure on the board to explain their oversight."
+    }
+   ],
+   "labour": "The proposal for a US government stake in Nvidia suggests a potential shift toward state-directed management of AI hardware production."
+  },
+  {
+   "date": "2026-12-12",
+   "watched": 1,
+   "added": [],
+   "echoed": [],
+   "dropped": [],
+   "headline": "No new news since the December 11 update, and older pre-hearing panel coverage from late November adds no new information.",
+   "predictions": [],
+   "labour": "No change to who produces what."
+  },
+  {
+   "date": "2026-12-11",
+   "watched": 1,
+   "added": [],
+   "echoed": [],
+   "dropped": [],
+   "headline": "No new developments reported since the December 10 update.",
+   "predictions": [],
+   "labour": "No change to who produces what."
+  },
+  {
+   "date": "2026-12-10",
+   "watched": 1,
+   "added": [],
+   "echoed": [],
+   "dropped": [],
+   "headline": "No new news published today; the story remains as previously reported.",
+   "predictions": [],
+   "labour": "No change to who produces what."
+  },
   {
    "date": "2026-12-09",
    "watched": 1,
@@ -733,5 +976,25 @@
    "predictions": []
   }
  ],
- "quiet": 1
+ "quiet": 0,
+ "dropped": [
+  {
+   "id": "kha0A5qXsCo",
+   "start": 117,
+   "name": "Trump accepts Huang's explanation on chip diversion",
+   "role": "Donald Trump · President of the United States",
+   "channel": "CNN",
+   "dropped": "2026-12-13",
+   "why": "The prospect of a pardon and government stake is a much more significant development than just a reaction to a statement."
+  },
+  {
+   "id": "kha0A5qXsCo",
+   "start": 326,
+   "name": "Corporate compliance under fire for evasive answers",
+   "role": "Cari Champion · Media Host and Political Commentator",
+   "channel": "CNN",
+   "dropped": "2026-12-13",
+   "why": "Tucker's reporting on the specific refusal of succession planning provides a concrete example of the compliance failure."
+  }
+ ]
 }
