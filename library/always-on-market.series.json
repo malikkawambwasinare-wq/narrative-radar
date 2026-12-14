@@ -283,7 +283,24 @@
    "title": "Now: what's happening",
    "now": true,
    "why": "The first days of the overnight market, and the daily news from this story and the linked AI hacking and Nvidia chips stories.",
-   "videos": []
+   "videos": [
+    {
+     "id": "o4ynbSRg9Rg",
+     "title": "16 Cyber Firms Surveyed — AI Hackers Are Overwhelming Them All",
+     "channel": "OQELION",
+     "length": "14:24",
+     "published": "2026-12-05",
+     "name": "Black October: Incident Response Capacity Overwhelmed",
+     "role": "Narrator",
+     "why": "Overwhelmed incident response teams leave 24/7 markets more vulnerable to overnight automated attacks.",
+     "start": 3,
+     "end": 232,
+     "sells": "",
+     "note": "From: The dark side of AI: hacking",
+     "linked_from": "ai-dark-side-hacking",
+     "added": "2026-12-14"
+    }
+   ]
   }
  ],
  "terms": [
@@ -345,7 +362,23 @@
    ],
    "evidence": [],
    "reached": {},
-   "travel": {},
+   "travel": {
+    "2026-12-12": [
+     0,
+     0,
+     0
+    ],
+    "2026-12-13": [
+     0,
+     0,
+     0
+    ],
+    "2026-12-14": [
+     0,
+     0,
+     0
+    ]
+   },
    "stage": 0
   },
   {
@@ -368,7 +401,23 @@
    ],
    "evidence": [],
    "reached": {},
-   "travel": {},
+   "travel": {
+    "2026-12-12": [
+     0,
+     0,
+     0
+    ],
+    "2026-12-13": [
+     0,
+     0,
+     0
+    ],
+    "2026-12-14": [
+     0,
+     0,
+     0
+    ]
+   },
    "stage": 0
   },
   {
@@ -391,7 +440,23 @@
    ],
    "evidence": [],
    "reached": {},
-   "travel": {},
+   "travel": {
+    "2026-12-12": [
+     0,
+     0,
+     0
+    ],
+    "2026-12-13": [
+     0,
+     0,
+     0
+    ],
+    "2026-12-14": [
+     0,
+     0,
+     0
+    ]
+   },
    "stage": 0
   }
  ],
@@ -402,6 +467,45 @@
    "Thinner and easier to break"
   ]
  },
- "pieces": 17,
- "updated": "2026-12-11"
+ "pieces": 18,
+ "updated": "2026-12-14",
+ "considered": [],
+ "quiet": 3,
+ "changes": [
+  {
+   "date": "2026-12-14",
+   "watched": 0,
+   "added": [],
+   "echoed": [],
+   "dropped": [],
+   "headline": "No new videos on this story today.",
+   "predictions": [],
+   "linked": [
+    {
+     "from": "ai-dark-side-hacking",
+     "name": "The dark side of AI: hacking",
+     "piece": "Black October: Incident Response Capacity Overwhelmed",
+     "how": "Overwhelmed incident response teams leave 24/7 markets more vulnerable to overnight automated attacks."
+    }
+   ]
+  },
+  {
+   "date": "2026-12-13",
+   "watched": 0,
+   "added": [],
+   "echoed": [],
+   "dropped": [],
+   "headline": "No new videos on this story today.",
+   "predictions": []
+  },
+  {
+   "date": "2026-12-12",
+   "watched": 0,
+   "added": [],
+   "echoed": [],
+   "dropped": [],
+   "headline": "No new videos on this story today.",
+   "predictions": []
+  }
+ ]
 }
