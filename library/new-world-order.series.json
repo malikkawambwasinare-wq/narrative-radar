@@ -99,7 +99,13 @@
      "start": 336,
      "end": 350,
      "sells": "",
-     "note": ""
+     "note": "",
+     "echo": [
+      {
+       "date": "2026-12-12",
+       "how": "Both describe the transition to a multipolar world as an epoch-defining, irreversible process."
+      }
+     ]
     },
     {
      "id": "spvsVYpiKUQ",
@@ -241,24 +247,6 @@
      "end": 160,
      "sells": "",
      "note": ""
-    },
-    {
-     "id": "3UyQPV5r4sE",
-     "title": "Russia’s Putin calls for reset of World Order, targets West as he speaks at BRICS Summit 2026",
-     "channel": "ANI News",
-     "length": "6:56",
-     "published": "2026-09-12",
-     "name": "September: \"the unipolar order is ending\"",
-     "role": "Vladimir Putin · President of Russia",
-     "why": "BRICS summit, New Delhi.",
-     "start": 130,
-     "end": 230,
-     "sells": "",
-     "note": "",
-     "camp": {
-      "position": "Multipolar is here",
-      "watch_for": "BRICS as the vehicle."
-     }
     },
     {
      "id": "Za7whJ1ctcc",
@@ -667,6 +655,29 @@
      "note": ""
     }
    ]
+  },
+  {
+   "n": "Now",
+   "title": "Now: what's happening",
+   "now": true,
+   "why": "The transition toward a multipolar order is being reinforced by central banks repatriating physical gold to mitigate sanction risks, even as internal diplomatic friction within the BRICS bloc limits its ability to present a unified financial front. Latest: No new news since the December 13 update; the narrative on the transition to a multipolar order and the status of the US dollar remains unchanged.",
+   "videos": [
+    {
+     "id": "p8IQg1RvVa4",
+     "title": "\"Western Dominance Is Over!\" - Lavrov Declares New Multipolar World Order | APT",
+     "channel": "APT",
+     "length": "6:10",
+     "published": "2026-12-04",
+     "name": "The world is at a turning point as Western domination ends",
+     "role": "Sergey Lavrov · Foreign Minister of Russia",
+     "why": "It provides the formal diplomatic framing of the transition to a multipolar order from the Russian perspective.",
+     "start": 30,
+     "end": 126,
+     "sells": "",
+     "note": "",
+     "added": "2026-12-12"
+    }
+   ]
   }
  ],
  "terms": [
@@ -765,6 +776,12 @@
    "meaning": "The acquisition of gold reserves by central banks without public reporting to avoid market or political scrutiny.",
    "who": "Ruvenzo",
    "added": "2026-12-09"
+  },
+  {
+   "term": "Non-Western economic links",
+   "meaning": "Trade and production partnerships specifically excluding the US-led financial system and institutions",
+   "who": "Sergey Lavrov",
+   "added": "2026-12-12"
   }
  ],
  "deeper": [
@@ -793,17 +810,95 @@
   ]
  },
  "pieces": 41,
- "updated": "2026-12-09",
+ "updated": "2026-12-14",
  "considered": [
   "0A8o-M_5psQ",
+  "RtSbm5KS3F0",
   "VF-b7vDFr-4",
+  "WVGJ0OQ5Gnk",
   "aaXJzzBVzAI",
+  "cL_rBNTWprk",
+  "g3YQ2Mk_YBo",
+  "p8IQg1RvVa4",
   "wSn65FYqRS4",
   "x_nx4B7wANw",
   "xkX-8zoHQEI"
  ],
- "quiet": 0,
+ "quiet": 2,
  "changes": [
+  {
+   "date": "2026-12-14",
+   "watched": 1,
+   "added": [],
+   "echoed": [],
+   "dropped": [],
+   "headline": "No new news since the December 13 update; the narrative on the transition to a multipolar order and the status of the US dollar remains unchanged.",
+   "predictions": [],
+   "labour": "No change to who produces what."
+  },
+  {
+   "date": "2026-12-13",
+   "watched": 1,
+   "added": [],
+   "echoed": [],
+   "dropped": [],
+   "headline": "No new news today; the only candidate material is from a Dec 4 commentary stream offering broad foreign-policy commentary without novel institutional evidence or high-profile authority.",
+   "predictions": [],
+   "labour": "No change to who produces what."
+  },
+  {
+   "date": "2026-12-12",
+   "watched": 1,
+   "added": [
+    {
+     "name": "The world is at a turning point as Western domination ends",
+     "role": "Sergey Lavrov · Foreign Minister of Russia",
+     "episode": "Now"
+    }
+   ],
+   "echoed": [
+    {
+     "name": "\"An irreversible trend to multipolarity\"",
+     "how": "Both describe the transition to a multipolar world as an epoch-defining, irreversible process."
+    }
+   ],
+   "dropped": [
+    {
+     "name": "September: \"the unipolar order is ending\"",
+     "why": "Lavrov's statement provides a more recent and detailed formalization of the Russian position on the end of the unipolar order."
+    }
+   ],
+   "headline": "No new news since December 11; the update adds earlier Russian diplomatic statements from December 4 defining the shift to multipolarity.",
+   "predictions": [],
+   "also": [
+    {
+     "id": "russia-turn",
+     "name": "russia-turn",
+     "how": "It formalizes the diplomatic pivot toward the BRICS and SCO as a permanent structural shift in Russian policy."
+    }
+   ],
+   "labour": "Russia's focus on regional mobilization for non-Western economic links indicates a strategic realignment of production and supply chains toward the BRICS and SCO blocs."
+  },
+  {
+   "date": "2026-12-11",
+   "watched": 1,
+   "added": [],
+   "echoed": [],
+   "dropped": [],
+   "headline": "No new developments published since December 10, 2026; the story has settled.",
+   "predictions": [],
+   "labour": "No change to who produces what."
+  },
+  {
+   "date": "2026-12-10",
+   "watched": 1,
+   "added": [],
+   "echoed": [],
+   "dropped": [],
+   "headline": "No new commentary or events were published since the last update on 2026-12-09.",
+   "predictions": [],
+   "labour": "No change to who produces what."
+  },
   {
    "date": "2026-12-09",
    "watched": 1,
@@ -938,6 +1033,15 @@
  ],
  "predictions": [],
  "dropped": [
+  {
+   "id": "3UyQPV5r4sE",
+   "start": 130,
+   "name": "September: \"the unipolar order is ending\"",
+   "role": "Vladimir Putin · President of Russia",
+   "channel": "ANI News",
+   "dropped": "2026-12-12",
+   "why": "Lavrov's statement provides a more recent and detailed formalization of the Russian position on the end of the unipolar order."
+  },
   {
    "id": "wSn65FYqRS4",
    "start": 379,
