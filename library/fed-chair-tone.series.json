@@ -625,6 +625,30 @@
      "added": "2026-12-07"
     }
    ]
+  },
+  {
+   "n": "Now",
+   "title": "Now: what's happening",
+   "now": true,
+   "why": "Ahead of the 9 December meeting, the focus has shifted to Fed independence following a reported call from Trump to Chair Warsh. The narrator frames the decision as a choice between the political compliance of Arthur Burns and the firm independence of Paul Volcker. Despite a report showing 6,000 lost payrolls, the Fed appears committed to a hike, prioritizing sticky CPI and a 4% unemployment rate over isolated data points. Latest: No new developments in the Fed chair's tone or market reactions were reported today.",
+   "videos": [
+    {
+     "id": "kbhzcmN6cXU",
+     "title": "November Jobs Report: US Lost 6,000 Jobs, Yet Unemployment Fell to 4.0%. What the Data Says",
+     "channel": "Signal Desk US",
+     "length": "10:38",
+     "published": "2026-12-05",
+     "name": "Conflicting report makes Fed rate decision harder",
+     "role": "Narrator",
+     "why": "The conflicting labor data complicates the Fed's ability to maintain a clear hawkish or dovish tone ahead of the rate decision.",
+     "start": 487,
+     "end": 586,
+     "sells": "",
+     "note": "From: The US jobs report",
+     "linked_from": "us-payrolls",
+     "added": "2026-12-13"
+    }
+   ]
   }
  ],
  "terms": [
@@ -720,18 +744,82 @@
    "Behind the curve"
   ]
  },
- "pieces": 37,
- "updated": "2026-12-09",
+ "pieces": 38,
+ "updated": "2026-12-14",
  "considered": [
+  "8cyLS_INE14",
   "A3vQNI4vrkQ",
   "P1a6LmkraPE",
   "RJgYGj1APUw",
+  "T6mS3bzLL4Q",
   "VoEswspcAZI",
+  "ZQU21vIVRms",
   "bjPIHvmvHx8",
+  "cK5vvzYTLT4",
+  "sVVGi47PhtE",
+  "thQtAyiqd7s",
   "zWlrvZTFSKg"
  ],
- "quiet": 2,
+ "quiet": 8,
  "changes": [
+  {
+   "date": "2026-12-14",
+   "watched": 1,
+   "added": [],
+   "echoed": [],
+   "dropped": [],
+   "headline": "No new developments in the Fed chair's tone or market reactions were reported today.",
+   "predictions": [],
+   "labour": "No change to who produces what."
+  },
+  {
+   "date": "2026-12-13",
+   "watched": 1,
+   "added": [],
+   "echoed": [],
+   "dropped": [],
+   "headline": "No new statements published since 12 December, and nothing new was said.",
+   "predictions": [],
+   "labour": "No change to who produces what.",
+   "linked": [
+    {
+     "from": "us-payrolls",
+     "name": "The US jobs report",
+     "piece": "Conflicting report makes Fed rate decision harder",
+     "how": "The conflicting labor data complicates the Fed's ability to maintain a clear hawkish or dovish tone ahead of the rate decision."
+    }
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "watched": 1,
+   "added": [],
+   "echoed": [],
+   "dropped": [],
+   "headline": "Nothing changed today; no new named analysis was added and the story has settled.",
+   "predictions": [],
+   "labour": "No change to who produces what."
+  },
+  {
+   "date": "2026-12-11",
+   "watched": 1,
+   "added": [],
+   "echoed": [],
+   "dropped": [],
+   "headline": "Nothing new was said; no named analysis was added and the story has settled.",
+   "predictions": [],
+   "labour": "No change to who produces what."
+  },
+  {
+   "date": "2026-12-10",
+   "watched": 1,
+   "added": [],
+   "echoed": [],
+   "dropped": [],
+   "headline": "No new statements were published by Fed officials today, as markets await the December 9 meeting.",
+   "predictions": [],
+   "labour": "No change to who produces what."
+  },
   {
    "date": "2026-12-09",
    "watched": 1,
