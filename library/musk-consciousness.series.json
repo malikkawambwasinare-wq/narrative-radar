@@ -7,7 +7,7 @@
  "shelf": true,
  "name": "Expanding consciousness: when intelligence and strength become products",
  "stance": "Tracked",
- "status": "Musk frames SpaceX, xAI, Neuralink and Optimus as one mission: expand the scope and scale of consciousness. The arc: from technology that sold people (attention, data) to technology that sells intelligence (AI by the token) and strength (humanoid robots). Tesla has now transitioned its Optimus Gen 4 robots to active factory roles using internal AI5 chips. Builders say abundance and optional work within 10-15 years; critics point out productivity hasn't moved yet.",
+ "status": "Musk frames SpaceX, xAI, Neuralink and Optimus as one mission to expand consciousness, moving from selling people to manufacturing intelligence and strength. The narrative now contextualizes the 'Star Trek' future against Keynes's technological unemployment and Baumol’s cost disease, predicting value will migrate to labor that machines cannot copy. Tesla continues scaling Optimus via internal AI5 chips, though critics highlight that broad productivity gains are still pending.",
  "claim": "Technology is moving from selling people to manufacturing what people were: their intelligence and their strength.",
  "born": 2019,
  "watched": 20,
@@ -77,7 +77,13 @@
      "start": 1774,
      "end": 1793,
      "sells": "",
-     "note": ""
+     "note": "",
+     "echo": [
+      {
+       "date": "2026-12-12",
+       "how": "Musk's proposal to solve national debt with robotics confirms Adcock's view that labor is the primary component of GDP."
+      }
+     ]
     },
     {
      "id": "fwNYjshqZ10",
@@ -306,6 +312,10 @@
       {
        "date": "2026-12-09",
        "how": "The release of Gen 4 hardware confirms the transition from research to a viable commercial product."
+      },
+      {
+       "date": "2026-12-10",
+       "how": "Confirmed by new aggressive factory deployment and scaling timelines for humanoid robots."
       }
      ]
     },
@@ -384,7 +394,17 @@
      "camp": {
       "position": "Abundance",
       "watch_for": "A date: 10 to 15 years."
-     }
+     },
+     "echo": [
+      {
+       "date": "2026-12-12",
+       "how": "The 'Star Trek future' vision reinforces his earlier claims that humanoid labor will make working optional."
+      },
+      {
+       "date": "2026-12-14",
+       "how": "Musk's vision of optional work is framed as the potential realization of Keynes's century-old prediction."
+      }
+     ]
     },
     {
      "id": "N2-_KQLB54k",
@@ -466,21 +486,13 @@
      "camp": {
       "position": "Power and control",
       "watch_for": "Productivity numbers, not promises."
-     }
-    },
-    {
-     "id": "t1gLIc9ebiE",
-     "title": "America is unprepared for 'economic storm' caused by AI, says MIT's Daron Acemoglu",
-     "channel": "CNBC Television",
-     "length": "5:54",
-     "published": "2024-10-23",
-     "name": "The economic storm: AI, ageing, globalisation",
-     "role": "Daron Acemoglu · MIT economist, 2024 Nobel laureate",
-     "why": "",
-     "start": 26,
-     "end": 143,
-     "sells": "",
-     "note": ""
+     },
+     "echo": [
+      {
+       "date": "2026-12-14",
+       "how": "The horse metaphor reinforces the skepticism that human labor has an inherently protected economic niche."
+      }
+     ]
     },
     {
      "id": "7FzNUc-ZFv4",
@@ -513,6 +525,135 @@
      "end": 1685,
      "sells": "",
      "note": ""
+    }
+   ]
+  },
+  {
+   "n": "Now",
+   "title": "Now: what's happening",
+   "now": true,
+   "why": "Musk frames SpaceX, xAI, Neuralink and Optimus as one mission to expand consciousness, moving from selling people to manufacturing intelligence and strength. The narrative now contextualizes the 'Star Trek' future against Keynes's technological unemployment and Baumol’s cost disease, predicting value will migrate to labor that machines cannot copy. Tesla continues scaling Optimus via internal AI5 chips, though critics highlight that broad productivity gains are still pending. Latest: No news published since December 13; newly reviewed analysis from December 5 adds Keynesian and Baumol economic frameworks.",
+   "videos": [
+    {
+     "id": "9hXQypHbEQU",
+     "title": "Tesla's BIG 2026 Reveal! Cybercab, Optimus Robots & Cybertruck Explained",
+     "channel": "Shreyak Finance",
+     "length": "6:57",
+     "published": "2026-12-05",
+     "name": "Optimus and superintelligence training at scale",
+     "role": "Shreyak Finance · Financial Analyst",
+     "why": "It connects the massive data center scaling directly to the manufacturing of intelligence and strength.",
+     "start": 228,
+     "end": 289,
+     "sells": "",
+     "note": "",
+     "added": "2026-12-10"
+    },
+    {
+     "id": "9hXQypHbEQU",
+     "title": "Tesla's BIG 2026 Reveal! Cybercab, Optimus Robots & Cybertruck Explained",
+     "channel": "Shreyak Finance",
+     "length": "6:57",
+     "published": "2026-12-05",
+     "name": "One million Optimus units a year by Q4",
+     "role": "Shreyak Finance · Financial Analyst",
+     "why": "It provides a specific aggressive production timeline for the physical strength product.",
+     "start": 287,
+     "end": 313,
+     "sells": "",
+     "note": "",
+     "added": "2026-12-10"
+    },
+    {
+     "id": "WQIJBMMknlQ",
+     "title": "Elon Musk's Bold Prediction for an AI & Robot Future",
+     "channel": "Here n there ",
+     "length": "3:41",
+     "published": "2026-12-05",
+     "name": "Imagining robot-led healthcare",
+     "role": "Elon Musk · CEO of Tesla and SpaceX, founder of xAI and Neuralink",
+     "why": "It extends the utility of manufactured strength into the healthcare sector as a solution for provision costs.",
+     "start": 125,
+     "end": 170,
+     "sells": "",
+     "note": "",
+     "added": "2026-12-12"
+    },
+    {
+     "id": "WQIJBMMknlQ",
+     "title": "Elon Musk's Bold Prediction for an AI & Robot Future",
+     "channel": "Here n there ",
+     "length": "3:41",
+     "published": "2026-12-05",
+     "name": "Robotics as a solution to national debt",
+     "role": "Elon Musk · CEO of Tesla and SpaceX, founder of xAI and Neuralink",
+     "why": "It links the production of humanoid labor to solving sovereign fiscal crises through radical productivity gains.",
+     "start": 167,
+     "end": 224,
+     "sells": "",
+     "note": "",
+     "added": "2026-12-12"
+    },
+    {
+     "id": "XHW7z1ESoqc",
+     "title": "AI Just Cracked Mathematics' $1 Million Mystery — Quantum Physics May Explain Why",
+     "channel": "Nova Hardware",
+     "length": "14:00",
+     "published": "2026-12-05",
+     "name": "Artifact First, Story Second",
+     "role": "Narrator",
+     "why": "The decoupling of verified mathematical results from human comprehension illustrates a trend where intelligence becomes a black-box product.",
+     "start": 732,
+     "end": 846,
+     "sells": "",
+     "note": "From: AI is doing new maths: what's real, who did it, what it changes",
+     "linked_from": "ai-maths",
+     "added": "2026-12-12"
+    },
+    {
+     "id": "h1gb5Gv7z0g",
+     "title": "What Happens to Money When AI and Robots Do All the Work?",
+     "channel": "Farrukh Bahodirov",
+     "length": "12:34",
+     "published": "2026-12-05",
+     "name": "Keynes's 1930 warning of technological unemployment",
+     "role": "Farrukh Bahodirov · Independent Analyst",
+     "why": "It provides a historical framework for the current claim that work will become optional.",
+     "start": 73,
+     "end": 151,
+     "sells": "",
+     "note": "",
+     "added": "2026-12-14"
+    },
+    {
+     "id": "h1gb5Gv7z0g",
+     "title": "What Happens to Money When AI and Robots Do All the Work?",
+     "channel": "Farrukh Bahodirov",
+     "length": "12:34",
+     "published": "2026-12-05",
+     "name": "The Horse Paradox: Are humans the new draught animals?",
+     "role": "Farrukh Bahodirov · Independent Analyst",
+     "why": "It uses the historical displacement of horses to illustrate the risk of total human labor obsolescence.",
+     "start": 326,
+     "end": 526,
+     "sells": "",
+     "note": "",
+     "added": "2026-12-14"
+    },
+    {
+     "id": "h1gb5Gv7z0g",
+     "title": "What Happens to Money When AI and Robots Do All the Work?",
+     "channel": "Farrukh Bahodirov",
+     "length": "12:34",
+     "published": "2026-12-05",
+     "name": "The Baumol Effect: Why value moves to uncopyable labor",
+     "role": "Farrukh Bahodirov · Independent Analyst",
+     "why": "It explains the economic shift where money moves to whatever machines cannot manufacture.",
+     "start": 524,
+     "end": 758,
+     "sells": "",
+     "note": "",
+     "added": "2026-12-14"
     }
    ]
   }
@@ -589,6 +730,36 @@
    "meaning": "Tesla's proprietary computer hardware designed specifically to power the neural networks in Optimus.",
    "who": "Narrator",
    "added": "2026-12-09"
+  },
+  {
+   "term": "Star Trek vs Terminator",
+   "meaning": "The dichotomy between a utopian high-tech future and a dystopian AI takeover.",
+   "who": "Shreyak Finance",
+   "added": "2026-12-10"
+  },
+  {
+   "term": "Star Trek Future",
+   "meaning": "An era of radical abundance where technology eliminates the need for human labor and scarcity.",
+   "who": "Elon Musk",
+   "added": "2026-12-12"
+  },
+  {
+   "term": "Technological unemployment",
+   "meaning": "Loss of jobs caused by technological change outpacing the rate at which new roles are created.",
+   "who": "Farrukh Bahodirov",
+   "added": "2026-12-14"
+  },
+  {
+   "term": "Baumol Effect",
+   "meaning": "Rising wages in sectors without productivity gains, driven by competition for labor from automated sectors.",
+   "who": "Farrukh Bahodirov",
+   "added": "2026-12-14"
+  },
+  {
+   "term": "Horse Paradox",
+   "meaning": "The theory that humans may face total economic displacement just as horses were displaced by engines.",
+   "who": "Farrukh Bahodirov",
+   "added": "2026-12-14"
   }
  ],
  "deeper": [
@@ -624,18 +795,147 @@
    "Power and control"
   ]
  },
- "pieces": 30,
- "updated": "2026-12-09",
+ "pieces": 37,
+ "updated": "2026-12-14",
  "considered": [
   "4ZX-SIze-zg",
+  "9hXQypHbEQU",
   "BJYq9AXxzLA",
   "DkF9BjoAiqk",
+  "F_pXrpW1kX0",
+  "WQIJBMMknlQ",
   "dXLQ-xlHd48",
   "eY2BTlBHp8A",
+  "h1gb5Gv7z0g",
+  "hlK9Jiil6QA",
   "tL57en_VGO4"
  ],
- "quiet": 1,
+ "quiet": 0,
  "changes": [
+  {
+   "date": "2026-12-14",
+   "watched": 1,
+   "added": [
+    {
+     "name": "Keynes's 1930 warning of technological unemployment",
+     "role": "Farrukh Bahodirov · Independent Analyst",
+     "episode": "Now"
+    },
+    {
+     "name": "The Horse Paradox: Are humans the new draught animals?",
+     "role": "Farrukh Bahodirov · Independent Analyst",
+     "episode": "Now"
+    },
+    {
+     "name": "The Baumol Effect: Why value moves to uncopyable labor",
+     "role": "Farrukh Bahodirov · Independent Analyst",
+     "episode": "Now"
+    }
+   ],
+   "echoed": [
+    {
+     "name": "\"Working will be optional\" in 10 or 15 years",
+     "how": "Musk's vision of optional work is framed as the potential realization of Keynes's century-old prediction."
+    },
+    {
+     "name": "\"AI is an information technology, not an automation technology\"",
+     "how": "The horse metaphor reinforces the skepticism that human labor has an inherently protected economic niche."
+    }
+   ],
+   "dropped": [
+    {
+     "name": "The economic storm: AI, ageing, globalisation",
+     "why": "The Baumol Effect provides a more precise economic mechanism for the labor shifts than a general economic storm."
+    }
+   ],
+   "headline": "No news published since December 13; newly reviewed analysis from December 5 adds Keynesian and Baumol economic frameworks.",
+   "predictions": [],
+   "labour": "Machine-manufactured intelligence and strength are predicted to take over standard production, shifting human output toward sectors that machines cannot replicate."
+  },
+  {
+   "date": "2026-12-13",
+   "watched": 1,
+   "added": [],
+   "echoed": [],
+   "dropped": [],
+   "headline": "No new news published since 2026-12-12; newly reviewed material from December 5 features unnamed narration, leaving the evening unchanged.",
+   "predictions": [],
+   "labour": "No change to who produces what."
+  },
+  {
+   "date": "2026-12-12",
+   "watched": 1,
+   "added": [
+    {
+     "name": "Imagining robot-led healthcare",
+     "role": "Elon Musk · CEO of Tesla and SpaceX, founder of xAI and Neuralink",
+     "episode": "Now"
+    },
+    {
+     "name": "Robotics as a solution to national debt",
+     "role": "Elon Musk · CEO of Tesla and SpaceX, founder of xAI and Neuralink",
+     "episode": "Now"
+    }
+   ],
+   "echoed": [
+    {
+     "name": "\"Little under half of GDP is human labor\"",
+     "how": "Musk's proposal to solve national debt with robotics confirms Adcock's view that labor is the primary component of GDP."
+    },
+    {
+     "name": "\"Working will be optional\" in 10 or 15 years",
+     "how": "The 'Star Trek future' vision reinforces his earlier claims that humanoid labor will make working optional."
+    }
+   ],
+   "dropped": [],
+   "headline": "No new news today; newly added segments from earlier this month detail Musk's vision for robotics in healthcare and fiscal policy.",
+   "predictions": [],
+   "labour": "Musk identifies healthcare and national debt as key sectors where manufactured strength will replace human labor to solve provision shortages.",
+   "linked": [
+    {
+     "from": "ai-maths",
+     "name": "AI is doing new maths: what's real, who did it, what it changes",
+     "piece": "Artifact First, Story Second",
+     "how": "The decoupling of verified mathematical results from human comprehension illustrates a trend where intelligence becomes a black-box product."
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "watched": 1,
+   "added": [],
+   "echoed": [],
+   "dropped": [],
+   "headline": "Nothing new added; no named voices spoke on manufactured intelligence or humanoid robotics.",
+   "predictions": [],
+   "labour": "No change to who produces what."
+  },
+  {
+   "date": "2026-12-10",
+   "watched": 1,
+   "added": [
+    {
+     "name": "Optimus and superintelligence training at scale",
+     "role": "Shreyak Finance · Financial Analyst",
+     "episode": "Now"
+    },
+    {
+     "name": "One million Optimus units a year by Q4",
+     "role": "Shreyak Finance · Financial Analyst",
+     "episode": "Now"
+    }
+   ],
+   "echoed": [
+    {
+     "name": "\"Humanoid robots will be the biggest product ever\"",
+     "how": "Confirmed by new aggressive factory deployment and scaling timelines for humanoid robots."
+    }
+   ],
+   "dropped": [],
+   "headline": "Today's new analysis outlines aggressive scaling timelines for Optimus production targeting one million units a year.",
+   "predictions": [],
+   "labour": "Tesla's aggressive manufacturing ramp for Optimus aims to shift physical labor toward humanoid robots produced at mass scale."
+  },
   {
    "date": "2026-12-09",
    "watched": 1,
@@ -719,6 +1019,15 @@
  ],
  "predictions": [],
  "dropped": [
+  {
+   "id": "t1gLIc9ebiE",
+   "start": 26,
+   "name": "The economic storm: AI, ageing, globalisation",
+   "role": "Daron Acemoglu · MIT economist, 2024 Nobel laureate",
+   "channel": "CNBC Television",
+   "dropped": "2026-12-14",
+   "why": "The Baumol Effect provides a more precise economic mechanism for the labor shifts than a general economic storm."
+  },
   {
    "id": "Eu5mYMavctM",
    "start": 25,
