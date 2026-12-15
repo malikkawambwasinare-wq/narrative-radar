@@ -1,6 +1,164 @@
 {
- "updated": "2026-12-14T18:30:16.213963+00:00",
+ "updated": "2026-12-15T22:58:00.354057+00:00",
  "moments": [
+  {
+   "id": "ZSANgbh4eYM-0",
+   "video": "ZSANgbh4eYM",
+   "channel": "FinVid",
+   "title": "CNBC & Fox Today On NVIDIA Stock, Micron Stock, OpenAI, Anthropic, Jensen Huang - NVDA Update",
+   "published": "2026-12-05",
+   "start": 53,
+   "end": 67,
+   "speaker": "Jim Lebenthal",
+   "credential": "",
+   "practises": true,
+   "line": "I don't think Jensen Huang is going to last in the CEO spot. The testimony this week was just—I mean, use whatever adjective you want, but it was cataclysmic.",
+   "gist": "Jim Lebenthal believes Jensen Huang may be forced out of the CEO role at Nvidia following disastrous congressional testimony.",
+   "kind": "view",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "nvidia-after-huang",
+     "fit": "yes"
+    },
+    {
+     "id": "co-nvidia",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-15"
+  },
+  {
+   "id": "ZSANgbh4eYM-1",
+   "video": "ZSANgbh4eYM",
+   "channel": "FinVid",
+   "title": "CNBC & Fox Today On NVIDIA Stock, Micron Stock, OpenAI, Anthropic, Jensen Huang - NVDA Update",
+   "published": "2026-12-05",
+   "start": 253,
+   "end": 286,
+   "speaker": "Bryn Talkington",
+   "credential": "",
+   "practises": true,
+   "line": "No one's going to slow down in terms of buying Nvidia chips. And let's get this clear: if there are export controls put on Nvidia, guess what? They're put on Broadcom, they're put on AMD.",
+   "gist": "Bryn Talkington argues chip demand remains solid and any new export restrictions will hit the entire semiconductor industry, not just Nvidia.",
+   "kind": "view",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "idea-demand",
+     "fit": "yes"
+    },
+    {
+     "id": "co-nvidia",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-15"
+  },
+  {
+   "id": "ZSANgbh4eYM-2",
+   "video": "ZSANgbh4eYM",
+   "channel": "FinVid",
+   "title": "CNBC & Fox Today On NVIDIA Stock, Micron Stock, OpenAI, Anthropic, Jensen Huang - NVDA Update",
+   "published": "2026-12-05",
+   "start": 473,
+   "end": 501,
+   "speaker": "Charles Payne",
+   "credential": "Host, Making Money",
+   "practises": false,
+   "line": "OpenAI makes up 31% of the total hyperscaler backlog. So when we keep hearing about these backlogs, essentially it's anywhere from $700 to $800 billion.",
+   "gist": "Charles Payne highlights that OpenAI accounts for nearly a third of all cloud hyperscaler backlog commitments, making revenue shortfalls a broader industry vulnerability.",
+   "kind": "data",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "ai-debt",
+     "fit": "yes"
+    },
+    {
+     "id": "idea-demand",
+     "fit": "partly"
+    }
+   ],
+   "found": "2026-12-15"
+  },
+  {
+   "id": "ZSANgbh4eYM-3",
+   "video": "ZSANgbh4eYM",
+   "channel": "FinVid",
+   "title": "CNBC & Fox Today On NVIDIA Stock, Micron Stock, OpenAI, Anthropic, Jensen Huang - NVDA Update",
+   "published": "2026-12-05",
+   "start": 853,
+   "end": 869,
+   "speaker": "Kevin Mahn",
+   "credential": "President & CIO, Hennion & Walsh Asset Management",
+   "practises": true,
+   "line": "The biggest concern to me with all of these hearings is if they disrupt the Bank of Nvidia, because the Bank of Nvidia has been financing the AI revolution.",
+   "gist": "Kevin Mahn cautions that congressional scrutiny threatens Nvidia's role as the central lender financing the broader AI buildout.",
+   "kind": "view",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "ai-debt",
+     "fit": "yes"
+    },
+    {
+     "id": "co-nvidia",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-15"
+  },
+  {
+   "id": "ZSANgbh4eYM-4",
+   "video": "ZSANgbh4eYM",
+   "channel": "FinVid",
+   "title": "CNBC & Fox Today On NVIDIA Stock, Micron Stock, OpenAI, Anthropic, Jensen Huang - NVDA Update",
+   "published": "2026-12-05",
+   "start": 1027,
+   "end": 1057,
+   "speaker": "Gil Luria",
+   "credential": "Head of Technology Research, D.A. Davidson & Co.",
+   "practises": true,
+   "line": "The stock's underperformed its peers, but the product is still outperforming the peers. And in fact, their product is still the best product by a margin, it's still the most cost effective.",
+   "gist": "Gil Luria defends his buy rating on Nvidia, saying its hardware remains the most cost-effective and superior option on the market with a locked-in roadmap.",
+   "kind": "view",
+   "horizon": "years",
+   "tracks": [
+    {
+     "id": "idea-demand",
+     "fit": "yes"
+    },
+    {
+     "id": "co-nvidia",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-15"
+  },
+  {
+   "id": "ZSANgbh4eYM-5",
+   "video": "ZSANgbh4eYM",
+   "channel": "FinVid",
+   "title": "CNBC & Fox Today On NVIDIA Stock, Micron Stock, OpenAI, Anthropic, Jensen Huang - NVDA Update",
+   "published": "2026-12-05",
+   "start": 1488,
+   "end": 1525,
+   "speaker": "Seema Mody",
+   "credential": "CNBC Business News",
+   "practises": false,
+   "line": "Nvidia says it's re-evaluating certain shipments of controlled products in Taiwan for compliance with US rules and regulations... and also adds that it's re-evaluating and reviewing its disclosures.",
+   "gist": "Seema Mody reports that Nvidia delayed its 10-Q filing to review Taiwanese chip shipments for US export compliance and revise disclosures following congressional hearings.",
+   "kind": "fact",
+   "horizon": "today",
+   "tracks": [
+    {
+     "id": "co-nvidia",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-15"
+  },
   {
    "id": "TGFUb6w1hCo-0",
    "video": "TGFUb6w1hCo",
