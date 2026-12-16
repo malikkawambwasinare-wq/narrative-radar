@@ -1,6 +1,156 @@
 {
- "updated": "2026-12-15T22:58:00.354057+00:00",
+ "updated": "2026-12-16T16:05:14.955381+00:00",
  "moments": [
+  {
+   "id": "7d74m6egikI-0",
+   "video": "7d74m6egikI",
+   "channel": "AI Brief",
+   "title": "EP 710 : Apple, Google & OpenAI Push Quantum‑Proof Encryption as Nvidia Faces Senate Heat",
+   "published": "2026-12-05",
+   "start": 51,
+   "end": 65,
+   "speaker": "Amin",
+   "credential": "",
+   "practises": false,
+   "line": "US agencies disclose that OpenAI and Anthropic made these new mathematical discoveries, and it basically proves that AI can threaten our current RSA standards much, much sooner than anyone modeled.",
+   "gist": "US agencies revealed that mathematical discoveries by OpenAI and Anthropic show AI could threaten RSA encryption far sooner than expected.",
+   "kind": "fact",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "ai-maths",
+     "fit": "yes"
+    },
+    {
+     "id": "co-anthropic",
+     "fit": "partly"
+    }
+   ],
+   "found": "2026-12-16"
+  },
+  {
+   "id": "7d74m6egikI-1",
+   "video": "7d74m6egikI",
+   "channel": "AI Brief",
+   "title": "EP 710 : Apple, Google & OpenAI Push Quantum‑Proof Encryption as Nvidia Faces Senate Heat",
+   "published": "2026-12-05",
+   "start": 99,
+   "end": 117,
+   "speaker": "Amin",
+   "credential": "",
+   "practises": false,
+   "line": "The AI didn't brute force RSA, but it found algebraic shortcuts.",
+   "gist": "AI discovered algebraic shortcuts rather than brute-forcing RSA encryption, making enterprise security upgrades urgent.",
+   "kind": "explanation",
+   "horizon": "years",
+   "tracks": [
+    {
+     "id": "ai-maths",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-16"
+  },
+  {
+   "id": "7d74m6egikI-2",
+   "video": "7d74m6egikI",
+   "channel": "AI Brief",
+   "title": "EP 710 : Apple, Google & OpenAI Push Quantum‑Proof Encryption as Nvidia Faces Senate Heat",
+   "published": "2026-12-05",
+   "start": 127,
+   "end": 139,
+   "speaker": "Leah",
+   "credential": "",
+   "practises": false,
+   "line": "Jensen Huang just faced this brutal first Senate hearing, and he openly conceded that computers with Nvidia AI chips are likely being smuggled into China.",
+   "gist": "Nvidia CEO Jensen Huang conceded at a Senate hearing that systems containing Nvidia AI chips are likely being smuggled into China.",
+   "kind": "fact",
+   "horizon": "today",
+   "tracks": [
+    {
+     "id": "co-nvidia",
+     "fit": "yes"
+    },
+    {
+     "id": "china-power",
+     "fit": "partly"
+    }
+   ],
+   "found": "2026-12-16"
+  },
+  {
+   "id": "7d74m6egikI-3",
+   "video": "7d74m6egikI",
+   "channel": "AI Brief",
+   "title": "EP 710 : Apple, Google & OpenAI Push Quantum‑Proof Encryption as Nvidia Faces Senate Heat",
+   "published": "2026-12-05",
+   "start": 161,
+   "end": 173,
+   "speaker": "Amin",
+   "credential": "",
+   "practises": false,
+   "line": "It was his admission that Nvidia fundamentally cannot track who ultimately uses its chips.",
+   "gist": "Jensen Huang admitted that Nvidia fundamentally cannot track who ultimately ends up using its chips.",
+   "kind": "fact",
+   "horizon": "today",
+   "tracks": [
+    {
+     "id": "co-nvidia",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-16"
+  },
+  {
+   "id": "7d74m6egikI-4",
+   "video": "7d74m6egikI",
+   "channel": "AI Brief",
+   "title": "EP 710 : Apple, Google & OpenAI Push Quantum‑Proof Encryption as Nvidia Faces Senate Heat",
+   "published": "2026-12-05",
+   "start": 181,
+   "end": 197,
+   "speaker": "Leah",
+   "credential": "",
+   "practises": false,
+   "line": "This whole tracking gap is going to force regulators to impose much blunter, just broader restrictions across the whole AI sector.",
+   "gist": "Inability to track chips may force incoming regulators to impose blunt, sector-wide export restrictions on AI hardware.",
+   "kind": "view",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "co-nvidia",
+     "fit": "partly"
+    },
+    {
+     "id": "idea-demand",
+     "fit": "partly"
+    }
+   ],
+   "found": "2026-12-16"
+  },
+  {
+   "id": "7d74m6egikI-5",
+   "video": "7d74m6egikI",
+   "channel": "AI Brief",
+   "title": "EP 710 : Apple, Google & OpenAI Push Quantum‑Proof Encryption as Nvidia Faces Senate Heat",
+   "published": "2026-12-05",
+   "start": 205,
+   "end": 215,
+   "speaker": "Amin",
+   "credential": "",
+   "practises": false,
+   "line": "DoorDash just disclosed a November cyber attack where hackers actually used AI to extract customer names, emails and addresses.",
+   "gist": "DoorDash disclosed a cyberattack in which hackers utilized AI to extract customer personal data across multiple countries.",
+   "kind": "fact",
+   "horizon": "today",
+   "tracks": [
+    {
+     "id": "ai-cyber",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-16"
+  },
   {
    "id": "ZSANgbh4eYM-0",
    "video": "ZSANgbh4eYM",
@@ -2963,6 +3113,157 @@
    "found": "2026-12-11"
   },
   {
+   "id": "rGh7RoaTspQ-0",
+   "video": "rGh7RoaTspQ",
+   "channel": "BBC News",
+   "title": "Trump says he personally pressed for Huang's return to Nvidia | BBC News",
+   "published": "2026-11-24",
+   "start": 62,
+   "end": 104,
+   "speaker": "Bernd Debusmann",
+   "credential": "White House reporter, BBC News",
+   "practises": false,
+   "line": "Jensen Huang was very much central to President Trump's plans for AI dominance over China, and he's someone that he had become very close to over the years.",
+   "gist": "Jensen Huang became a central ally in Donald Trump's policy to secure American AI dominance over China.",
+   "kind": "explanation",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "nvidia-after-huang",
+     "fit": "yes"
+    },
+    {
+     "id": "co-nvidia",
+     "fit": "yes"
+    },
+    {
+     "id": "china-power",
+     "fit": "partly"
+    }
+   ],
+   "found": "2026-12-16"
+  },
+  {
+   "id": "rGh7RoaTspQ-1",
+   "video": "rGh7RoaTspQ",
+   "channel": "BBC News",
+   "title": "Trump says he personally pressed for Huang's return to Nvidia | BBC News",
+   "published": "2026-11-24",
+   "start": 108,
+   "end": 149,
+   "speaker": "Bernd Debusmann",
+   "credential": "White House reporter, BBC News",
+   "practises": false,
+   "line": "For President Trump, this reinstatement is very much a victory despite the opposition of many lawmakers, including some Republicans who did not want Jensen Huang to come back.",
+   "gist": "Trump treated Huang's return as a victory, dismissing bipartisan national security concerns raised in Washington.",
+   "kind": "explanation",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "nvidia-after-huang",
+     "fit": "yes"
+    },
+    {
+     "id": "co-nvidia",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-16"
+  },
+  {
+   "id": "rGh7RoaTspQ-2",
+   "video": "rGh7RoaTspQ",
+   "channel": "BBC News",
+   "title": "Trump says he personally pressed for Huang's return to Nvidia | BBC News",
+   "published": "2026-11-24",
+   "start": 276,
+   "end": 323,
+   "speaker": "Rodney Davis",
+   "credential": "Former US Congressman",
+   "practises": false,
+   "line": "Mr. Huang's not out of the woodwork. This is someone who's going to have to answer questions in front of Republicans and Democrats in Congress.",
+   "gist": "While Nvidia's stock recovery helps retirement accounts, Huang still faces bipartisan congressional scrutiny over Chinese spy allegations.",
+   "kind": "view",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "nvidia-after-huang",
+     "fit": "yes"
+    },
+    {
+     "id": "co-nvidia",
+     "fit": "yes"
+    },
+    {
+     "id": "china-power",
+     "fit": "partly"
+    }
+   ],
+   "found": "2026-12-16"
+  },
+  {
+   "id": "rGh7RoaTspQ-3",
+   "video": "rGh7RoaTspQ",
+   "channel": "BBC News",
+   "title": "Trump says he personally pressed for Huang's return to Nvidia | BBC News",
+   "published": "2026-11-24",
+   "start": 360,
+   "end": 404,
+   "speaker": "Rodney Davis",
+   "credential": "Former US Congressman",
+   "practises": false,
+   "line": "We have to make sure that we continue to develop our products and exceed anything that China may or may not steal from American companies.",
+   "gist": "US agencies intercepted a Chinese espionage scheme targeting Nvidia, highlighting the cutthroat technological battle with Beijing.",
+   "kind": "view",
+   "horizon": "years",
+   "tracks": [
+    {
+     "id": "nvidia-after-huang",
+     "fit": "yes"
+    },
+    {
+     "id": "china-power",
+     "fit": "partly"
+    },
+    {
+     "id": "co-nvidia",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-16"
+  },
+  {
+   "id": "rGh7RoaTspQ-4",
+   "video": "rGh7RoaTspQ",
+   "channel": "BBC News",
+   "title": "Trump says he personally pressed for Huang's return to Nvidia | BBC News",
+   "published": "2026-11-24",
+   "start": 456,
+   "end": 487,
+   "speaker": "Corbin Trent",
+   "credential": "Executive Director, A Fight Worth Having",
+   "practises": false,
+   "line": "The top 20% of earners account for about 60% of the spending in the American market.",
+   "gist": "Replacing high-earning professionals with AI agents risks gutting the primary consumer base that sustains economic demand.",
+   "kind": "view",
+   "horizon": "years",
+   "tracks": [
+    {
+     "id": "idea-customer",
+     "fit": "yes"
+    },
+    {
+     "id": "nvidia-after-huang",
+     "fit": "partly"
+    },
+    {
+     "id": "co-nvidia",
+     "fit": "partly"
+    }
+   ],
+   "found": "2026-12-16"
+  },
+  {
    "id": "cD7KzCRVFrA-0",
    "video": "cD7KzCRVFrA",
    "channel": "NDTV",
@@ -4383,6 +4684,153 @@
     }
    ],
    "found": "2026-12-04"
+  },
+  {
+   "id": "4iFsCPcr2yo-0",
+   "video": "4iFsCPcr2yo",
+   "channel": "CBS News",
+   "title": "Nvidia sees strong earnings report despite Jensen Huang scandal and resignation",
+   "published": "2026-11-17",
+   "start": 90,
+   "end": 137,
+   "speaker": "Kelly O'Grady",
+   "credential": "MoneyWatch Correspondent, CBS News",
+   "practises": false,
+   "line": "Colette Kress actually raised their guidance for the next fiscal year. She said that demand is outstripping supply, people want to buy their chips.",
+   "gist": "Nvidia reported 75% gross margins and raised its full-year guidance despite leadership turmoil, pointing to sustained demand outstripping chip supply.",
+   "kind": "data",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "co-nvidia",
+     "fit": "yes"
+    },
+    {
+     "id": "nvidia-after-huang",
+     "fit": "yes"
+    },
+    {
+     "id": "idea-demand",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-16"
+  },
+  {
+   "id": "4iFsCPcr2yo-1",
+   "video": "4iFsCPcr2yo",
+   "channel": "CBS News",
+   "title": "Nvidia sees strong earnings report despite Jensen Huang scandal and resignation",
+   "published": "2026-11-17",
+   "start": 168,
+   "end": 210,
+   "speaker": "Kelly O'Grady",
+   "credential": "MoneyWatch Correspondent, CBS News",
+   "practises": false,
+   "line": "The board did join this call, they said they will not be reinstating Jensen Huang, and that they will not be taking questions.",
+   "gist": "Nvidia's board joined the quarterly call to definitively rule out reinstating former CEO Jensen Huang, leaving investors uncertain over the company's long-term vision.",
+   "kind": "fact",
+   "horizon": "years",
+   "tracks": [
+    {
+     "id": "nvidia-after-huang",
+     "fit": "yes"
+    },
+    {
+     "id": "co-nvidia",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-16"
+  },
+  {
+   "id": "4iFsCPcr2yo-2",
+   "video": "4iFsCPcr2yo",
+   "channel": "CBS News",
+   "title": "Nvidia sees strong earnings report despite Jensen Huang scandal and resignation",
+   "published": "2026-11-17",
+   "start": 288,
+   "end": 344,
+   "speaker": "Heath Terry",
+   "credential": "Head of AI Research, Citi",
+   "practises": true,
+   "line": "There are a lot of companies like CoreWeave and Inscale and even SpaceX that do rely on Nvidia's balance sheet to be able to build out the capacity.",
+   "gist": "While hyper-scalers self-fund, AI cloud startups rely directly on Nvidia's balance sheet and financing guarantees to build out infrastructure.",
+   "kind": "explanation",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "co-nvidia",
+     "fit": "yes"
+    },
+    {
+     "id": "ai-debt",
+     "fit": "yes"
+    },
+    {
+     "id": "nvidia-after-huang",
+     "fit": "partly"
+    }
+   ],
+   "found": "2026-12-16"
+  },
+  {
+   "id": "4iFsCPcr2yo-3",
+   "video": "4iFsCPcr2yo",
+   "channel": "CBS News",
+   "title": "Nvidia sees strong earnings report despite Jensen Huang scandal and resignation",
+   "published": "2026-11-17",
+   "start": 377,
+   "end": 415,
+   "speaker": "Heath Terry",
+   "credential": "Head of AI Research, Citi",
+   "practises": true,
+   "line": "Because we have had this incredibly tight demand-supply dynamic, everything has gotten more expensive: the cost of AI at the end, the cost of power at the beginning.",
+   "gist": "High infrastructure and power costs must decline before broad enterprise adoption of AI software can scale economically.",
+   "kind": "explanation",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "idea-demand",
+     "fit": "yes"
+    },
+    {
+     "id": "co-nvidia",
+     "fit": "partly"
+    }
+   ],
+   "found": "2026-12-16"
+  },
+  {
+   "id": "4iFsCPcr2yo-4",
+   "video": "4iFsCPcr2yo",
+   "channel": "CBS News",
+   "title": "Nvidia sees strong earnings report despite Jensen Huang scandal and resignation",
+   "published": "2026-11-17",
+   "start": 434,
+   "end": 487,
+   "speaker": "Heath Terry",
+   "credential": "Head of AI Research, Citi",
+   "practises": true,
+   "line": "This does get into the whole dynamic between the US and China, this AI race that you've had between the two countries for the last few years.",
+   "gist": "The investigation into Nvidia stems from a broader battle inside Washington over how strictly to restrict advanced AI hardware exports to China.",
+   "kind": "explanation",
+   "horizon": "years",
+   "tracks": [
+    {
+     "id": "nvidia-after-huang",
+     "fit": "yes"
+    },
+    {
+     "id": "china-power",
+     "fit": "partly"
+    },
+    {
+     "id": "co-nvidia",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-16"
   },
   {
    "id": "A3vQNI4vrkQ-0",
