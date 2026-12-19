@@ -1,6 +1,331 @@
 {
- "updated": "2026-12-17T17:39:31.869645+00:00",
+ "updated": "2026-12-19T02:55:11.800316+00:00",
  "moments": [
+  {
+   "id": "lCQg279V0-g-0",
+   "video": "lCQg279V0-g",
+   "channel": "Financial ER",
+   "title": "Why Anthropic's $1T IPO Hides The $900B Compute Secret Wall Street Won't Discuss",
+   "published": "2026-12-05",
+   "start": 186,
+   "end": 281,
+   "speaker": "Financial ER",
+   "credential": "",
+   "practises": false,
+   "line": "The company revealed in its S-1 that it's already signed roughly $900 billion worth of these long-term contracts, almost all of which are tied to compute and infrastructure.",
+   "gist": "Anthropic has committed to $900 billion in long-term compute obligations extending to 2045, with $71 billion due in the next 12 months alone.",
+   "kind": "data",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "co-anthropic",
+     "fit": "yes"
+    },
+    {
+     "id": "ai-debt",
+     "fit": "yes"
+    },
+    {
+     "id": "anthropic-ipo",
+     "fit": "partly"
+    }
+   ],
+   "found": "2026-12-19"
+  },
+  {
+   "id": "lCQg279V0-g-1",
+   "video": "lCQg279V0-g",
+   "channel": "Financial ER",
+   "title": "Why Anthropic's $1T IPO Hides The $900B Compute Secret Wall Street Won't Discuss",
+   "published": "2026-12-05",
+   "start": 431,
+   "end": 522,
+   "speaker": "Financial ER",
+   "credential": "",
+   "practises": false,
+   "line": "When you map out the flow of money here, it forms a perfect circle, and every party in the circle gets something out of the arrangement.",
+   "gist": "Anthropic keeps chip debt off its balance sheet by using Broadcom-guaranteed special purpose vehicles to buy and lease computing hardware.",
+   "kind": "explanation",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "ai-debt",
+     "fit": "yes"
+    },
+    {
+     "id": "co-anthropic",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-19"
+  },
+  {
+   "id": "lCQg279V0-g-2",
+   "video": "lCQg279V0-g",
+   "channel": "Financial ER",
+   "title": "Why Anthropic's $1T IPO Hides The $900B Compute Secret Wall Street Won't Discuss",
+   "published": "2026-12-05",
+   "start": 798,
+   "end": 856,
+   "speaker": "Financial ER",
+   "credential": "",
+   "practises": false,
+   "line": "This setup is so common in the AI industry right now that the Federal Reserve has a formal name for it: circular financing.",
+   "gist": "The Federal Reserve's financial stability report highlighted circular financing risks where chip suppliers guarantee debt for AI labs buying their hardware.",
+   "kind": "explanation",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "fed-ai-crash",
+     "fit": "yes"
+    },
+    {
+     "id": "ai-debt",
+     "fit": "yes"
+    },
+    {
+     "id": "co-anthropic",
+     "fit": "partly"
+    }
+   ],
+   "found": "2026-12-19"
+  },
+  {
+   "id": "lCQg279V0-g-3",
+   "video": "lCQg279V0-g",
+   "channel": "Financial ER",
+   "title": "Why Anthropic's $1T IPO Hides The $900B Compute Secret Wall Street Won't Discuss",
+   "published": "2026-12-05",
+   "start": 974,
+   "end": 1075,
+   "speaker": "Financial ER",
+   "credential": "",
+   "practises": false,
+   "line": "The IPO wasn't about raising $85 billion to pay for compute directly; it was about fixing Anthropic's balance sheet so it can qualify for an investment grade credit rating.",
+   "gist": "Anthropic went public to turn its negative $150 billion net worth positive and secure an investment-grade rating to borrow compute funds independently.",
+   "kind": "explanation",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "anthropic-ipo",
+     "fit": "yes"
+    },
+    {
+     "id": "co-anthropic",
+     "fit": "yes"
+    },
+    {
+     "id": "ai-debt",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-19"
+  },
+  {
+   "id": "lCQg279V0-g-4",
+   "video": "lCQg279V0-g",
+   "channel": "Financial ER",
+   "title": "Why Anthropic's $1T IPO Hides The $900B Compute Secret Wall Street Won't Discuss",
+   "published": "2026-12-05",
+   "start": 1201,
+   "end": 1231,
+   "speaker": "Financial ER",
+   "credential": "",
+   "practises": false,
+   "line": "Nvidia has promised up to $105 billion in financing for an OpenAI data center campus.",
+   "gist": "Nvidia committed up to $105 billion in financing to OpenAI for data centers, a backstop designed to expire once OpenAI secures its own credit rating.",
+   "kind": "fact",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "co-nvidia",
+     "fit": "yes"
+    },
+    {
+     "id": "ai-debt",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-19"
+  },
+  {
+   "id": "F9iS-eNu_6o-0",
+   "video": "F9iS-eNu_6o",
+   "channel": "Pedro H Nog",
+   "title": "The $900 Billion Trap Inside Anthropic's IPO",
+   "published": "2026-12-05",
+   "start": 2,
+   "end": 42,
+   "speaker": "Pedro H. Nog",
+   "credential": "",
+   "practises": false,
+   "line": "Anthropic priced its IPO at $83 a share.",
+   "gist": "Anthropic priced its IPO at $83 per share, raising over $119 billion gross including concurrent private placements at an implied equity value exceeding $1.1 trillion.",
+   "kind": "data",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "co-anthropic",
+     "fit": "yes"
+    },
+    {
+     "id": "anthropic-ipo",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-19"
+  },
+  {
+   "id": "F9iS-eNu_6o-1",
+   "video": "F9iS-eNu_6o",
+   "channel": "Pedro H Nog",
+   "title": "The $900 Billion Trap Inside Anthropic's IPO",
+   "published": "2026-12-05",
+   "start": 69,
+   "end": 104,
+   "speaker": "Pedro H. Nog",
+   "credential": "",
+   "practises": false,
+   "line": "The Class F share carries no economic rights. What it carries is a fixed 50.1% of the company's total voting power, and that percentage can't be diluted.",
+   "gist": "Anthropic's co-founders paid seven dollars for a non-dilutable Class F share that permanently guarantees them majority voting control over corporate decisions.",
+   "kind": "fact",
+   "horizon": "years",
+   "tracks": [
+    {
+     "id": "co-anthropic",
+     "fit": "yes"
+    },
+    {
+     "id": "anthropic-ipo",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-19"
+  },
+  {
+   "id": "F9iS-eNu_6o-2",
+   "video": "F9iS-eNu_6o",
+   "channel": "Pedro H Nog",
+   "title": "The $900 Billion Trap Inside Anthropic's IPO",
+   "published": "2026-12-05",
+   "start": 460,
+   "end": 487,
+   "speaker": "Pedro H. Nog",
+   "credential": "",
+   "practises": false,
+   "line": "Aggregate committed spend is $900.9 billion, substantially all of it compute and infrastructure. That's 27 times nine-month revenue.",
+   "gist": "Anthropic committed to over $900 billion in compute and infrastructure contracts, representing 27 times its nine-month revenue, with $70.7 billion due within a year.",
+   "kind": "data",
+   "horizon": "years",
+   "tracks": [
+    {
+     "id": "co-anthropic",
+     "fit": "yes"
+    },
+    {
+     "id": "ai-debt",
+     "fit": "yes"
+    },
+    {
+     "id": "anthropic-ipo",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-19"
+  },
+  {
+   "id": "F9iS-eNu_6o-3",
+   "video": "F9iS-eNu_6o",
+   "channel": "Pedro H Nog",
+   "title": "The $900 Billion Trap Inside Anthropic's IPO",
+   "published": "2026-12-05",
+   "start": 526,
+   "end": 551,
+   "speaker": "Pedro H. Nog",
+   "credential": "",
+   "practises": false,
+   "line": "The invoice arrives whether or not the customers do.",
+   "gist": "Anthropic entered multi-year take-or-pay cloud agreements with Google and Amazon requiring guaranteed payments regardless of whether end-customer demand materialises.",
+   "kind": "explanation",
+   "horizon": "years",
+   "tracks": [
+    {
+     "id": "co-anthropic",
+     "fit": "yes"
+    },
+    {
+     "id": "ai-debt",
+     "fit": "yes"
+    },
+    {
+     "id": "anthropic-ipo",
+     "fit": "partly"
+    }
+   ],
+   "found": "2026-12-19"
+  },
+  {
+   "id": "F9iS-eNu_6o-4",
+   "video": "F9iS-eNu_6o",
+   "channel": "Pedro H Nog",
+   "title": "The $900 Billion Trap Inside Anthropic's IPO",
+   "published": "2026-12-05",
+   "start": 634,
+   "end": 701,
+   "speaker": "Pedro H. Nog",
+   "credential": "",
+   "practises": false,
+   "line": "So $26 billion of equity came from the supply chain, most of it from counterparties named in the commitments.",
+   "gist": "Anthropic raised $26 billion in non-voting equity directly from its hardware and cloud suppliers, creating circular capital flows between vendor investments and infrastructure spend.",
+   "kind": "fact",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "co-anthropic",
+     "fit": "yes"
+    },
+    {
+     "id": "co-nvidia",
+     "fit": "yes"
+    },
+    {
+     "id": "ai-debt",
+     "fit": "yes"
+    },
+    {
+     "id": "anthropic-ipo",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-19"
+  },
+  {
+   "id": "F9iS-eNu_6o-5",
+   "video": "F9iS-eNu_6o",
+   "channel": "Pedro H Nog",
+   "title": "The $900 Billion Trap Inside Anthropic's IPO",
+   "published": "2026-12-05",
+   "start": 800,
+   "end": 846,
+   "speaker": "Pedro H. Nog",
+   "credential": "",
+   "practises": false,
+   "line": "Miss the revenue conditions and it steps up to 13%, with conversion dropping from 90% to 85% of the 30-day VWAP.",
+   "gist": "Anthropic financed Broadcom lease payments through payment-in-kind notes whose interest rate jumps to 13% and converts at steeper equity discounts if revenue targets fall short.",
+   "kind": "explanation",
+   "horizon": "years",
+   "tracks": [
+    {
+     "id": "co-anthropic",
+     "fit": "yes"
+    },
+    {
+     "id": "ai-debt",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-19"
+  },
   {
    "id": "7d74m6egikI-0",
    "video": "7d74m6egikI",
