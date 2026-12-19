@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T02:55:11.800316+00:00",
+ "updated": "2026-12-19T14:04:59.158341+00:00",
  "moments": [
   {
    "id": "lCQg279V0-g-0",
@@ -764,6 +764,156 @@
     }
    ],
    "found": "2026-12-08"
+  },
+  {
+   "id": "HSmAE5xJkpI-1",
+   "video": "HSmAE5xJkpI",
+   "channel": "Sworn",
+   "title": "The Story of Anthropic: The \"Safe\" AI Worth a Trillion",
+   "published": "2026-12-04",
+   "start": 467,
+   "end": 494,
+   "speaker": "Dario Amodei",
+   "credential": "Co-Founder and CEO, Anthropic",
+   "practises": true,
+   "line": "We tried to plan very well for a world of 10x growth per year. And yet we saw 80x.",
+   "gist": "Anthropic experienced an 80-fold increase in revenue run rate, leaping from $87 million in early 2024 to $30 billion by April 2026.",
+   "kind": "data",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "co-anthropic",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-19"
+  },
+  {
+   "id": "GSJzMTa8XbY-0",
+   "video": "GSJzMTa8XbY",
+   "channel": "Paul J Lipsky",
+   "title": "AI News: Beautiful New ChatGPT App, Huge Grok Bot Update, and Anthropic Slows Down",
+   "published": "2026-12-04",
+   "start": 138,
+   "end": 158,
+   "speaker": "Paul J Lipsky",
+   "credential": "Host",
+   "practises": false,
+   "line": "He says Anthropic is going to trial a 14-day version of this themselves, so they're actually putting it into practice and they're already slowing down.",
+   "gist": "Anthropic is trialing a 14-day pause between frontier model runs, delaying pre-training of its next model by over six weeks.",
+   "kind": "fact",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "co-anthropic",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-19"
+  },
+  {
+   "id": "GSJzMTa8XbY-1",
+   "video": "GSJzMTa8XbY",
+   "channel": "Paul J Lipsky",
+   "title": "AI News: Beautiful New ChatGPT App, Huge Grok Bot Update, and Anthropic Slows Down",
+   "published": "2026-12-04",
+   "start": 409,
+   "end": 450,
+   "speaker": "Paul J Lipsky",
+   "credential": "Host",
+   "practises": false,
+   "line": "On Monday, Anthropic published research where Claude found a new way to attack the math behind some of the encryption that keeps things like your bank log in, your messages, and your credit cards safe online.",
+   "gist": "Anthropic published theoretical research showing Claude discovering an attack on encryption algorithms, though it requires non-existent quantum computing.",
+   "kind": "fact",
+   "horizon": "years",
+   "tracks": [
+    {
+     "id": "co-anthropic",
+     "fit": "yes"
+    },
+    {
+     "id": "quantum-priority",
+     "fit": "partly"
+    },
+    {
+     "id": "ai-maths",
+     "fit": "partly"
+    }
+   ],
+   "found": "2026-12-19"
+  },
+  {
+   "id": "GSJzMTa8XbY-2",
+   "video": "GSJzMTa8XbY",
+   "channel": "Paul J Lipsky",
+   "title": "AI News: Beautiful New ChatGPT App, Huge Grok Bot Update, and Anthropic Slows Down",
+   "published": "2026-12-04",
+   "start": 451,
+   "end": 519,
+   "speaker": "Paul J Lipsky",
+   "credential": "Host",
+   "practises": false,
+   "line": "On Wednesday, the NSA warned that AI companies came to the government with new discoveries that affect some of the encryption we're using right now.",
+   "gist": "The NSA warned government agencies to accelerate upgrades to post-quantum encryption standards following AI frontier math breakthroughs.",
+   "kind": "fact",
+   "horizon": "years",
+   "tracks": [
+    {
+     "id": "quantum-priority",
+     "fit": "yes"
+    },
+    {
+     "id": "co-anthropic",
+     "fit": "partly"
+    }
+   ],
+   "found": "2026-12-19"
+  },
+  {
+   "id": "GSJzMTa8XbY-3",
+   "video": "GSJzMTa8XbY",
+   "channel": "Paul J Lipsky",
+   "title": "AI News: Beautiful New ChatGPT App, Huge Grok Bot Update, and Anthropic Slows Down",
+   "published": "2026-12-04",
+   "start": 1082,
+   "end": 1122,
+   "speaker": "Paul J Lipsky",
+   "credential": "Host",
+   "practises": false,
+   "line": "Now, instead of acting just on a schedule, Grok Bot can act as soon as an event happens.",
+   "gist": "xAI updated Grok Bot to trigger actions instantly based on external events rather than timed polling schedules.",
+   "kind": "fact",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "musk-consciousness",
+     "fit": "partly"
+    }
+   ],
+   "found": "2026-12-19"
+  },
+  {
+   "id": "GSJzMTa8XbY-4",
+   "video": "GSJzMTa8XbY",
+   "channel": "Paul J Lipsky",
+   "title": "AI News: Beautiful New ChatGPT App, Huge Grok Bot Update, and Anthropic Slows Down",
+   "published": "2026-12-04",
+   "start": 1345,
+   "end": 1375,
+   "speaker": "Paul J Lipsky",
+   "credential": "Host",
+   "practises": false,
+   "line": "On Wednesday they said they reached an agreement with SpaceX, so that's not going to happen.",
+   "gist": "OpenAI reached an agreement with SpaceX to keep OpenAI models inside Cursor (now Grok Build) following SpaceX's acquisition.",
+   "kind": "fact",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "musk-consciousness",
+     "fit": "partly"
+    }
+   ],
+   "found": "2026-12-19"
   },
   {
    "id": "Ojd7ykc7mM4-0",
