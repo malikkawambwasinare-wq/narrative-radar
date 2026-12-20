@@ -1,6 +1,87 @@
 {
- "updated": "2026-12-19T14:04:59.158341+00:00",
+ "updated": "2026-12-20T13:49:21.849346+00:00",
  "moments": [
+  {
+   "id": "o03YZVeVumc-0",
+   "video": "o03YZVeVumc",
+   "channel": "Gavel Down",
+   "title": "Raphael Warnock to Nvidia's Jensen Huang: \"Resigning for Good\"",
+   "published": "2026-12-05",
+   "start": 74,
+   "end": 107,
+   "speaker": "Raphael Warnock",
+   "credential": "U.S. Senator (D-GA)",
+   "practises": false,
+   "line": "When your poor judgment cost you your job, the president, who made millions on Nvidia, made a deal to get you your job back.",
+   "gist": "Warnock questions whether Trump orchestrated Huang's reinstatement as Nvidia CEO following political donations and personal stock profits.",
+   "kind": "question",
+   "horizon": "today",
+   "tracks": [
+    {
+     "id": "nvidia-after-huang",
+     "fit": "yes"
+    },
+    {
+     "id": "co-nvidia",
+     "fit": "partly"
+    }
+   ],
+   "found": "2026-12-20"
+  },
+  {
+   "id": "o03YZVeVumc-1",
+   "video": "o03YZVeVumc",
+   "channel": "Gavel Down",
+   "title": "Raphael Warnock to Nvidia's Jensen Huang: \"Resigning for Good\"",
+   "published": "2026-12-05",
+   "start": 138,
+   "end": 164,
+   "speaker": "Jensen Huang",
+   "credential": "CEO, Nvidia",
+   "practises": true,
+   "line": "He believes I'm the right CEO for Nvidia, and he believes this industry is really important to the United States.",
+   "gist": "Huang denies making any deal for his reinstatement, saying Trump backed his return because he considers Nvidia vital to US interests.",
+   "kind": "explanation",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "nvidia-after-huang",
+     "fit": "yes"
+    },
+    {
+     "id": "co-nvidia",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-20"
+  },
+  {
+   "id": "o03YZVeVumc-2",
+   "video": "o03YZVeVumc",
+   "channel": "Gavel Down",
+   "title": "Raphael Warnock to Nvidia's Jensen Huang: \"Resigning for Good\"",
+   "published": "2026-12-05",
+   "start": 248,
+   "end": 279,
+   "speaker": "Raphael Warnock",
+   "credential": "U.S. Senator (D-GA)",
+   "practises": false,
+   "line": "I think that leadership for you in this moment would look like resigning for good.",
+   "gist": "Warnock tells Huang he should resign permanently as CEO of Nvidia over national security concerns tied to chip diversion to China.",
+   "kind": "view",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "nvidia-after-huang",
+     "fit": "yes"
+    },
+    {
+     "id": "co-nvidia",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-20"
+  },
   {
    "id": "lCQg279V0-g-0",
    "video": "lCQg279V0-g",
@@ -764,6 +845,168 @@
     }
    ],
    "found": "2026-12-08"
+  },
+  {
+   "id": "25YjzF5O0cE-0",
+   "video": "25YjzF5O0cE",
+   "channel": "NewsX World",
+   "title": "OpenAI and Anthropic Discover Flaws, Trigger Quantum Security Warning",
+   "published": "2026-12-04",
+   "start": 326,
+   "end": 367,
+   "speaker": "Juan Pablo",
+   "credential": "Political risk researcher",
+   "practises": false,
+   "line": "Nvidia as a chip manufacturer, nothing would benefit them more than being the main supplier for both like major AI world superpowers, and that's China and the US.",
+   "gist": "Nvidia is commercially motivated to supply both the US and China, regardless of espionage claims.",
+   "kind": "view",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "co-nvidia",
+     "fit": "yes"
+    },
+    {
+     "id": "china-power",
+     "fit": "partly"
+    }
+   ],
+   "found": "2026-12-20"
+  },
+  {
+   "id": "25YjzF5O0cE-1",
+   "video": "25YjzF5O0cE",
+   "channel": "NewsX World",
+   "title": "OpenAI and Anthropic Discover Flaws, Trigger Quantum Security Warning",
+   "published": "2026-12-04",
+   "start": 463,
+   "end": 487,
+   "speaker": "Robert Fantina",
+   "credential": "Author and journalist",
+   "practises": false,
+   "line": "Nvidia wants to have a major role in China. It's Nvidia is already one of the largest companies in the world, and this would certainly expand its portfolio greatly and expand its profit margins.",
+   "gist": "Nvidia seeks to maintain its Chinese market presence to drive profit growth despite political scrutiny.",
+   "kind": "view",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "co-nvidia",
+     "fit": "yes"
+    },
+    {
+     "id": "china-power",
+     "fit": "partly"
+    }
+   ],
+   "found": "2026-12-20"
+  },
+  {
+   "id": "25YjzF5O0cE-2",
+   "video": "25YjzF5O0cE",
+   "channel": "NewsX World",
+   "title": "OpenAI and Anthropic Discover Flaws, Trigger Quantum Security Warning",
+   "published": "2026-12-04",
+   "start": 544,
+   "end": 567,
+   "speaker": "Mark Warner",
+   "credential": "US Senator",
+   "practises": false,
+   "line": "What happens when we find a Blackwell chip in China assisting an Iranian drone that kills American or allies forces in the Middle East?",
+   "gist": "Lawmakers worry diverted Nvidia Blackwell chips could end up powering hostile foreign weapons systems.",
+   "kind": "question",
+   "horizon": "today",
+   "tracks": [
+    {
+     "id": "co-nvidia",
+     "fit": "yes"
+    },
+    {
+     "id": "china-power",
+     "fit": "partly"
+    }
+   ],
+   "found": "2026-12-20"
+  },
+  {
+   "id": "25YjzF5O0cE-3",
+   "video": "25YjzF5O0cE",
+   "channel": "NewsX World",
+   "title": "OpenAI and Anthropic Discover Flaws, Trigger Quantum Security Warning",
+   "published": "2026-12-04",
+   "start": 1144,
+   "end": 1176,
+   "speaker": "Juan Pablo",
+   "credential": "Political risk researcher",
+   "practises": false,
+   "line": "They supply the high-end chips, and no competitor so far can compete with Vera Rubin and with the Blackwells as well.",
+   "gist": "Nvidia retains an enduring moat because no rival can currently rival its Blackwell and Vera Rubin chips.",
+   "kind": "explanation",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "co-nvidia",
+     "fit": "yes"
+    },
+    {
+     "id": "idea-demand",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-20"
+  },
+  {
+   "id": "25YjzF5O0cE-4",
+   "video": "25YjzF5O0cE",
+   "channel": "NewsX World",
+   "title": "OpenAI and Anthropic Discover Flaws, Trigger Quantum Security Warning",
+   "published": "2026-12-04",
+   "start": 1338,
+   "end": 1368,
+   "speaker": "Juan Pablo",
+   "credential": "Political risk researcher",
+   "practises": false,
+   "line": "It's the AI companies that are leading at the moment, sounding the alarm about all these threats and all these problems, because they want regulatory capture.",
+   "gist": "Top AI companies may be amplifying security risks to invite regulations that entrench their monopolies.",
+   "kind": "view",
+   "horizon": "years",
+   "tracks": [
+    {
+     "id": "co-anthropic",
+     "fit": "partly"
+    },
+    {
+     "id": "quantum-priority",
+     "fit": "partly"
+    }
+   ],
+   "found": "2026-12-20"
+  },
+  {
+   "id": "25YjzF5O0cE-5",
+   "video": "25YjzF5O0cE",
+   "channel": "NewsX World",
+   "title": "OpenAI and Anthropic Discover Flaws, Trigger Quantum Security Warning",
+   "published": "2026-12-04",
+   "start": 1452,
+   "end": 1475,
+   "speaker": "Robert Fantina",
+   "credential": "Author and journalist",
+   "practises": false,
+   "line": "The idea of encryption protects all of us. It protects our bank accounts, it protects our private messages, everything else. And if AI is able to decrypt that information, then our financial security is insecure.",
+   "gist": "If artificial intelligence breaks current encryption, banking and digital communications become compromised.",
+   "kind": "explanation",
+   "horizon": "years",
+   "tracks": [
+    {
+     "id": "quantum-priority",
+     "fit": "yes"
+    },
+    {
+     "id": "ai-cyber",
+     "fit": "partly"
+    }
+   ],
+   "found": "2026-12-20"
   },
   {
    "id": "HSmAE5xJkpI-1",
@@ -1937,6 +2180,183 @@
     }
    ],
    "found": "2026-12-04"
+  },
+  {
+   "id": "pQfhJEfq82E-0",
+   "video": "pQfhJEfq82E",
+   "channel": "Margins Unpacked",
+   "title": "Walmart's Fastest-Growing Business Isn't Selling You Things",
+   "published": "2026-12-02",
+   "start": 109,
+   "end": 143,
+   "speaker": "Margins Unpacked",
+   "credential": "",
+   "practises": false,
+   "line": "Walmart says its U.S. gross profit rate rose half a point this quarter, mainly because of digital advertising.",
+   "gist": "High-margin digital advertising and membership fees make up a quarter of Walmart's profits despite representing under 1% of total revenue.",
+   "kind": "data",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "co-walmart",
+     "fit": "yes"
+    },
+    {
+     "id": "idea-customer",
+     "fit": "partly"
+    }
+   ],
+   "found": "2026-12-20"
+  },
+  {
+   "id": "pQfhJEfq82E-1",
+   "video": "pQfhJEfq82E",
+   "channel": "Margins Unpacked",
+   "title": "Walmart's Fastest-Growing Business Isn't Selling You Things",
+   "published": "2026-12-02",
+   "start": 184,
+   "end": 198,
+   "speaker": "Margins Unpacked",
+   "credential": "",
+   "practises": false,
+   "line": "Because a membership is money paid upfront, renewed every year. And once you've paid, you tend to shop where you've already paid.",
+   "gist": "Walmart discounts its membership bundle to lock customers into upfront recurring commitments that direct their ongoing spending to Walmart.",
+   "kind": "explanation",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "co-walmart",
+     "fit": "yes"
+    },
+    {
+     "id": "idea-customer",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-20"
+  },
+  {
+   "id": "pQfhJEfq82E-2",
+   "video": "pQfhJEfq82E",
+   "channel": "Margins Unpacked",
+   "title": "Walmart's Fastest-Growing Business Isn't Selling You Things",
+   "published": "2026-12-02",
+   "start": 199,
+   "end": 228,
+   "speaker": "Margins Unpacked",
+   "credential": "",
+   "practises": false,
+   "line": "Walmart says its market-share gains were led by upper-income households again this quarter. Meanwhile, lower-income families are under pressure.",
+   "gist": "Higher-income shoppers under inflation pressure are driving Walmart's gains, making its audience more valuable to digital advertisers.",
+   "kind": "fact",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "co-walmart",
+     "fit": "yes"
+    },
+    {
+     "id": "idea-customer",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-20"
+  },
+  {
+   "id": "pQfhJEfq82E-3",
+   "video": "pQfhJEfq82E",
+   "channel": "Margins Unpacked",
+   "title": "Walmart's Fastest-Growing Business Isn't Selling You Things",
+   "published": "2026-12-02",
+   "start": 281,
+   "end": 296,
+   "speaker": "Margins Unpacked",
+   "credential": "",
+   "practises": false,
+   "line": "Those very cheap deals, like Walmart's $35 Thanksgiving basket, are easier to afford when the real profit comes from somewhere else.",
+   "gist": "High margins from advertising and subscription services allow Walmart to subsidize grocery prices and protect its value proposition.",
+   "kind": "view",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "co-walmart",
+     "fit": "yes"
+    },
+    {
+     "id": "idea-customer",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-20"
+  },
+  {
+   "id": "9XzU9ud6WOc-0",
+   "video": "9XzU9ud6WOc",
+   "channel": "Max Margin",
+   "title": "Walmart Is Secretly a $6.4 Billion Ad Company",
+   "published": "2026-12-02",
+   "start": 22,
+   "end": 49,
+   "speaker": "Max Margin",
+   "credential": "",
+   "practises": false,
+   "line": "Sell $100 of groceries, keep about $4 before interest and taxes. That's the price of low prices.",
+   "gist": "Walmart operates at massive volume on razor-thin retail margins of roughly four cents of operating income per dollar.",
+   "kind": "data",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "co-walmart",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-20"
+  },
+  {
+   "id": "9XzU9ud6WOc-2",
+   "video": "9XzU9ud6WOc",
+   "channel": "Max Margin",
+   "title": "Walmart Is Secretly a $6.4 Billion Ad Company",
+   "published": "2026-12-02",
+   "start": 83,
+   "end": 103,
+   "speaker": "Max Margin",
+   "credential": "",
+   "practises": false,
+   "line": "The small pieces are growing three to five times faster than the whole company.",
+   "gist": "Walmart's secondary high-margin revenue streams like memberships and advertising are expanding far faster than overall sales.",
+   "kind": "explanation",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "co-walmart",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-20"
+  },
+  {
+   "id": "9XzU9ud6WOc-4",
+   "video": "9XzU9ud6WOc",
+   "channel": "Max Margin",
+   "title": "Walmart Is Secretly a $6.4 Billion Ad Company",
+   "published": "2026-12-02",
+   "start": 153,
+   "end": 171,
+   "speaker": "Max Margin",
+   "credential": "",
+   "practises": false,
+   "line": "That ad revenue equals roughly a fifth of Walmart's yearly operating income.",
+   "gist": "Walmart's ad revenue represents under 1% of total top-line sales but equals about 20% of its total operating profit.",
+   "kind": "data",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "co-walmart",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-20"
   },
   {
    "id": "mzeSOSo3MJ8-0",
