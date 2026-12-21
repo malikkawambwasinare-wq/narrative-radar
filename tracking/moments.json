@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T13:49:21.849346+00:00",
+ "updated": "2026-12-21T13:43:51.306030+00:00",
  "moments": [
   {
    "id": "o03YZVeVumc-0",
@@ -845,6 +845,106 @@
     }
    ],
    "found": "2026-12-08"
+  },
+  {
+   "id": "gnkZTrpHfjk-0",
+   "video": "gnkZTrpHfjk",
+   "channel": "AI Made Clear",
+   "title": "AI News This Week: Amazon's Free Model, Anthropic's Pause  (BEST: names the two biggest stories)",
+   "published": "2026-12-04",
+   "start": 259,
+   "end": 280,
+   "speaker": "Presenter",
+   "credential": "",
+   "practises": false,
+   "line": "On November 30th, Anthropic's chief executive Dario Amodei said the company is delaying the pretraining of its next model from November to January, a delay of at least six weeks.",
+   "gist": "Anthropic has delayed pretraining its next frontier model by six weeks to enhance model security and alignment.",
+   "kind": "fact",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "co-anthropic",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-21"
+  },
+  {
+   "id": "gnkZTrpHfjk-1",
+   "video": "gnkZTrpHfjk",
+   "channel": "AI Made Clear",
+   "title": "AI News This Week: Amazon's Free Model, Anthropic's Pause  (BEST: names the two biggest stories)",
+   "published": "2026-12-04",
+   "start": 303,
+   "end": 331,
+   "speaker": "Presenter",
+   "credential": "",
+   "practises": false,
+   "line": "The same week Anthropic published four papers on lattice cryptography, the math behind some of the encryption meant to survive quantum computers.",
+   "gist": "Anthropic used an internal research model to produce findings on lattice cryptography, prompting debate among experts over post-quantum security standards.",
+   "kind": "fact",
+   "horizon": "years",
+   "tracks": [
+    {
+     "id": "ai-maths",
+     "fit": "yes"
+    },
+    {
+     "id": "quantum-priority",
+     "fit": "partly"
+    },
+    {
+     "id": "co-anthropic",
+     "fit": "partly"
+    }
+   ],
+   "found": "2026-12-21"
+  },
+  {
+   "id": "gnkZTrpHfjk-2",
+   "video": "gnkZTrpHfjk",
+   "channel": "AI Made Clear",
+   "title": "AI News This Week: Amazon's Free Model, Anthropic's Pause  (BEST: names the two biggest stories)",
+   "published": "2026-12-04",
+   "start": 353,
+   "end": 373,
+   "speaker": "Presenter",
+   "credential": "",
+   "practises": false,
+   "line": "On December 1st, Amazon Web Services and Anthropic announced that companies will be able to run Claude in their own data centers for the first time.",
+   "gist": "AWS and Anthropic announced an upcoming on-premises option allowing enterprise customers to run Claude models inside their own data centers.",
+   "kind": "fact",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "co-anthropic",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-21"
+  },
+  {
+   "id": "gnkZTrpHfjk-3",
+   "video": "gnkZTrpHfjk",
+   "channel": "AI Made Clear",
+   "title": "AI News This Week: Amazon's Free Model, Anthropic's Pause  (BEST: names the two biggest stories)",
+   "published": "2026-12-04",
+   "start": 535,
+   "end": 548,
+   "speaker": "Presenter",
+   "credential": "",
+   "practises": false,
+   "line": "And CNBC reported that Walmart and Sephora opened their sites to agents, while Amazon walls them off.",
+   "gist": "Walmart has opened its e-commerce website to autonomous AI shopping agents, whereas Amazon is blocking them.",
+   "kind": "fact",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "co-walmart",
+     "fit": "partly"
+    }
+   ],
+   "found": "2026-12-21"
   },
   {
    "id": "25YjzF5O0cE-0",
@@ -2180,6 +2280,98 @@
     }
    ],
    "found": "2026-12-04"
+  },
+  {
+   "id": "cJyqHDKbNVM-0",
+   "video": "cJyqHDKbNVM",
+   "channel": "Simon Ree | Tao Of Trading",
+   "title": "Walmart or Target: Which Stock to Buy Now? | MONEYFM 89.3",
+   "published": "2026-12-02",
+   "start": 145,
+   "end": 191,
+   "speaker": "Simon Ree",
+   "credential": "Founder, Tao Of Trading",
+   "practises": true,
+   "line": "What really separates these two stocks is their valuation. All right. Walmart is trading on a PE of about 43 times. So Walmart is priced like a high-growth software company.",
+   "gist": "Walmart trades at an expensive 43 times earnings with no room for error, priced like a high-growth software firm compared to Target at 17 times.",
+   "kind": "explanation",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "co-walmart",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-21"
+  },
+  {
+   "id": "cJyqHDKbNVM-1",
+   "video": "cJyqHDKbNVM",
+   "channel": "Simon Ree | Tao Of Trading",
+   "title": "Walmart or Target: Which Stock to Buy Now? | MONEYFM 89.3",
+   "published": "2026-12-02",
+   "start": 201,
+   "end": 232,
+   "speaker": "Simon Ree",
+   "credential": "Founder, Tao Of Trading",
+   "practises": true,
+   "line": "The e-commerce platform is good, and ads and membership are certainly a higher-margin flywheel for them, but I would say that that's more than in the price.",
+   "gist": "While Walmart's high-margin advertising and membership businesses create a strong flywheel, their value is already fully priced into the stock.",
+   "kind": "view",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "co-walmart",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-21"
+  },
+  {
+   "id": "cJyqHDKbNVM-2",
+   "video": "cJyqHDKbNVM",
+   "channel": "Simon Ree | Tao Of Trading",
+   "title": "Walmart or Target: Which Stock to Buy Now? | MONEYFM 89.3",
+   "published": "2026-12-02",
+   "start": 611,
+   "end": 646,
+   "speaker": "Simon Ree",
+   "credential": "Founder, Tao Of Trading",
+   "practises": true,
+   "line": "A 25 basis point hike is fully priced, but then the other question is whether Warsh tease the market up for more hikes, potentially another hike in January.",
+   "gist": "A 25 basis point Fed rate hike is fully priced, leaving markets focused on whether Kevin Warsh will signal further interest rate hikes in early 2027.",
+   "kind": "view",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "fed-tone",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-21"
+  },
+  {
+   "id": "cJyqHDKbNVM-3",
+   "video": "cJyqHDKbNVM",
+   "channel": "Simon Ree | Tao Of Trading",
+   "title": "Walmart or Target: Which Stock to Buy Now? | MONEYFM 89.3",
+   "published": "2026-12-02",
+   "start": 733,
+   "end": 785,
+   "speaker": "Simon Ree",
+   "credential": "Founder, Tao Of Trading",
+   "practises": true,
+   "line": "There are unverified rumors that AI has now found a way to hack RSA 2048, which is the cryptography behind banks, crypto, pretty much everything in the mainstream economy.",
+   "gist": "Unverified rumors suggest AI has found a way to crack RSA 2048 encryption, threatening the security foundation of banks, crypto, and the mainstream economy.",
+   "kind": "view",
+   "horizon": "years",
+   "tracks": [
+    {
+     "id": "ai-cyber",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-21"
   },
   {
    "id": "pQfhJEfq82E-0",
