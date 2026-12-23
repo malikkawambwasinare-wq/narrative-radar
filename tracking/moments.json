@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T15:07:58.782652+00:00",
+ "updated": "2026-12-23T18:59:05.922451+00:00",
  "moments": [
   {
    "id": "o03YZVeVumc-0",
@@ -845,6 +845,33 @@
     }
    ],
    "found": "2026-12-08"
+  },
+  {
+   "id": "54pTLYem6Qo-5",
+   "video": "54pTLYem6Qo",
+   "channel": "The Wealth Ledger",
+   "title": "Anthropic IPO: The $900 Billion Bill Behind the Record",
+   "published": "2026-12-04",
+   "start": 473,
+   "end": 484,
+   "speaker": "Daniela Amodei",
+   "credential": "Co-Founder & President, Anthropic",
+   "practises": true,
+   "line": "There are going to be times when we're going to want to prioritize the mission at the cost of profits, or at the cost of providing the maximum value to a shareholder.",
+   "gist": "Anthropic's leadership explicitly prioritizes its safety mission ahead of generating profits or maximizing shareholder returns.",
+   "kind": "view",
+   "horizon": "years",
+   "tracks": [
+    {
+     "id": "co-anthropic",
+     "fit": "yes"
+    },
+    {
+     "id": "anthropic-ipo",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-23"
   },
   {
    "id": "gnkZTrpHfjk-0",
