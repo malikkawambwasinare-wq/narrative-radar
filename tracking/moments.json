@@ -1,6 +1,122 @@
 {
- "updated": "2026-12-24T13:48:25.942211+00:00",
+ "updated": "2026-12-25T16:39:59.691996+00:00",
  "moments": [
+  {
+   "id": "PHKJqhdXA1I-0",
+   "video": "PHKJqhdXA1I",
+   "channel": "Empire Money Wars",
+   "title": "NVIDIA CEO Grilled for 3 Hours by the US Senate",
+   "published": "2026-12-05",
+   "start": 61,
+   "end": 88,
+   "speaker": "Jensen Huang",
+   "credential": "CEO, Nvidia",
+   "practises": true,
+   "line": "It is my belief that Nvidia has not sold restricted chips to any customer it believed was diverting or would divert chips to China.",
+   "gist": "Jensen Huang testified under oath that Nvidia never knowingly sold restricted AI processors to buyers diverting them to China.",
+   "kind": "view",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "co-nvidia",
+     "fit": "yes"
+    },
+    {
+     "id": "nvidia-after-huang",
+     "fit": "yes"
+    },
+    {
+     "id": "china-power",
+     "fit": "partly"
+    }
+   ],
+   "found": "2026-12-25"
+  },
+  {
+   "id": "PHKJqhdXA1I-1",
+   "video": "PHKJqhdXA1I",
+   "channel": "Empire Money Wars",
+   "title": "NVIDIA CEO Grilled for 3 Hours by the US Senate",
+   "published": "2026-12-05",
+   "start": 175,
+   "end": 220,
+   "speaker": "Jensen Huang",
+   "credential": "CEO, Nvidia",
+   "practises": true,
+   "line": "We got the impression they did not want us to look at some of the boxes... he put them on no-ship list.",
+   "gist": "Nvidia blacklisted Megaspeed after inspectors were blocked from checking unopened server hardware at its data centre.",
+   "kind": "explanation",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "co-nvidia",
+     "fit": "yes"
+    },
+    {
+     "id": "nvidia-after-huang",
+     "fit": "yes"
+    },
+    {
+     "id": "china-power",
+     "fit": "partly"
+    }
+   ],
+   "found": "2026-12-25"
+  },
+  {
+   "id": "PHKJqhdXA1I-2",
+   "video": "PHKJqhdXA1I",
+   "channel": "Empire Money Wars",
+   "title": "NVIDIA CEO Grilled for 3 Hours by the US Senate",
+   "published": "2026-12-05",
+   "start": 302,
+   "end": 325,
+   "speaker": "Jensen Huang",
+   "credential": "CEO, Nvidia",
+   "practises": true,
+   "line": "And the administration be willing to provide assurances that my return as the CEO of Nvidia would not pose a national security risk.",
+   "gist": "JD Vance offered to reassure Nvidia's board that reinstating Jensen Huang would carry no national security objections from the White House.",
+   "kind": "fact",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "co-nvidia",
+     "fit": "yes"
+    },
+    {
+     "id": "nvidia-after-huang",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-25"
+  },
+  {
+   "id": "PHKJqhdXA1I-3",
+   "video": "PHKJqhdXA1I",
+   "channel": "Empire Money Wars",
+   "title": "NVIDIA CEO Grilled for 3 Hours by the US Senate",
+   "published": "2026-12-05",
+   "start": 392,
+   "end": 427,
+   "speaker": "Thom Tillis",
+   "credential": "US Senator (R-NC)",
+   "practises": false,
+   "line": "If they didn't bring you back, they may also not be performing their fiduciary responsibility to the shareholders because they think there may be consequences from the administration.",
+   "gist": "Senator Thom Tillis argued Nvidia's board faced a dilemma where refusing the administration's push to reinstate Huang risked political retaliation.",
+   "kind": "view",
+   "horizon": "years",
+   "tracks": [
+    {
+     "id": "co-nvidia",
+     "fit": "yes"
+    },
+    {
+     "id": "nvidia-after-huang",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-25"
+  },
   {
    "id": "o03YZVeVumc-0",
    "video": "o03YZVeVumc",
@@ -845,6 +961,192 @@
     }
    ],
    "found": "2026-12-08"
+  },
+  {
+   "id": "L96Qsfw-Lgk-0",
+   "video": "L96Qsfw-Lgk",
+   "channel": "Sharenews Lecture",
+   "title": "CNBC On NVIDIA Stock, Micron Stock, Anthropic, Memory Stocks - NVDA Update",
+   "published": "2026-12-04",
+   "start": 291,
+   "end": 365,
+   "speaker": "Julie Biel",
+   "credential": "",
+   "practises": true,
+   "line": "You can see the off-balance sheet financing that's happening, and there are a lot of auditors, for example in Facebook's disclosures, that talked about some real discomfort.",
+   "gist": "Julie Biel points out that Nvidia faces scrutiny over off-balance-sheet financing, customers designing custom chips to bypass CUDA, and China export exposure.",
+   "kind": "view",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "ai-debt",
+     "fit": "yes"
+    },
+    {
+     "id": "nvidia-after-huang",
+     "fit": "yes"
+    },
+    {
+     "id": "co-nvidia",
+     "fit": "yes"
+    },
+    {
+     "id": "idea-demand",
+     "fit": "partly"
+    }
+   ],
+   "found": "2026-12-25"
+  },
+  {
+   "id": "L96Qsfw-Lgk-1",
+   "video": "L96Qsfw-Lgk",
+   "channel": "Sharenews Lecture",
+   "title": "CNBC On NVIDIA Stock, Micron Stock, Anthropic, Memory Stocks - NVDA Update",
+   "published": "2026-12-04",
+   "start": 447,
+   "end": 498,
+   "speaker": "Guy Adami",
+   "credential": "",
+   "practises": true,
+   "line": "Their main clients are going away from them making custom silicon. So they've had issues of losing market share. This is why he's doing the circular financing.",
+   "gist": "Guy Adami argues that key customers developing their own custom silicon pressured Nvidia into circular financing arrangements to maintain its market footprint.",
+   "kind": "view",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "ai-debt",
+     "fit": "yes"
+    },
+    {
+     "id": "nvidia-after-huang",
+     "fit": "yes"
+    },
+    {
+     "id": "co-nvidia",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-25"
+  },
+  {
+   "id": "L96Qsfw-Lgk-2",
+   "video": "L96Qsfw-Lgk",
+   "channel": "Sharenews Lecture",
+   "title": "CNBC On NVIDIA Stock, Micron Stock, Anthropic, Memory Stocks - NVDA Update",
+   "published": "2026-12-04",
+   "start": 497,
+   "end": 533,
+   "speaker": "Courtney Garcia",
+   "credential": "",
+   "practises": true,
+   "line": "They actually increased their sales growth expectations to 75% for this year, and I think that is, even with all of this uncertainty that was happening.",
+   "gist": "Courtney Garcia notes that Nvidia raised full-year sales growth expectations to 75% and trades under 10 times forward earnings despite headline overhangs.",
+   "kind": "data",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "co-nvidia",
+     "fit": "yes"
+    },
+    {
+     "id": "idea-demand",
+     "fit": "yes"
+    },
+    {
+     "id": "nvidia-after-huang",
+     "fit": "partly"
+    }
+   ],
+   "found": "2026-12-25"
+  },
+  {
+   "id": "L96Qsfw-Lgk-3",
+   "video": "L96Qsfw-Lgk",
+   "channel": "Sharenews Lecture",
+   "title": "CNBC On NVIDIA Stock, Micron Stock, Anthropic, Memory Stocks - NVDA Update",
+   "published": "2026-12-04",
+   "start": 616,
+   "end": 682,
+   "speaker": "Dan Ives",
+   "credential": "Yorkville Ives & Co.",
+   "practises": true,
+   "line": "If you order a chip today in the US, you can't get an Nvidia chip till the end of 2028. Demand to supply is about 10 to 1.",
+   "gist": "Dan Ives asserts that even if 15 to 20 percent of revenue tied to China loopholes is zeroed out, US demand exceeds supply 10 to 1 through 2028.",
+   "kind": "data",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "idea-demand",
+     "fit": "yes"
+    },
+    {
+     "id": "co-nvidia",
+     "fit": "yes"
+    },
+    {
+     "id": "nvidia-after-huang",
+     "fit": "partly"
+    }
+   ],
+   "found": "2026-12-25"
+  },
+  {
+   "id": "L96Qsfw-Lgk-4",
+   "video": "L96Qsfw-Lgk",
+   "channel": "Sharenews Lecture",
+   "title": "CNBC On NVIDIA Stock, Micron Stock, Anthropic, Memory Stocks - NVDA Update",
+   "published": "2026-12-04",
+   "start": 796,
+   "end": 867,
+   "speaker": "Eamon Javers",
+   "credential": "CNBC",
+   "practises": false,
+   "line": "They're disclosing, apparently, another inappropriate relationship by an Nvidia executive in this filing... with a former sales leader at Super Micro Computer.",
+   "gist": "Eamon Javers reports that an Nvidia filing disclosed internal control deficiencies and an investigation into executive relationships and potential export control violations.",
+   "kind": "fact",
+   "horizon": "today",
+   "tracks": [
+    {
+     "id": "nvidia-after-huang",
+     "fit": "yes"
+    },
+    {
+     "id": "co-nvidia",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-25"
+  },
+  {
+   "id": "L96Qsfw-Lgk-5",
+   "video": "L96Qsfw-Lgk",
+   "channel": "Sharenews Lecture",
+   "title": "CNBC On NVIDIA Stock, Micron Stock, Anthropic, Memory Stocks - NVDA Update",
+   "published": "2026-12-04",
+   "start": 1635,
+   "end": 1667,
+   "speaker": "Dan Ives",
+   "credential": "Yorkville Ives & Co.",
+   "practises": true,
+   "line": "Anthropic, from a model perspective, you could argue a damaged Jensen is a positive for Anthropic, which is why that was a huge outperformer today.",
+   "gist": "Dan Ives explains that corporate and regulatory troubles surrounding Jensen Huang and Nvidia create a relative tailwind for AI model developers like Anthropic.",
+   "kind": "view",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "co-anthropic",
+     "fit": "yes"
+    },
+    {
+     "id": "nvidia-after-huang",
+     "fit": "yes"
+    },
+    {
+     "id": "co-nvidia",
+     "fit": "partly"
+    }
+   ],
+   "found": "2026-12-25"
   },
   {
    "id": "54pTLYem6Qo-5",
