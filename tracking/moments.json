@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T15:56:13.387275+00:00",
+ "updated": "2026-12-27T13:57:18.931028+00:00",
  "moments": [
   {
    "id": "PHKJqhdXA1I-0",
@@ -961,6 +961,122 @@
     }
    ],
    "found": "2026-12-08"
+  },
+  {
+   "id": "xUyMda1Vixs-0",
+   "video": "xUyMda1Vixs",
+   "channel": "Lakshmikumaran and Sridharan attorneys",
+   "title": "Anthropic IPO: Who Really Controls the Company? (Prospectus Explained)",
+   "published": "2026-12-04",
+   "start": 14,
+   "end": 51,
+   "speaker": "L. Badri Narayanan",
+   "credential": "Executive Partner, Lakshmikumaran & Sridharan",
+   "practises": false,
+   "line": "At its IPO price of $83 per share, the company was valued at approximately 1.5 trillion dollars.",
+   "gist": "Anthropic achieved a $1.5 trillion valuation at IPO and raised nearly $120 billion across public shares and strategic private placements.",
+   "kind": "data",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "co-anthropic",
+     "fit": "yes"
+    },
+    {
+     "id": "anthropic-ipo",
+     "fit": "yes"
+    },
+    {
+     "id": "co-nvidia",
+     "fit": "partly"
+    }
+   ],
+   "found": "2026-12-27"
+  },
+  {
+   "id": "xUyMda1Vixs-1",
+   "video": "xUyMda1Vixs",
+   "channel": "Lakshmikumaran and Sridharan attorneys",
+   "title": "Anthropic IPO: Who Really Controls the Company? (Prospectus Explained)",
+   "published": "2026-12-04",
+   "start": 210,
+   "end": 259,
+   "speaker": "L. Badri Narayanan",
+   "credential": "Executive Partner, Lakshmikumaran & Sridharan",
+   "practises": false,
+   "line": "It set up an independent purpose trust called Long-Term Benefit Trust that has no economic interest in Anthropic.",
+   "gist": "Anthropic created a governance structure where an uneconomic trust appoints majority board seats while founders hold 50.1% voting control.",
+   "kind": "explanation",
+   "horizon": "years",
+   "tracks": [
+    {
+     "id": "co-anthropic",
+     "fit": "yes"
+    },
+    {
+     "id": "anthropic-ipo",
+     "fit": "partly"
+    }
+   ],
+   "found": "2026-12-27"
+  },
+  {
+   "id": "xUyMda1Vixs-2",
+   "video": "xUyMda1Vixs",
+   "channel": "Lakshmikumaran and Sridharan attorneys",
+   "title": "Anthropic IPO: Who Really Controls the Company? (Prospectus Explained)",
+   "published": "2026-12-04",
+   "start": 693,
+   "end": 729,
+   "speaker": "L. Badri Narayanan",
+   "credential": "Executive Partner, Lakshmikumaran & Sridharan",
+   "practises": false,
+   "line": "Regardless of the number of Class A shares in the company, Founder LLC will always have a majority vote on shareholder matters.",
+   "gist": "Anthropic's founders maintain absolute shareholder voting power through a dedicated Class F share that commands 50.1% of votes regardless of dilution.",
+   "kind": "explanation",
+   "horizon": "years",
+   "tracks": [
+    {
+     "id": "co-anthropic",
+     "fit": "yes"
+    },
+    {
+     "id": "anthropic-ipo",
+     "fit": "yes"
+    }
+   ],
+   "found": "2026-12-27"
+  },
+  {
+   "id": "xUyMda1Vixs-3",
+   "video": "xUyMda1Vixs",
+   "channel": "Lakshmikumaran and Sridharan attorneys",
+   "title": "Anthropic IPO: Who Really Controls the Company? (Prospectus Explained)",
+   "published": "2026-12-04",
+   "start": 1204,
+   "end": 1243,
+   "speaker": "L. Badri Narayanan",
+   "credential": "Executive Partner, Lakshmikumaran & Sridharan",
+   "practises": false,
+   "line": "Anthropic has disclosed aggregate committed expenditure of approximately 900 billion under the purchase commitment and lease agreement, substantially all of which relates to compute and infrastructure.",
+   "gist": "Anthropic disclosed roughly $900 billion in total compute commitments, with over $70 billion due in the coming 12 months.",
+   "kind": "data",
+   "horizon": "12 months",
+   "tracks": [
+    {
+     "id": "co-anthropic",
+     "fit": "yes"
+    },
+    {
+     "id": "ai-debt",
+     "fit": "yes"
+    },
+    {
+     "id": "idea-demand",
+     "fit": "partly"
+    }
+   ],
+   "found": "2026-12-27"
   },
   {
    "id": "L96Qsfw-Lgk-0",
