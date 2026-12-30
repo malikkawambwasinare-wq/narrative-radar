@@ -1,0 +1,526 @@
+{
+ "id": "quantum-priority",
+ "cat": "tech",
+ "region": "world",
+ "g": "g1",
+ "glow": "rgba(140,120,240,.4)",
+ "shelf": true,
+ "name": "Quantum computing: from lab curiosity to national priority",
+ "stance": "Tracked",
+ "status": "Headlines moved from strange physics (to 2018) to 'supremacy' (2019) to a race between countries (2023-25) to national policy on 22 June 2026, when two executive orders ordered a DOE quantum computer and a faster switch to quantum-proof encryption. Since then: a DOE 2028 target, NSA warnings, and skeptics who say the hardware still is not there. Tracked daily.",
+ "claim": "Quantum computing became a national priority before it became useful: the security threat (Q-Day) and the race with China moved faster than the machines.",
+ "born": 2013,
+ "watched": 25,
+ "eps": [
+  {
+   "n": "Era 1",
+   "title": "Strange new physics (to 2018)",
+   "why": "How it was talked about first: a far-off curiosity explained with spinning coins and parallel universes.",
+   "videos": [
+    {
+     "id": "g_IaVepNDT4",
+     "title": "How Does a Quantum Computer Work?",
+     "channel": "Veritasium",
+     "length": "6:47",
+     "published": "2013-06-17",
+     "name": "Entanglement and 2^N State Capacity",
+     "role": "Andrea Morello · Associate Professor of Quantum Engineering, University of New South Wales",
+     "why": "How combining qubits leads to 2^N state capacity scaling",
+     "start": 110,
+     "end": 260,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "OWJCfOvochA",
+     "title": "Quantum Computing Expert Explains One Concept in 5 Levels of Difficulty | WIRED",
+     "channel": "WIRED",
+     "length": "19:27",
+     "published": "2018-06-25",
+     "name": "Level 1: Explaining Quantum Computing to a Child",
+     "role": "Talia Gershon · Senior Manager, Quantum Experiences at IBM Research",
+     "why": "Basic introduction using everyday analogies",
+     "start": 0,
+     "end": 139,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "4At-bRt5KTg",
+     "title": "Quantum computing race: U.S. vs. China",
+     "channel": "Fox Business",
+     "length": "3:23",
+     "published": "2018-07-18",
+     "name": "What is Quantum Computing?",
+     "role": "Michio Kaku · CUNY Physics Professor and Author",
+     "why": "Definition and future of quantum computing compared to silicon",
+     "start": 27,
+     "end": 130,
+     "sells": "",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "n": "Era 2",
+   "title": "The 'supremacy' headline (2019-2020)",
+   "why": "Google claims its machine did in minutes what a supercomputer would need 10,000 years for. Headlines jump to 'fastest computer' and 'bitcoin at risk'; then comes the hype check.",
+   "videos": [
+    {
+     "id": "v5BkHKwimZ0",
+     "title": "Google says it's built the world's fastest computer",
+     "channel": "Quest Means Business",
+     "length": "4:14",
+     "published": "2019-10-23",
+     "name": "Google announces quantum computer results",
+     "role": "Richard Quest · CNN Anchor",
+     "why": "Google's 200-second calculation speed claim",
+     "start": 0,
+     "end": 41,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "-ZNEzzDcllU",
+     "title": "Demonstrating Quantum Supremacy",
+     "channel": "Google",
+     "length": "4:43",
+     "published": "2019-10-23",
+     "name": "The Sycamore Processor and 10,000 Years",
+     "role": "Sergio Boixo · Chief Scientist, Quantum Computing Theory",
+     "why": "The milestone experiment and results",
+     "start": 135,
+     "end": 217,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "Vc2gIb8j43o",
+     "title": "Google lays claims to Quantum Supremacy, sending Bitcoin tumbling",
+     "channel": "FRANCE 24 English",
+     "length": "4:57",
+     "published": "2019-10-24",
+     "name": "Google Quantum Supremacy Announcement and Reactions",
+     "role": "Yuka Royer · France 24 Business Presenter",
+     "why": "Google's quantum supremacy milestone and market reactions",
+     "start": 14,
+     "end": 146,
+     "sells": "",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "n": "Era 3",
+   "title": "Hype against reality, and a race (2023-2025)",
+   "why": "Real progress (Google's Willow, IBM's error-correction roadmap) and real doubts (Microsoft's Majorana chip). The framing shifts from science to countries competing.",
+   "videos": [
+    {
+     "id": "K4ssT6Dzmnw",
+     "title": "Companies, countries battle to develop quantum computers | 60 Minutes",
+     "channel": "60 Minutes",
+     "length": "13:15",
+     "published": "2023-12-04",
+     "name": "The quantum maze and the global race",
+     "role": "Michio Kaku · Physicist and Author",
+     "why": "strategic competition",
+     "start": 212,
+     "end": 291,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "1_gJp2uAjO0",
+     "title": "The Race to Harness Quantum Computing's Mind-Bending Power | The Future With Hannah Fry",
+     "channel": "Bloomberg Originals",
+     "length": "24:02",
+     "published": "2024-09-26",
+     "name": "The Global Quantum Arms Race and China's Investment",
+     "role": "Hannah Fry · Mathematician and writer",
+     "why": "Geopolitical race and funding between US, China, and allies",
+     "start": 579,
+     "end": 710,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "61uvXxbhuzU",
+     "title": "Google unveils 'mind-boggling' quantum computing chip | BBC News",
+     "channel": "BBC News",
+     "length": "5:53",
+     "published": "2024-12-10",
+     "name": "Google's Willow Chip and Bits vs Qubits",
+     "role": "Alan Woodward · Computer scientist, Surrey University",
+     "why": "Google's new chip announcement and the definition of conventional bits",
+     "start": 0,
+     "end": 66,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "bJTsFZtD7xE",
+     "title": "Microsoft’s Topological Qubits Probably Don’t Exist, Researchers Warn",
+     "channel": "Sabine Hossenfelder",
+     "length": "8:25",
+     "published": "2025-03-04",
+     "name": "Microsoft's Majorana Chip Announcement and Hype",
+     "role": "Sabine Hossenfelder · PhD in physics, science communicator",
+     "why": "Microsoft's claims about topological qubits and Majorana 1",
+     "start": 0,
+     "end": 150,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "zrZHPil0BTA",
+     "title": "Realizing large-scale, fault-tolerant quantum computing",
+     "channel": "IBM Research",
+     "length": "7:19",
+     "published": "2025-06-10",
+     "name": "IBM's Quantum Roadmap and Starling",
+     "role": "Matthias Steffen · IBM Fellow, Quantum Processor Technology",
+     "why": "IBM's historical progress and timeline toward fault tolerance",
+     "start": 3,
+     "end": 92,
+     "sells": "",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "n": "Era 4",
+   "title": "Becoming strategic (late 2025 to June 2026)",
+   "why": "The Department of Energy's Genesis Mission, the US-China race, and the skeptics who say the dream is falling apart.",
+   "videos": [
+    {
+     "id": "58dnEeTOR-M",
+     "title": "Inside the Genesis Mission: DOE’s Dario Gil Explains the Stakes",
+     "channel": "Congress Clips",
+     "length": "12:48",
+     "published": "2025-12-10",
+     "name": "China Competition and Security",
+     "role": "Dario Gil · Former IBM Executive, Leading the Genesis Mission Effort",
+     "why": "Addressing China competition, market cornering, and national security",
+     "start": 625,
+     "end": 767,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "Z9l9oVA6CfU",
+     "title": "Quantum Computing Race: US Vs. China - Can Europe Keep Up?",
+     "channel": "Bloomberg Tech",
+     "length": "6:03",
+     "published": "2026-02-14",
+     "name": "Is quantum computing critical for European sovereignty?",
+     "role": "Jan Goetz · IQM Quantum Computers Co-founder & CEO",
+     "why": "Dual-use nature and encryption risks",
+     "start": 70,
+     "end": 131,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "N-9muK0mv5w",
+     "title": "The Quantum Computer Dream is Falling Apart",
+     "channel": "Sabine Hossenfelder",
+     "length": "7:08",
+     "published": "2026-02-17",
+     "name": "The Practical Challenges of Quantum Advantage and Molecular Simulation",
+     "role": "Sabine Hossenfelder · Physicist and science communicator",
+     "why": "Quantum computers and molecular simulation difficulties",
+     "start": 21,
+     "end": 139,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "DozEB62yFqc",
+     "title": "What is the Future of Quantum? | Scott Aaronson",
+     "channel": "FUTO",
+     "length": "27:43",
+     "published": "2026-05-12",
+     "name": "Hardware Timelines and Migrating Encryption Now",
+     "role": "Scott Aaronson · Professor of Computer Science and Director of Quantum Information Center at UT Austin",
+     "why": "Quantum feasibility and immediate post-quantum security requirements",
+     "start": 504,
+     "end": 653,
+     "sells": "",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "n": "The turn",
+   "title": "22 June 2026: two executive orders",
+   "why": "Trump signs orders for a large-scale quantum computer at a DOE lab, a national centre to test quantum machines, more counterintelligence, and a faster switch to quantum-proof encryption. Quantum is now national policy.",
+   "videos": [
+    {
+     "id": "HNipoXNANAs",
+     "title": "President Trump Signs Executive Orders, Jun. 22, 2026",
+     "channel": "The White House",
+     "length": "39:13",
+     "published": "2026-06-22",
+     "name": "Michael Kratsios Details the Executive Orders",
+     "role": "Michael Kratsios · Director of the Office of Science and Technology Policy",
+     "why": "Overview of the DOE quantum computer and sensor initiatives",
+     "start": 399,
+     "end": 454,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "HNipoXNANAs",
+     "title": "President Trump Signs Executive Orders, Jun. 22, 2026",
+     "channel": "The White House",
+     "length": "39:13",
+     "published": "2026-06-22",
+     "name": "Ruth Porat on Google's Quantum Achievements",
+     "role": "Ruth Porat · President and Chief Investment Officer of Alphabet and Google",
+     "why": "Google's quantum achievements and the Willow chip",
+     "start": 805,
+     "end": 894,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "XIiXsagtpzw",
+     "title": "Physicist reacts to Trump executive order calling for a quantum computer",
+     "channel": "NBC News",
+     "length": "5:13",
+     "published": "2026-06-24",
+     "name": "Trump Executive Orders Overview",
+     "role": "Host",
+     "why": "White House executive orders on quantum computing and cybersecurity",
+     "start": 0,
+     "end": 103,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "XIiXsagtpzw",
+     "title": "Physicist reacts to Trump executive order calling for a quantum computer",
+     "channel": "NBC News",
+     "length": "5:13",
+     "published": "2026-06-24",
+     "name": "Analyzing the Executive Orders",
+     "role": "John Preskill · Theoretical Physics Professor, Caltech",
+     "why": "Updating the National Quantum Initiative and protecting privacy",
+     "start": 100,
+     "end": 228,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "spRN7DfzhrU",
+     "title": "Strange Things Are Happening in Quantum Computing",
+     "channel": "Sabine Hossenfelder",
+     "length": "7:08",
+     "published": "2026-06-30",
+     "name": "IBM Roadmaps and Hybrid Computing Reality",
+     "role": "Sabine Hossenfelder · Science Communicator and Physicist",
+     "why": "Critique of shifting IBM roadmaps and hybrid quantum-classical approaches",
+     "start": 112,
+     "end": 216,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "spRN7DfzhrU",
+     "title": "Strange Things Are Happening in Quantum Computing",
+     "channel": "Sabine Hossenfelder",
+     "length": "7:08",
+     "published": "2026-06-30",
+     "name": "Government Investments and Zero Practical Use",
+     "role": "Sabine Hossenfelder · Science Communicator and Physicist",
+     "why": "Analysis of US government funding, quantum foundries, and lack of practical use cases",
+     "start": 270,
+     "end": 416,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "RYUR9BdDgyI",
+     "title": "The new post-quantum cryptography executive order. Plus: What is Q-Day, really?",
+     "channel": "IBM Technology",
+     "length": "44:12",
+     "published": "2026-07-01",
+     "name": "The Threat of Shor's Algorithm",
+     "role": "Mark Hughes · Global Managing Partner, IBM",
+     "why": "Quantum threat to public-key encryption",
+     "start": 825,
+     "end": 871,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "RYUR9BdDgyI",
+     "title": "The new post-quantum cryptography executive order. Plus: What is Q-Day, really?",
+     "channel": "IBM Technology",
+     "length": "44:12",
+     "published": "2026-07-01",
+     "name": "Defining Crypto-Agility",
+     "role": "Suja Viswesan · VP, Security Products, IBM",
+     "why": "Crypto-agility and system updates",
+     "start": 2035,
+     "end": 2068,
+     "sells": "",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "n": "Since June",
+   "title": "A national priority: what changed, and who still doubts",
+   "why": "DOE sets a 2028 target for a fault-tolerant machine; the NSA warns agencies; companies are told to move to quantum-proof encryption now. Daily updates land here.",
+   "videos": [
+    {
+     "id": "vsyCKB_NTZ8",
+     "title": "Quantum Genesis: DOE’s 2028 Fault-Tolerant Quantum Target | Darío Gil at QWC 2026",
+     "channel": "Connected DMV",
+     "length": "32:44",
+     "published": "2026-09-29",
+     "name": "The 2028 Fault-Tolerant Quantum Target",
+     "role": "Dario Gil · Under Secretary for Science and Genesis Mission Director, U.S. Department of Energy",
+     "why": "The 2028 target for fault-tolerant quantum systems and user facilities",
+     "start": 1000,
+     "end": 1145,
+     "sells": "",
+     "note": ""
+    },
+    {
+     "id": "VvUaizkgPcQ",
+     "title": "NSA warns agencies to strengthen defenses amid AI, quantum computing threats",
+     "channel": "CBS News",
+     "length": "3:29",
+     "published": "2026-12-03",
+     "name": "NSA Warning on Quantum Computing and Encryption",
+     "role": "Nicole Sganga · CBS News Homeland Security Correspondent",
+     "why": "Quantum computing threats to encryption and the need for cybersecurity upgrades",
+     "start": 26,
+     "end": 203,
+     "sells": "",
+     "note": ""
+    }
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Qubit",
+   "meaning": "The quantum version of a bit: it can hold a blend of 0 and 1 until it is measured.",
+   "who": "Physicists",
+   "added": "2026-12-08"
+  },
+  {
+   "term": "Quantum supremacy / advantage",
+   "meaning": "A quantum computer doing a task no classical computer can do in reasonable time. 'Advantage' is the newer, softer word, ideally on a useful task.",
+   "who": "Google, IBM",
+   "added": "2026-12-08"
+  },
+  {
+   "term": "Error correction / fault tolerance",
+   "meaning": "Combining many fragile physical qubits into reliable 'logical' qubits. The real bottleneck.",
+   "who": "IBM, Google",
+   "added": "2026-12-08"
+  },
+  {
+   "term": "Q-Day",
+   "meaning": "The day a quantum computer can break today's public-key encryption.",
+   "who": "Security agencies",
+   "added": "2026-12-08"
+  },
+  {
+   "term": "Post-quantum cryptography",
+   "meaning": "New encryption designed to resist quantum attack; the June 2026 order speeds the switch.",
+   "who": "NIST, NSA, White House",
+   "added": "2026-12-08"
+  },
+  {
+   "term": "Genesis Mission",
+   "meaning": "The Department of Energy's programme for AI and quantum-driven science.",
+   "who": "Dario Gil, DOE",
+   "added": "2026-12-08"
+  }
+ ],
+ "predictions": [
+  {
+   "series": "quantum-priority",
+   "made": "2026-12-08",
+   "by": "draft for Malik",
+   "id": "q-doe-builder",
+   "statement": "The Department of Energy names who will build its large-scale quantum computer by 30 June 2027.",
+   "decide_by": "2027-06-30",
+   "watch_for": [
+    "DOE contract awards",
+    "Genesis Mission announcements",
+    "IBM, Google, IonQ, Quantinuum bids"
+   ],
+   "keywords": [
+    "doe quantum",
+    "genesis mission",
+    "fault-tolerant",
+    "quantum computer contract"
+   ],
+   "evidence": [],
+   "reached": {},
+   "travel": {},
+   "stage": 0
+  },
+  {
+   "series": "quantum-priority",
+   "made": "2026-12-08",
+   "by": "draft for Malik",
+   "id": "q-useful-2027",
+   "statement": "By the end of 2027 a quantum computer solves a useful problem faster than any classical computer, and leading skeptics accept it.",
+   "decide_by": "2027-12-31",
+   "watch_for": [
+    "claims of 'quantum advantage' on real problems",
+    "Scott Aaronson and Sabine Hossenfelder's reactions",
+    "classical rebuttals"
+   ],
+   "keywords": [
+    "quantum advantage",
+    "quantum supremacy",
+    "breakthrough",
+    "logical qubits"
+   ],
+   "evidence": [],
+   "reached": {},
+   "travel": {},
+   "stage": 0
+  },
+  {
+   "series": "quantum-priority",
+   "made": "2026-12-08",
+   "by": "draft for Malik",
+   "id": "q-no-break-2028",
+   "statement": "No public demonstration of a quantum computer breaking real-world encryption before 2029.",
+   "decide_by": "2028-12-31",
+   "watch_for": [
+    "Q-Day estimates moving",
+    "NSA and NIST deadlines",
+    "bitcoin and bank encryption warnings"
+   ],
+   "keywords": [
+    "q-day",
+    "break encryption",
+    "rsa",
+    "post-quantum"
+   ],
+   "evidence": [],
+   "reached": {},
+   "travel": {},
+   "stage": 0
+  }
+ ],
+ "debate": {
+  "statement": "Is quantum computing about to deliver, or is the policy ahead of the physics?",
+  "camps": [
+   "About to deliver",
+   "Policy ahead of physics"
+  ]
+ },
+ "pieces": 25,
+ "updated": "2026-12-30"
+}
