@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31",
+  "generated": "2027-01-01",
   "standard": "1.0",
   "grace_days": 30,
   "totals": {
@@ -37,7 +37,7 @@
           "end": "2028-09-30",
           "precision": "month"
         },
-        "days_to_due": 639,
+        "days_to_due": 638,
         "resolution_class": "review",
         "capture": "live",
         "status": "PENDING",
@@ -72,11 +72,11 @@
           "end": "2026-12-31",
           "precision": "day"
         },
-        "days_to_due": 0,
+        "days_to_due": -1,
         "resolution_class": "auto",
         "capture": "live",
         "status": "PENDING",
-        "state": "in_window",
+        "state": "ripening",
         "source": "https://www.youtube.com/watch?v=Lu-sOTkVWDM",
         "actionable_on": "2027-01-30"
       }
@@ -95,7 +95,7 @@
         "end": "2026-08-07",
         "precision": "month"
       },
-      "days_to_due": -146,
+      "days_to_due": -147,
       "resolution_class": "review",
       "capture": "backfill",
       "status": "PENDING",
@@ -114,7 +114,7 @@
         "end": "2026-09-01",
         "precision": "day"
       },
-      "days_to_due": -121,
+      "days_to_due": -122,
       "resolution_class": "auto",
       "capture": "live",
       "status": "PENDING",
@@ -133,7 +133,7 @@
         "end": "2026-10-31",
         "precision": "range"
       },
-      "days_to_due": -61,
+      "days_to_due": -62,
       "resolution_class": "review",
       "capture": "live",
       "status": "PENDING",
@@ -152,7 +152,7 @@
         "end": "2026-10-31",
         "precision": "range"
       },
-      "days_to_due": -61,
+      "days_to_due": -62,
       "resolution_class": "review",
       "capture": "live",
       "status": "PENDING",
@@ -171,7 +171,7 @@
         "end": "2026-11-30",
         "precision": "range"
       },
-      "days_to_due": -31,
+      "days_to_due": -32,
       "resolution_class": "auto",
       "capture": "live",
       "status": "PENDING",
@@ -190,11 +190,11 @@
         "end": "2026-12-31",
         "precision": "day"
       },
-      "days_to_due": 0,
+      "days_to_due": -1,
       "resolution_class": "auto",
       "capture": "live",
       "status": "PENDING",
-      "state": "in_window",
+      "state": "ripening",
       "source": "https://www.youtube.com/watch?v=Lu-sOTkVWDM"
     },
     {
@@ -209,50 +209,12 @@
         "end": "2027-02-28",
         "precision": "range"
       },
-      "days_to_due": 59,
+      "days_to_due": 58,
       "resolution_class": "review",
       "capture": "live",
       "status": "PENDING",
       "state": "in_window",
       "source": "https://www.youtube.com/watch?v=SpxCqrzGDiA"
-    },
-    {
-      "topic": "collapse-audit",
-      "narrative": "The \"US debt collapse is imminent\" story",
-      "id": "dalio-2025-heart-attack",
-      "claimant": "Ray Dalio",
-      "claim": "US debt crisis like an 'economic heart attack' — convergence could trigger it; US in 'Phase 5' of the Big Debt Cycle.",
-      "horizon": "by ~2026-2028",
-      "due": {
-        "start": "2026-01-01",
-        "end": "2028-12-31",
-        "precision": "range"
-      },
-      "days_to_due": 731,
-      "resolution_class": "review",
-      "capture": "live",
-      "status": "PENDING",
-      "state": "in_window",
-      "source": "https://www.fool.com/investing/2026/02/15/stock-market-crash-in-2026-billionaire-ray-dalio/"
-    },
-    {
-      "topic": "crypto-winter-watch",
-      "narrative": "Crypto Winter Watch",
-      "id": "phongle-2027-bull",
-      "claimant": "Phong Le (Strategy CEO)",
-      "claim": "Bitcoin is in a bear cycle now; a bull cycle begins within the next year and Strategy outperforms Bitcoin in it.",
-      "horizon": "by August 2027",
-      "due": {
-        "start": "2027-08-01",
-        "end": "2027-08-31",
-        "precision": "month"
-      },
-      "days_to_due": 243,
-      "resolution_class": "review",
-      "capture": "live",
-      "status": "PENDING",
-      "state": "open",
-      "source": "https://www.youtube.com/watch?v=bs6yz79MneQ"
     },
     {
       "topic": "crypto-winter-watch",
@@ -266,31 +228,31 @@
         "end": "2027-12-31",
         "precision": "year"
       },
-      "days_to_due": 365,
+      "days_to_due": 364,
       "resolution_class": "review",
       "capture": "live",
       "status": "PENDING",
-      "state": "open",
+      "state": "in_window",
       "source": "https://www.youtube.com/watch?v=qTPGkVaukjo"
     },
     {
       "topic": "collapse-audit",
       "narrative": "The \"US debt collapse is imminent\" story",
-      "id": "dalio-2025-debt-3yr",
+      "id": "dalio-2025-heart-attack",
       "claimant": "Ray Dalio",
-      "claim": "US debt crisis within ~3 years.",
-      "horizon": "by ~2028",
+      "claim": "US debt crisis like an 'economic heart attack' — convergence could trigger it; US in 'Phase 5' of the Big Debt Cycle.",
+      "horizon": "by ~2026-2028",
       "due": {
-        "start": "2028-09-01",
-        "end": "2028-09-30",
-        "precision": "month"
+        "start": "2026-01-01",
+        "end": "2028-12-31",
+        "precision": "range"
       },
-      "days_to_due": 639,
+      "days_to_due": 730,
       "resolution_class": "review",
       "capture": "live",
       "status": "PENDING",
-      "state": "open",
-      "source": "https://acquirersmultiple.com/2025/09/ray-dalio-predicts-us-debt-crisis-in-3-years-warns-investors/"
+      "state": "in_window",
+      "source": "https://www.fool.com/investing/2026/02/15/stock-market-crash-in-2026-billionaire-ray-dalio/"
     },
     {
       "topic": "crypto-winter-watch",
@@ -304,12 +266,50 @@
         "end": "2028-12-31",
         "precision": "range"
       },
-      "days_to_due": 731,
+      "days_to_due": 730,
+      "resolution_class": "review",
+      "capture": "live",
+      "status": "PENDING",
+      "state": "in_window",
+      "source": "https://www.youtube.com/watch?v=CqX7sirvtO8"
+    },
+    {
+      "topic": "crypto-winter-watch",
+      "narrative": "Crypto Winter Watch",
+      "id": "phongle-2027-bull",
+      "claimant": "Phong Le (Strategy CEO)",
+      "claim": "Bitcoin is in a bear cycle now; a bull cycle begins within the next year and Strategy outperforms Bitcoin in it.",
+      "horizon": "by August 2027",
+      "due": {
+        "start": "2027-08-01",
+        "end": "2027-08-31",
+        "precision": "month"
+      },
+      "days_to_due": 242,
       "resolution_class": "review",
       "capture": "live",
       "status": "PENDING",
       "state": "open",
-      "source": "https://www.youtube.com/watch?v=CqX7sirvtO8"
+      "source": "https://www.youtube.com/watch?v=bs6yz79MneQ"
+    },
+    {
+      "topic": "collapse-audit",
+      "narrative": "The \"US debt collapse is imminent\" story",
+      "id": "dalio-2025-debt-3yr",
+      "claimant": "Ray Dalio",
+      "claim": "US debt crisis within ~3 years.",
+      "horizon": "by ~2028",
+      "due": {
+        "start": "2028-09-01",
+        "end": "2028-09-30",
+        "precision": "month"
+      },
+      "days_to_due": 638,
+      "resolution_class": "review",
+      "capture": "live",
+      "status": "PENDING",
+      "state": "open",
+      "source": "https://acquirersmultiple.com/2025/09/ray-dalio-predicts-us-debt-crisis-in-3-years-warns-investors/"
     },
     {
       "topic": "crypto-winter-watch",
@@ -323,7 +323,7 @@
         "end": "2030-12-31",
         "precision": "year"
       },
-      "days_to_due": 1461,
+      "days_to_due": 1460,
       "resolution_class": "auto",
       "capture": "live",
       "status": "PENDING",
@@ -342,7 +342,7 @@
         "end": "2030-12-31",
         "precision": "year"
       },
-      "days_to_due": 1461,
+      "days_to_due": 1460,
       "resolution_class": "review",
       "capture": "live",
       "status": "PENDING",
@@ -436,7 +436,7 @@
         "end": "2017-03-31",
         "precision": "range"
       },
-      "days_to_due": -3562,
+      "days_to_due": -3563,
       "resolution_class": "review",
       "capture": "backfill",
       "status": "REFUTED",
@@ -455,7 +455,7 @@
         "end": "2020-12-31",
         "precision": "year"
       },
-      "days_to_due": -2191,
+      "days_to_due": -2192,
       "resolution_class": "review",
       "capture": "backfill",
       "status": "AMBIGUOUS",
@@ -474,7 +474,7 @@
         "end": "2021-01-31",
         "precision": "range"
       },
-      "days_to_due": -2160,
+      "days_to_due": -2161,
       "resolution_class": "review",
       "capture": "backfill",
       "status": "AMBIGUOUS",
@@ -493,7 +493,7 @@
         "end": "2024-10-31",
         "precision": "range"
       },
-      "days_to_due": -791,
+      "days_to_due": -792,
       "resolution_class": "review",
       "capture": "backfill",
       "status": "REFUTED",
